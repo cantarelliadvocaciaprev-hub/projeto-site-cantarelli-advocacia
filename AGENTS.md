@@ -9,3 +9,4 @@
 - Bound prerender output with a fixed page cap to prevent oversized deployments; test the generator in temporary directories without rebuilding the app.
 - Share canonical origin, legacy URL aliases and featured article slugs between public navigation and prerendering; aliases serve recovery content, not simulated HTTP 301s.
 - Share blog topic assignment, editorial fields, dates and related-link selection between the browser and prerender generator so public HTML matches the article model; unknown editorial facts stay empty.
+- Render the Metricool pixel only inside the accepted-cookie boundary on public pages; never embed it in static HTML, so refusal prevents third-party requests.

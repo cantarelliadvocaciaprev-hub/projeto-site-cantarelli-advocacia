@@ -59,7 +59,18 @@ const CookieConsent = () => {
     }
   };
 
-  if (consent) return null;
+  if (consent) {
+    if (consent !== "accepted" || /^\/(admin|auth)(\/|$)/.test(location.pathname)) return null;
+    return <img
+      key={location.pathname}
+      src="https://tracker.metricool.com/c3po.jpg?hash=7a3823d7ca0b2c4f21f064f563348680"
+      alt=""
+      width={1}
+      height={1}
+      hidden
+      referrerPolicy="strict-origin-when-cross-origin"
+    />;
+  }
 
   return (
     <div
