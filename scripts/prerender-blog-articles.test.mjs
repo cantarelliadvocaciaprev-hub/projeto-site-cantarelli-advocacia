@@ -3,9 +3,10 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { prerenderBlogArticlesPlugin, buildSitemap } from "./prerender-blog-articles.mjs";
+import { prerenderBlogArticlesPlugin, buildSitemap, parseArticles } from "./prerender-blog-articles.mjs";
+import sharp from "sharp";
 
-test("prerender contains real article text, service text and correct page schema", () => {
+test("prerender contains real article text, service text and correct page schema", async () => {
   const root = process.cwd();
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "cantarelli-prerender-"));
   try {
@@ -14,11 +15,28 @@ test("prerender contains real article text, service text and correct page schema
     fs.mkdirSync(path.join(dir, "src/components"), { recursive: true });
     fs.copyFileSync(path.join(root, "src/components/Hero.tsx"), path.join(dir, "src/components/Hero.tsx"));
     fs.mkdirSync(path.join(dir, "output"));
-    fs.writeFileSync(path.join(dir, "output/index.html"), '<html><head><title>Fallback</title></head><body><div id="root"></div></body></html>');
+    fs.writeFileSync(path.join(dir, "output/index.html"), '<html><head><title>Fallback</title><meta property="og:image" content="https://example.com/old.jpg"><meta property="og:image:alt" content="Old image"><meta property="og:image:width" content="999"><meta property="og:image:height" content="999"><meta name="twitter:image" content="https://example.com/old.jpg"></head><body><div id="root"></div></body></html>');
     process.chdir(dir);
     const plugin = prerenderBlogArticlesPlugin();
     plugin.configResolved({ build: { outDir: "output" } });
-    plugin.generateBundle({}, { "assets/office-building-12345678.webp": { type: "asset", names: ["office-building.jpg"] } });
+    const catalog = parseArticles(fs.readFileSync("src/data/blogArticles.ts", "utf8"));
+    const bundle = {};
+    for (const basename of new Set([...catalog.map(article => article.imageBasename), "office-building.jpg"])) {
+      assert.ok(basename, "Each catalog article has a photograph");
+      const source = fs.readFileSync(path.join(root, "src/assets", basename === "office-building.jpg" ? basename : `blog/${basename}`));
+      bundle[`assets/${path.parse(basename).name}-12345678.jpg`] = { type: "asset", names: [basename], source };
+    }
+    const emitted = [];
+    await plugin.generateBundle.call({ emitFile(asset) { emitted.push(asset); } }, {}, bundle);
+    for (const asset of emitted) {
+      const dest = path.join("output", asset.fileName);
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      fs.writeFileSync(dest, asset.source);
+      const metadata = await sharp(asset.source).metadata();
+      assert.equal(metadata.width, 1200);
+      assert.equal(metadata.height, 630);
+      assert.ok(asset.source.length < 500_000, `Share image size: ${asset.fileName}`);
+    }
     plugin.writeBundle();
     const article = fs.readFileSync("output/blog/aposentadoria-por-pontos-2026-regras/index.html", "utf8");
     assert.match(article, /61 \+ 42 = 103/);
@@ -30,12 +48,28 @@ test("prerender contains real article text, service text and correct page schema
     assert.match(service, /<h2>/);
     const aliases = JSON.parse(fs.readFileSync(path.join(root, "src/data/publicUrls.json"), "utf8")).aliases;
     const articles = fs.readdirSync("output/blog").filter(name => name !== "index.html" && name !== "tema" && !Object.hasOwn(aliases, `/blog/${name}`));
+    const assertPreview = (html, expectedName) => {
+      const images = [...html.matchAll(/<meta property="og:image" content="([^"]+)"/g)];
+      assert.equal(images.length, 1, expectedName);
+      const url = new URL(images[0][1]);
+      assert.equal(url.origin, "https://cantarelliadvocacia.com.br");
+      assert.ok(path.basename(url.pathname).startsWith(`share-${expectedName}-`));
+      assert.ok(fs.existsSync(path.join("output", url.pathname)));
+      assert.ok(html.includes(`<meta name="twitter:image" content="${url.href}"`));
+      assert.equal([...html.matchAll(/property="og:image:alt"/g)].length, 1);
+      assert.doesNotMatch(html, /example\.com|content="999"/);
+    };
     assert.equal(articles.length, 119);
     for (const slug of articles) {
       const html = fs.readFileSync(`output/blog/${slug}/index.html`, "utf8");
       assert.match(html, /<h2>/, slug);
       assert.equal([...html.matchAll(/<h1[ >]/g)].length, 1, slug);
       assert.ok([...html.matchAll(/href="\/blog\//g)].length >= 4, `hub and related articles: ${slug}`);
+      const post = catalog.find(article => article.slug === slug);
+      assertPreview(html, path.parse(post.imageBasename).name);
+    }
+    for (const page of JSON.parse(fs.readFileSync("src/data/servicePages.json", "utf8"))) {
+      assertPreview(fs.readFileSync(`output/${page.slug}/index.html`, "utf8"), "office-building");
     }
     const home = fs.readFileSync("output/index.html", "utf8");
     assert.match(home, /Seu futuro planejado\. Sua previdência segura\./);

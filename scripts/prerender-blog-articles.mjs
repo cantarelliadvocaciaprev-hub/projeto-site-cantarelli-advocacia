@@ -12,6 +12,8 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
+import sharp from "sharp";
 import { enrichArticle, topicFor, topics, relatedFor, sortUpdated, isoDate } from "../src/lib/blogEditorial.mjs";
 
 const MAX_PRERENDER_PAGES = 1000;
@@ -110,7 +112,7 @@ function stripConflictingHeadTags(html) {
   return html
     .replace(/<title>[\s\S]*?<\/title>/i, "")
     .replace(
-      /<meta\s+[^>]*?(name|property)\s*=\s*"(?:description|og:title|og:description|og:url|og:type|og:image|twitter:card|twitter:title|twitter:description|twitter:image)"[^>]*>\s*/gi,
+      /<meta\s+[^>]*?(name|property)\s*=\s*"(?:description|og:title|og:description|og:url|og:type|og:image(?::[^"\s]+)?|twitter:card|twitter:title|twitter:description|twitter:image(?::[^"\s]+)?)"[^>]*>\s*/gi,
       "",
     )
     .replace(/<link\s+[^>]*?rel\s*=\s*"canonical"[^>]*>\s*/gi, "")
@@ -168,6 +170,11 @@ function buildHeadBlock(article, ogImageUrl, canonical, kind = "BlogPosting") {
     <meta property="og:title" content="${escapeAttr(ogTitle)}" />
     <meta property="og:description" content="${escapeAttr(description)}" />
     <meta property="og:url" content="${escapeAttr(canonical)}" />
+    ${ogImageUrl ? `<meta property="og:image" content="${escapeAttr(ogImageUrl)}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${escapeAttr(article.imageAlt || article.title)}" />
+    <meta name="twitter:image" content="${escapeAttr(ogImageUrl)}" />` : ""}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeAttr(ogTitle)}" />
     <meta name="twitter:description" content="${escapeAttr(description)}" />
@@ -196,6 +203,7 @@ export function prerenderBlogArticlesPlugin() {
   const articlesPath = path.resolve(process.cwd(), "src/data/blogArticles.ts");
   let outDir = "dist";
   let bundleAssetMap = new Map();
+  const shareAssetMap = new Map();
   let lcpFile;
 
   return {
@@ -205,7 +213,7 @@ export function prerenderBlogArticlesPlugin() {
       outDir = config.build?.outDir || "dist";
     },
     // Capture hashed asset filenames while the bundle exists in memory.
-    generateBundle(_options, bundle) {
+    async generateBundle(_options, bundle) {
       bundleAssetMap = buildAssetMap(bundle);
       for (const [filename, asset] of Object.entries(bundle)) {
         if (asset.type !== "asset") continue;
@@ -214,6 +222,27 @@ export function prerenderBlogArticlesPlugin() {
           if (/\.(jpg|png|webp|avif)$/i.test(basename)) bundleAssetMap.set(basename, filename);
           if (basename === "hero-background-960.jpg") lcpFile = filename;
         }
+      }
+      // Separate sharing renditions keep the on-page photographs unchanged.
+      const wanted = new Set([
+        ...parseArticles(fs.readFileSync(articlesPath, "utf8")).map(article => article.imageBasename).filter(Boolean),
+        "office-building.jpg",
+      ]);
+      const resized = new Map();
+      for (const basename of wanted) {
+        const built = bundleAssetMap.get(basename);
+        const asset = built ? bundle[built] : undefined;
+        if (!asset || asset.type !== "asset" || !asset.source) continue;
+        let shareFile = resized.get(built);
+        if (!shareFile) {
+          const source = await sharp(Buffer.from(asset.source)).rotate()
+            .resize(1200, 630, { fit: "cover" }).jpeg({ quality: 80, mozjpeg: true }).toBuffer();
+          const hash = createHash("sha256").update(source).digest("hex").slice(0, 12);
+          shareFile = `assets/share-${path.parse(basename).name}-${hash}.jpg`;
+          this.emitFile({ type: "asset", fileName: shareFile, source });
+          resized.set(built, shareFile);
+        }
+        shareAssetMap.set(basename, shareFile);
       }
     },
     // Files are on disk here — clone dist/index.html into per-article HTMLs.
@@ -257,7 +286,7 @@ export function prerenderBlogArticlesPlugin() {
 
         let html = stripConflictingHeadTags(noHeroPreload).replace(
           /<\/head>/i,
-          `${buildHeadBlock(article, ogImageUrl, canonical)}</head>`,
+          `${buildHeadBlock(article, shareAssetMap.has(article.imageBasename) ? `${SITE_URL}/${shareAssetMap.get(article.imageBasename)}` : undefined, canonical)}</head>`,
         );
 
         const service = pages.find(page => page.slug === article.serviceSlug) ?? pages[0];
@@ -278,7 +307,8 @@ export function prerenderBlogArticlesPlugin() {
       for (const page of pages) {
         const canonical = `${SITE_URL}/${page.slug}`;
         const seoTitle = page.slug === "advogado-previdenciario-recife" ? "Orientação Previdenciária em Recife | Cantarelli Advocacia" : `${page.title} | Cantarelli Advocacia`;
-        const html = injectBody(stripConflictingHeadTags(noHeroPreload).replace("</head>", `${buildHeadBlock({ title: page.title, seoTitle, excerpt: page.description }, undefined, canonical, "WebPage")}</head>`), `<h1>${escapeAttr(page.title)}</h1><p>${escapeAttr(page.description)}</p>${page.sections.map(section => `<h2>${escapeAttr(section.heading)}</h2><p>${escapeAttr(section.text)}</p>`).join("")}<h2>Perguntas frequentes</h2>${page.faq.map(faq => `<details><summary>${escapeAttr(faq.question)}</summary><p>${escapeAttr(faq.answer)}</p></details>`).join("")}<a href="https://wa.me/5581983421727">Fale com especialista</a>`).replace('content="article"', 'content="website"');
+        const officeShare = shareAssetMap.get("office-building.jpg");
+        const html = injectBody(stripConflictingHeadTags(noHeroPreload).replace("</head>", `${buildHeadBlock({ title: page.title, seoTitle, excerpt: page.description, imageAlt: "Fachada do escritório Cantarelli Advocacia na Madalena, Recife" }, officeShare ? `${SITE_URL}/${officeShare}` : undefined, canonical, "WebPage")}</head>`), `<h1>${escapeAttr(page.title)}</h1><p>${escapeAttr(page.description)}</p>${page.sections.map(section => `<h2>${escapeAttr(section.heading)}</h2><p>${escapeAttr(section.text)}</p>`).join("")}<h2>Perguntas frequentes</h2>${page.faq.map(faq => `<details><summary>${escapeAttr(faq.question)}</summary><p>${escapeAttr(faq.answer)}</p></details>`).join("")}<a href="https://wa.me/5581983421727">Fale com especialista</a>`).replace('content="article"', 'content="website"');
         const dest = path.join(absOutDir, page.slug, "index.html");
         fs.mkdirSync(path.dirname(dest), { recursive: true }); fs.writeFileSync(dest, html);
       }
