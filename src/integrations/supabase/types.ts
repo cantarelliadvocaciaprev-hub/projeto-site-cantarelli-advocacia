@@ -21,6 +21,7 @@ export type Database = {
           ip_hash: string
           success: boolean
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -41,6 +42,7 @@ export type Database = {
           id: string
           ip_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -63,6 +65,7 @@ export type Database = {
           referrer: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           article_slug: string
           article_title?: string | null
@@ -94,6 +97,7 @@ export type Database = {
           question: string
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_type?: string | null
@@ -123,7 +127,7 @@ export type Database = {
           category: string
           created_at: string
           excerpt: string
-          faq: Json
+          faq: NonNullable<Json>
           id: string
           image_alt: string | null
           image_url: string | null
@@ -138,13 +142,14 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           body?: string
           category?: string
           created_at?: string
           excerpt?: string
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           image_alt?: string | null
           image_url?: string | null
@@ -165,7 +170,7 @@ export type Database = {
           category?: string
           created_at?: string
           excerpt?: string
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           image_alt?: string | null
           image_url?: string | null
@@ -188,21 +193,22 @@ export type Database = {
           id: number
           rating: number
           review_count: number
-          reviews: Json
+          reviews: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           fetched_at?: string
           id?: number
           rating?: number
           review_count?: number
-          reviews?: Json
+          reviews?: NonNullable<Json>
         }
         Update: {
           fetched_at?: string
           id?: number
           rating?: number
           review_count?: number
-          reviews?: Json
+          reviews?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -219,6 +225,7 @@ export type Database = {
           source: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign?: string | null
           created_at?: string
@@ -253,6 +260,7 @@ export type Database = {
           id: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_type: string
@@ -279,6 +287,7 @@ export type Database = {
           network: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           article_slug: string
           article_title?: string | null
@@ -313,6 +322,7 @@ export type Database = {
           source: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign?: string | null
           context_label?: string | null
