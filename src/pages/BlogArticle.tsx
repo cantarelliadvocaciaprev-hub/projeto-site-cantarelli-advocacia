@@ -93,7 +93,7 @@ const BlogArticle = () => {
   const ogImageUrl = toAbsoluteUrl(article.image);
   const topic = topicFor(article);
   const service = servicePages.find((page) => page.slug === article.serviceSlug) ?? servicePages[0];
-  const articleWhatsAppUrl = `https://wa.me/5581983421727?text=${encodeURIComponent(`Olá, li o artigo "${article.title}" (/blog/${article.slug}) e gostaria de atendimento.`)}`;
+  const articleWhatsAppUrl = `https://wa.me/5581995441368?text=${encodeURIComponent(`Olá, li o artigo "${article.title}" (/blog/${article.slug}) e gostaria de atendimento.`)}`;
 
   return (
     <div className="min-h-screen bg-background flex flex-col overflow-x-clip">

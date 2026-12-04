@@ -13,7 +13,7 @@ import { openWhatsApp } from "@/lib/whatsappTracking";
 import { trackContactEvent } from "@/lib/contactEvents";
 
 const WHATSAPP =
-  "https://wa.me/5581983421727?text=Olá,%20estava%20no%20site%20da%20Cantarelli%20e%20gostaria%20de%20um%20atendimento.";
+  "https://wa.me/5581995441368?text=Olá,%20estava%20no%20site%20da%20Cantarelli%20e%20gostaria%20de%20um%20atendimento.";
 
 const ADDRESS = "Estrada dos Remédios, 2115 — Madalena, Recife – PE, CEP 50720-715";
 
@@ -28,7 +28,7 @@ const HOURS = [
 
 const PHONES = [
   { label: "Atendimento", value: "(81) 3049-3799", tel: "+558130493799" },
-  { label: "WhatsApp", value: "(81) 98342-1727", tel: "+5581983421727" },
+  { label: "WhatsApp", value: "(81) 99544-1368", tel: "+5581995441368" },
   {
     label: "Comercial",
     value: "(81) 99544-1368 / (81) 98611-3970 / (81) 98379-5595",

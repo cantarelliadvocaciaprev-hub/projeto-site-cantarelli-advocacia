@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { getDeviceType } from "@/lib/reviewTracking";
 import { getSessionTrafficSource } from "@/lib/pageTracking";
 
-export const WHATSAPP_NUMBER = "5581983421727";
+export const WHATSAPP_NUMBER = "5581995441368";
 
 /** Locais possíveis de CTA, para saber de onde vem cada lead. */
 export type WhatsAppLocation =

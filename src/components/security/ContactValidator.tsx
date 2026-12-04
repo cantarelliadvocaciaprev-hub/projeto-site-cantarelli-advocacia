@@ -167,7 +167,7 @@ const ContactValidator = () => {
                       {result.message}
                     </p>
                     <a
-                      href="https://wa.me/5581983421727?text=Olá,%20gostaria%20de%20denunciar%20uma%20tentativa%20de%20golpe."
+                      href="https://wa.me/5581995441368?text=Olá,%20gostaria%20de%20denunciar%20uma%20tentativa%20de%20golpe."
                       onClick={() => trackWhatsAppClick("validador-contato")}
                       target="_blank"
                       rel="noopener noreferrer"

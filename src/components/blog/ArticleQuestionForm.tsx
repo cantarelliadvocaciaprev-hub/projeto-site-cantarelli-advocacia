@@ -3,7 +3,7 @@ import { MessageCircle, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { trackWhatsAppClick } from "@/lib/whatsappTracking";
 
-const WHATSAPP_BASE = "https://wa.me/5581983421727";
+const WHATSAPP_BASE = "https://wa.me/5581995441368";
 
 interface ArticleQuestionFormProps {
   articleTitle: string;

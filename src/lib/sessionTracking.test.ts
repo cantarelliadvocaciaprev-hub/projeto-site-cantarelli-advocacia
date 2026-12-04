@@ -6,9 +6,20 @@ const { insert, from } = vi.hoisted(() => {
 });
 vi.mock("@/integrations/supabase/client", () => ({ supabase: { from } }));
 import { getSessionTrafficSource, trackPageView } from "./pageTracking";
-import { trackWhatsAppClick } from "./whatsappTracking";
+import { buildWhatsAppUrl, openWhatsApp, trackWhatsAppClick } from "./whatsappTracking";
 
 describe("session attribution across visit and WhatsApp events", () => {
+  it("opens contact CTAs at the new official WhatsApp while preserving the message", () => {
+    const message = "Olá, preciso de orientação sobre auxílio-acidente.";
+    const url = new URL(buildWhatsAppUrl(message));
+    expect(url.origin + url.pathname).toBe("https://wa.me/5581995441368");
+    expect(url.searchParams.get("text")).toBe(message);
+    const open = vi.spyOn(window, "open").mockReturnValue(null);
+    openWhatsApp("hero", message);
+    expect(open).toHaveBeenCalledWith(url.href, "_blank", "noopener,noreferrer");
+    open.mockRestore();
+  });
+
   beforeEach(() => {
     sessionStorage.clear();
     localStorage.clear();

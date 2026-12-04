@@ -44,7 +44,7 @@ const Contact = () => {
     // Abrir WhatsApp
     trackWhatsAppClick("contato-formulario");
     trackContactEvent("contact_form_submit");
-    window.open(`https://wa.me/5581983421727?text=${whatsappMessage}`, "_blank");
+    window.open(`https://wa.me/5581995441368?text=${whatsappMessage}`, "_blank");
 
     toast.success("Confirme o envio da mensagem no WhatsApp.");
     
@@ -101,7 +101,7 @@ const Contact = () => {
                   <h4 className="font-display font-bold text-foreground mb-1">Telefones</h4>
                   <p className="text-muted-foreground font-body">
                     Tel: <a href="tel:+558130493799" onClick={() => trackContactEvent("click_phone")} className="underline">(81) 3049-3799</a><br />
-                    WhatsApp: (81) 98342-1727<br />
+                    WhatsApp: (81) 99544-1368<br />
                     Comercial: (81) 99544-1368 / (81) 98611-3970 / (81) 98379-5595<br />
                     WhatsApp: (81) 98392-5828<br />
                     Financeiro: (81) 98771-8606<br />
