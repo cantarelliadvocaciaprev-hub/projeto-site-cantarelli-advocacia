@@ -185,7 +185,7 @@ const Blog = () => {
       <SEO
         title="Blog Previdenciário | Cantarelli Advocacia"
         description="Artigos, notícias e atualizações sobre Direito Previdenciário, INSS, aposentadorias, BPC/LOAS e mais. Conteúdo atualizado por especialistas."
-        keywords="blog direito previdenciário, notícias INSS 2026, aposentadoria blog, BPC LOAS artigos, reforma previdenciária"
+        keywords="blog direito previdenciário, notícias INSS 2027, aposentadoria blog, BPC LOAS artigos, reforma previdenciária"
         canonical="https://cantarelliadvocacia.com.br/blog"
       />
       <BlogListSchema articles={blogArticles} />

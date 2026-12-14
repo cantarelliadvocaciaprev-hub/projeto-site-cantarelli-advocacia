@@ -808,10 +808,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "beneficio-maria-da-penha-inss-afastamento",
     title: "Benefício Lei Maria da Penha do INSS: Quem Tem Direito e Como Funciona",
     excerpt: "O INSS passou a pagar a renda da segurada afastada do trabalho por medida protetiva da Lei Maria da Penha. Entenda quem tem direito, quais documentos são exigidos e como pedir.",
-    seoTitle: "Benefício Maria da Penha INSS: Quem Tem Direito (2026)",
+    seoTitle: "Benefício Maria da Penha INSS: Quem Tem Direito (2027)",
     metaDescription: "Novo benefício do INSS para mulher afastada do trabalho por medida protetiva da Lei Maria da Penha. Veja quem tem direito e os documentos exigidos.",
     date: "15 de Outubro, 2026",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["Lei Maria da Penha", "Afastamento protetivo", "Novidades INSS", "Violência doméstica", "Direitos da mulher"],
     readTime: "7 min",
@@ -824,6 +824,7 @@ export const blogArticles: BlogArticle[] = [
     image: mariaPenhaImg,
     imageAlt: "Mulher sentada à mesa da cozinha segurando documentos com expressão tranquila",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Em outubro de 2026, o Ministério da Previdência Social e o INSS publicaram a Portaria Conjunta nº 48, que regulamenta o \"Benefício de Afastamento Protetivo – Lei Maria da Penha\". A medida cumpre decisão do Supremo Tribunal Federal e garante renda à mulher que precisa se afastar do trabalho por causa de medida protetiva de urgência." },
       { type: "heading", text: "Quem Tem Direito ao Benefício" },
       { type: "list", items: [
@@ -851,12 +852,12 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "instrucao-normativa-212-inss-o-que-mudou",
-    title: "Instrução Normativa 212/2026 do INSS: O Que Mudou nos Benefícios",
+    title: "Instrução Normativa 212/2026 do INSS: Aplicação em 2027",
     excerpt: "A IN PRES/INSS nº 212/2026 alterou regras de pensão por morte, auxílio-acidente, CNIS e contribuições com alíquota reduzida. Veja o que muda para quem vai pedir um benefício.",
-    seoTitle: "IN 212/2026 do INSS: O Que Mudou nos Benefícios",
+    seoTitle: "IN 212/2026 do INSS: Aplicação nos Benefícios em 2027",
     metaDescription: "Entenda a Instrução Normativa 212/2026 do INSS: pensão para filho nascido após o óbito, auxílio-acidente, CNIS sem salário e alíquota de 5%, 11% e 12%.",
     date: "15 de Outubro, 2026",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["IN 212/2026", "Instrução Normativa INSS", "Auxílio-acidente", "Pensão por morte", "CNIS"],
     readTime: "8 min",
@@ -869,6 +870,7 @@ export const blogArticles: BlogArticle[] = [
     image: in212Img,
     imageAlt: "Documentos oficiais, óculos e caneta sobre mesa de escritório de advocacia",
     content: [
+      { type: "highlight", text: "A IN 212/2026 mantém o ano que identifica a norma. Para 2027, sua aplicação deve ser lida com a IN 128/2022 consolidada e com eventuais alterações posteriores; o ano da lei não se transforma em 2027." },
       { type: "paragraph", text: "A Instrução Normativa PRES/INSS nº 212, publicada em 11 de agosto de 2026, atualizou a IN nº 128/2022, que é o principal manual interno usado pelos servidores do INSS para analisar pedidos de benefício. As mudanças afetam diretamente aposentadorias, pensões e o auxílio-acidente." },
       { type: "heading", text: "1. Pensão por Morte para Filho Nascido Após o Óbito" },
       { type: "paragraph", text: "O filho nascido depois da morte do segurado pode receber pensão por morte a partir da data do nascimento. Isso não gera pagamento referente ao período anterior ao nascimento e não dispensa a comprovação da filiação e dos demais requisitos." },
@@ -897,10 +899,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "inss-paga-tempo-de-espera-pericia",
     title: "O INSS Paga o Tempo de Espera pela Perícia? Entenda os Atrasados",
     excerpt: "Esperando a perícia do INSS há meses? Saiba se o período de espera é pago, a partir de quando o benefício conta e o que fazer se a demora for excessiva.",
-    seoTitle: "O INSS Paga o Tempo de Espera pela Perícia? (2026)",
+    seoTitle: "O INSS Paga o Tempo de Espera pela Perícia? (2027)",
     metaDescription: "Entenda se o INSS paga os atrasados do período de espera pela perícia, a partir de quando conta o benefício e o que fazer em caso de demora.",
     date: "15 de Outubro, 2026",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Auxílio-Doença",
     tags: ["Perícia INSS", "Atrasados INSS", "Auxílio por incapacidade", "Demora perícia", "INSS"],
     readTime: "7 min",
@@ -913,6 +915,7 @@ export const blogArticles: BlogArticle[] = [
     image: esperaPericiaImg,
     imageAlt: "Homem aguardando atendimento em sala de espera segurando pasta com exames",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "\"O INSS paga o tempo de espera pela perícia?\" é uma das dúvidas mais pesquisadas no Google. A resposta curta: se o benefício for concedido, o período de espera em regra entra no cálculo dos atrasados. Mas há detalhes importantes." },
       { type: "heading", text: "A Partir de Quando o Benefício Conta" },
       { type: "list", items: [
@@ -936,12 +939,12 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "valor-auxilio-doenca-como-calcular",
-    title: "Qual o Valor do Auxílio-Doença? Como o INSS Calcula em 2026",
+    title: "Qual o Valor do Auxílio-Doença? Como o INSS Calcula em 2027",
     excerpt: "Quanto o INSS paga de auxílio-doença? Entenda a regra dos 91%, o limite pela média dos 12 últimos salários, o teto e o que pode reduzir ou aumentar o valor.",
-    seoTitle: "Valor do Auxílio-Doença: Como o INSS Calcula (2026)",
+    seoTitle: "Valor do Auxílio-Doença: Como o INSS Calcula (2027)",
     metaDescription: "Veja como é calculado o valor do auxílio-doença (auxílio por incapacidade temporária): 91% da média, limite dos 12 últimos salários e teto do INSS.",
     date: "15 de Outubro, 2026",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Auxílio-Doença",
     tags: ["Valor auxílio-doença", "Cálculo INSS", "Auxílio por incapacidade temporária", "Teto INSS"],
     readTime: "7 min",
@@ -954,6 +957,7 @@ export const blogArticles: BlogArticle[] = [
     image: valorAuxDoencaImg,
     imageAlt: "Homem com braço imobilizado analisando contas e calculadora em casa",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "\"Qual o valor máximo que o INSS paga de auxílio-doença?\" é uma das perguntas mais buscadas por quem precisa se afastar. O benefício, hoje chamado de auxílio por incapacidade temporária, segue uma regra de cálculo definida em lei." },
       { type: "heading", text: "Como o Valor é Calculado" },
       { type: "list", items: [
@@ -984,10 +988,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "quanto-tempo-demora-analise-inss",
     title: "Quanto Tempo Demora a Análise do INSS? Prazos e o Que Fazer",
     excerpt: "Pedido \"em análise\" há meses no Meu INSS? Veja os prazos que o INSS deve cumprir para cada benefício, o que significa cada status e quais medidas podem ser tomadas.",
-    seoTitle: "Quanto Tempo Demora a Análise do INSS? (2026)",
+    seoTitle: "Quanto Tempo Demora a Análise do INSS? (2027)",
     metaDescription: "Veja os prazos de análise do INSS para aposentadoria, BPC, pensão e auxílio, o que significa cada status no Meu INSS e o que fazer se demorar.",
     date: "15 de Outubro, 2026",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["Demora INSS", "Prazo análise INSS", "Meu INSS", "Em análise", "Mandado de segurança"],
     readTime: "7 min",
@@ -1000,6 +1004,7 @@ export const blogArticles: BlogArticle[] = [
     image: demoraAnaliseImg,
     imageAlt: "Casal de idosos olhando o celular com expressão de preocupação aguardando resposta",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "\"Quanto tempo demora a análise do INSS?\" está entre as dúvidas mais pesquisadas sobre previdência. A demora preocupa porque, muitas vezes, a família depende do benefício para se manter." },
       { type: "heading", text: "Prazos Definidos no Acordo do STF" },
       { type: "list", items: [
@@ -1031,9 +1036,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "bpc-suspenso-o-que-fazer",
     title: "O Que Fazer se Meu BPC For Suspenso? Motivos e Como Reativar",
     excerpt: "Teve o BPC/LOAS suspenso ou bloqueado? Entenda os motivos mais comuns, os prazos para se defender e o que pode ser feito para tentar reativar o benefício.",
-    seoTitle: "BPC Suspenso: O Que Fazer e Como Reativar (2026)",
+    seoTitle: "BPC Suspenso: O Que Fazer e Como Reativar (2027)",
     metaDescription: "BPC/LOAS suspenso ou bloqueado? Veja os principais motivos, o prazo de defesa e os caminhos para pedir a reativação do benefício.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "BPC/LOAS",
     tags: ["BPC suspenso", "LOAS bloqueado", "CadÚnico", "Reativar BPC", "INSS"],
     readTime: "8 min",
@@ -1046,6 +1052,7 @@ export const blogArticles: BlogArticle[] = [
     image: bpcSuspensoImg,
     imageAlt: "Senhora preocupada lendo carta do INSS e olhando o celular na mesa da cozinha",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Descobrir que o BPC/LOAS foi suspenso costuma gerar muita preocupação, principalmente porque o benefício é, muitas vezes, a única renda da família. A boa notícia é que a suspensão nem sempre é definitiva: em muitos casos há prazo para apresentar defesa ou regularizar a situação." },
       { type: "heading", text: "Suspensão, Bloqueio e Cessação: Qual a Diferença?" },
       { type: "list", items: [
@@ -1087,9 +1094,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "aposentadoria-por-invalidez-pode-ser-cortada",
     title: "Aposentadoria por Invalidez Pode Ser Cortada ou Cancelada?",
     excerpt: "A aposentadoria por invalidez não é vitalícia em todos os casos. Saiba quando o INSS pode revisar ou cancelar o benefício, quem fica dispensado das perícias e como se proteger.",
-    seoTitle: "Aposentadoria por Invalidez Pode Ser Cortada? (2026)",
+    seoTitle: "Aposentadoria por Invalidez Pode Ser Cortada? (2027)",
     metaDescription: "Entenda quando a aposentadoria por invalidez pode ser cortada ou cancelada pelo INSS, quem está isento da perícia de revisão e como agir.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria por Invalidez",
     tags: ["Aposentadoria por invalidez", "Incapacidade permanente", "Perícia de revisão", "Pente-fino", "INSS"],
     readTime: "8 min",
@@ -1102,6 +1110,7 @@ export const blogArticles: BlogArticle[] = [
     image: invalidezCortadaImg,
     imageAlt: "Segurado com laudos médicos conversando com advogado sobre aposentadoria por invalidez",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "A aposentadoria por invalidez, hoje chamada de aposentadoria por incapacidade permanente, é concedida a quem não tem condições de voltar a trabalhar. Mesmo assim, muitos segurados não sabem que o benefício pode ser reavaliado pelo INSS e, em algumas situações, cortado." },
       { type: "heading", text: "Quando o INSS Pode Cortar a Aposentadoria por Invalidez" },
       { type: "list", items: [
@@ -1140,9 +1149,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "beneficio-cessado-inss-o-que-significa",
     title: "Benefício Cessado no INSS: O Que Significa e O Que Fazer",
     excerpt: "Apareceu 'cessado' no Meu INSS? Entenda o que significa essa situação, os motivos mais comuns e quais caminhos existem para tentar restabelecer o benefício.",
-    seoTitle: "Benefício Cessado INSS: O Que Significa? (2026)",
+    seoTitle: "Benefício Cessado INSS: O Que Significa? (2027)",
     metaDescription: "Viu 'benefício cessado' no Meu INSS? Saiba o que significa, por que acontece e o que fazer para pedir o restabelecimento do benefício.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["Benefício cessado", "Meu INSS", "Restabelecimento", "Auxílio-doença", "Recurso INSS"],
     readTime: "7 min",
@@ -1155,6 +1165,7 @@ export const blogArticles: BlogArticle[] = [
     image: beneficioCessadoImg,
     imageAlt: "Homem preocupado consultando a situação do benefício no celular",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Quando o Meu INSS mostra a situação 'cessado', significa que o benefício foi encerrado e não será mais pago. Isso pode acontecer por diferentes motivos, e entender a causa é o primeiro passo para saber se é possível restabelecer o pagamento." },
       { type: "heading", text: "Principais Motivos de Cessação" },
       { type: "list", items: [
@@ -1189,9 +1200,10 @@ export const blogArticles: BlogArticle[] = [
     slug: "quanto-tempo-depois-da-pericia-sai-o-beneficio",
     title: "Quanto Tempo Depois da Perícia Sai o Benefício do INSS?",
     excerpt: "Fez a perícia médica e está aguardando? Entenda como acompanhar o resultado, o que influencia o prazo e o que fazer se o benefício for negado.",
-    seoTitle: "Quanto Tempo Depois da Perícia Sai o Benefício? 2026",
+    seoTitle: "Quanto Tempo Depois da Perícia Sai o Benefício? 2027",
     metaDescription: "Saiba quanto tempo depois da perícia do INSS sai o resultado e o pagamento, como acompanhar pelo Meu INSS e o que fazer se for negado.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["Perícia INSS", "Resultado perícia", "Auxílio-doença", "Aposentadoria por invalidez", "Meu INSS"],
     readTime: "7 min",
@@ -1204,6 +1216,7 @@ export const blogArticles: BlogArticle[] = [
     image: depoisPericiaImg,
     imageAlt: "Mulher aguardando em sala de espera segurando pasta com exames médicos",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Depois da perícia médica do INSS, a espera pelo resultado gera ansiedade. Não existe um prazo único: o tempo depende da análise administrativa, da demanda da agência e de eventuais pendências no pedido." },
       { type: "heading", text: "Como Acompanhar o Resultado" },
       { type: "list", items: [
@@ -1279,11 +1292,12 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "visao-monocular-aposentadoria-direitos-inss",
-    title: "Visão Monocular Aposenta? Direitos no INSS em 2026",
+    title: "Visão Monocular Aposenta? Direitos no INSS em 2027",
     excerpt: "A visão monocular é reconhecida por lei como deficiência. Entenda quais direitos previdenciários isso pode garantir, como a aposentadoria da pessoa com deficiência e o BPC.",
-    seoTitle: "Visão Monocular Aposenta? Direitos e Valor no INSS 2026",
+    seoTitle: "Visão Monocular Aposenta? Direitos e Valor no INSS 2027",
     metaDescription: "Visão monocular é deficiência por lei. Veja se dá direito à aposentadoria PcD, BPC/LOAS e outros benefícios do INSS, e como comprovar.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria PcD",
     tags: ["Visão monocular", "Aposentadoria PcD", "Lei 14.126", "Deficiência visual", "BPC/LOAS"],
     readTime: "7 min",
@@ -1296,6 +1310,7 @@ export const blogArticles: BlogArticle[] = [
     image: visaoMonocularImg,
     imageAlt: "Oftalmologista examinando o olho de paciente em consultório",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Quem enxerga apenas com um olho enfrenta limitações reais no dia a dia e no trabalho. Desde 2021, a Lei 14.126 classifica a visão monocular como deficiência sensorial visual, o que abre portas para direitos previdenciários específicos." },
       { type: "heading", text: "Quais Benefícios Podem Ser Possíveis" },
       { type: "list", items: [
@@ -1325,11 +1340,12 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "o-que-e-ppp-aposentadoria-especial",
-    title: "O Que É PPP Para Aposentadoria? Guia Completo 2026",
+    title: "O Que É PPP Para Aposentadoria? Guia Completo 2027",
     excerpt: "O PPP é o principal documento para comprovar atividade especial no INSS. Entenda o que é, quem deve fornecer, o que precisa constar e o que fazer se estiver errado.",
-    seoTitle: "O Que É PPP Para Aposentadoria Especial? (2026)",
+    seoTitle: "O Que É PPP Para Aposentadoria Especial? (2027)",
     metaDescription: "Entenda o que é o PPP (Perfil Profissiográfico Previdenciário), como conseguir, o que deve constar e como ele influencia a aposentadoria especial.",
     date: "28 de Setembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria Especial",
     tags: ["PPP", "Perfil Profissiográfico Previdenciário", "Aposentadoria especial", "LTCAT", "Insalubridade"],
     readTime: "8 min",
@@ -1342,6 +1358,7 @@ export const blogArticles: BlogArticle[] = [
     image: pppAposentadoriaImg,
     imageAlt: "Trabalhador industrial com capacete e protetor auricular segurando documentos",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "O Perfil Profissiográfico Previdenciário (PPP) é o documento que descreve as atividades do trabalhador e os agentes nocivos aos quais ele esteve exposto, como ruído, calor, produtos químicos e agentes biológicos. Ele é a principal prova para a aposentadoria especial e para a conversão de tempo especial." },
       { type: "heading", text: "O Que Deve Constar no PPP" },
       { type: "list", items: [
@@ -1380,7 +1397,7 @@ export const blogArticles: BlogArticle[] = [
     title: "STF Derruba Idade Mínima para Aposentadoria Especial por Insalubridade",
     excerpt:
       "O STF afastou a exigência de idade mínima para a aposentadoria especial de trabalhadores expostos a agentes insalubres. Entenda o que muda e quem pode ser beneficiado.",
-    seoTitle: "STF Derruba Idade Mínima Aposentadoria Especial 2026",
+    seoTitle: "STF Derruba Idade Mínima Aposentadoria Especial 2027",
     metaDescription:
       "Decisão do STF afasta idade mínima para aposentadoria especial por insalubridade. Veja o que muda para trabalhadores expostos a agentes nocivos.",
     category: "Aposentadoria Especial",
@@ -1389,7 +1406,7 @@ export const blogArticles: BlogArticle[] = [
       "idade mínima aposentadoria especial",
       "aposentadoria por insalubridade",
       "reforma da previdência",
-      "aposentadoria especial 2026",
+      "aposentadoria especial 2027",
       "trabalhador insalubre INSS",
     ],
     readTime: "8 min",
@@ -1400,12 +1417,13 @@ export const blogArticles: BlogArticle[] = [
       "Cada caso exige análise da documentação técnica (PPP, LTCAT) para confirmar o direito",
       "Segurados que tiveram o pedido negado por falta de idade mínima podem reavaliar seu direito",
     ],
-    lastUpdated: "Julho 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: stfInsalubridadeImg,
     imageAlt:
       "Trabalhador industrial com capacete de proteção em frente ao Supremo Tribunal Federal, representando a decisão do STF sobre aposentadoria especial por insalubridade",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O Supremo Tribunal Federal proferiu uma decisão de grande impacto para trabalhadores expostos a condições insalubres: afastou a exigência de idade mínima para a concessão da aposentadoria especial. A mudança revê um dos pontos mais criticados da Reforma da Previdência (EC 103/2019) e reabre discussões sobre pedidos negados nos últimos anos.",
@@ -1514,7 +1532,7 @@ export const blogArticles: BlogArticle[] = [
       "idade mínima 67 anos",
       "MEI mais caro",
       "bônus aposentadoria mães",
-      "reforma previdenciária 2026",
+      "reforma previdenciária 2027",
       "planejamento previdenciário",
     ],
     readTime: "9 min",
@@ -1525,12 +1543,13 @@ export const blogArticles: BlogArticle[] = [
       "As mudanças ainda não estão em vigor e dependem de aprovação legislativa",
       "O planejamento previdenciário é essencial para avaliar o melhor momento de se aposentar diante do cenário",
     ],
-    lastUpdated: "Julho 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: reforma67MeiImg,
     imageAlt:
       "Mesa de reunião com documentos legislativos, livros jurídicos e calculadora, representando a discussão da nova Reforma da Previdência",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "Uma nova proposta de Reforma da Previdência está em estudo no governo federal, com pontos que podem impactar diretamente a vida de trabalhadores da iniciativa privada, MEIs e mães seguradas. Entre as principais mudanças em análise estão a elevação da idade mínima para 67 anos, o aumento da contribuição do MEI e a criação de um bônus por filho para mães.",
@@ -1633,14 +1652,14 @@ export const blogArticles: BlogArticle[] = [
     title: "Aposentadoria Especial para Agentes de Saúde e Endemias Vai a Plenário",
     excerpt:
       "Congresso analisa projeto que garante aposentadoria especial a agentes comunitários de saúde e de endemias. Entenda o que está em jogo, quem se enquadra e os próximos passos.",
-    seoTitle: "Aposentadoria Especial para Agentes de Saúde e Endemias 2026",
+    seoTitle: "Aposentadoria Especial para Agentes de Saúde e Endemias 2027",
     metaDescription:
       "Projeto sobre aposentadoria especial de agentes de saúde e endemias vai a Plenário. Saiba quem tem direito, requisitos e como se preparar.",
     category: "Aposentadoria Especial",
     tags: [
       "aposentadoria especial agente de saúde",
       "aposentadoria agente de endemias",
-      "aposentadoria especial 2026",
+      "aposentadoria especial 2027",
       "agente comunitário de saúde INSS",
       "aposentadoria por insalubridade",
       "PEC agente de saúde",
@@ -1653,12 +1672,13 @@ export const blogArticles: BlogArticle[] = [
       "A comprovação do direito continuará dependendo de documentação técnica e do histórico da atividade",
       "Agentes que já cumpriram longos períodos de atividade devem acompanhar de perto a tramitação",
     ],
-    lastUpdated: "Julho 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: agentesSaudeEndemiasImg,
     imageAlt:
       "Agente comunitária de saúde uniformizada com crachá e maleta visitando residência em comunidade, representando o direito à aposentadoria especial",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O trabalho dos agentes comunitários de saúde (ACS) e dos agentes de combate às endemias (ACE) é essencial para o SUS. Eles atuam em campo, expostos diariamente a agentes biológicos, químicos e riscos sociais. Um projeto que reconhece esse desgaste e garante aposentadoria especial a essa categoria avançou e caminha para votação em Plenário.",
@@ -1771,7 +1791,7 @@ export const blogArticles: BlogArticle[] = [
       "como comprovar aposentadoria especial",
       "PPP e LTCAT aposentadoria especial",
       "exposição a agentes nocivos motorista",
-      "aposentadoria especial INSS 2026",
+      "aposentadoria especial INSS 2027",
       "direito previdenciário motorista de ônibus",
     ],
     readTime: "9 min",
@@ -1782,12 +1802,13 @@ export const blogArticles: BlogArticle[] = [
       "A aposentadoria especial pode permitir aposentar-se com menos tempo de contribuição diante da atividade insalubre",
       "Cada caso exige análise individual da documentação para verificar se os requisitos foram cumpridos",
     ],
-    lastUpdated: "Junho 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: motoristaCobradorOnibusImg,
     imageAlt:
       "Motorista de ônibus urbano uniformizado ao volante em ambiente de trabalho, representando o direito à aposentadoria especial reconhecido pelo STJ",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O transporte público urbano é movido pelo trabalho diário de motoristas e cobradores de ônibus, profissionais que enfrentam jornadas intensas, trânsito, vibração e, principalmente, exposição constante a ruído elevado. Recentemente, o Superior Tribunal de Justiça (STJ) reforçou o entendimento de que essas condições de trabalho podem assegurar o direito à aposentadoria especial, um benefício voltado a quem atua em atividades prejudiciais à saúde.",
@@ -1905,7 +1926,7 @@ export const blogArticles: BlogArticle[] = [
     excerpt:
       "Nova regra fixa prazo máximo de 30 dias para o INSS analisar e pagar o salário-maternidade. Entenda o que mudou, quem tem direito e o que fazer se o prazo não for cumprido.",
     category: "Direitos Previdenciários",
-    tags: ["Salário-Maternidade", "INSS", "Prazo", "Benefícios", "2026"],
+    tags: ["Salário-Maternidade", "INSS", "Prazo", "Benefícios", "2027"],
     readTime: "8 min",
     keyTakeaways: [
       "O INSS passa a ter prazo máximo de 30 dias para analisar e efetuar o pagamento do salário-maternidade",
@@ -1914,12 +1935,13 @@ export const blogArticles: BlogArticle[] = [
       "O salário-maternidade é devido a empregadas, autônomas, seguradas especiais e desempregadas em período de graça",
       "Em caso de atraso ou negativa indevida, a orientação jurídica ajuda a assegurar o recebimento correto",
     ],
-    lastUpdated: "Junho 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: salMatPrazo30Img,
     imageAlt:
       "Mãe segurando recém-nascido ao lado de documentos do INSS e calendário, representando o prazo para pagamento do salário-maternidade",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O salário-maternidade é um dos benefícios mais importantes da Previdência Social, garantindo renda à segurada durante o afastamento pelo nascimento, adoção ou guarda judicial de uma criança. No entanto, durante muito tempo, as demoras na análise dos pedidos deixaram muitas mães sem renda justamente no período em que mais precisavam. Para corrigir esse problema, uma nova regra estabelece um limite de 30 dias para o INSS analisar e pagar o benefício.",
@@ -2017,14 +2039,15 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "licenca-paternidade-lei-15371-2026",
-    title: "Licença-Paternidade Ampliada: O Que Muda com a Lei 15.371/2026",
+    title: "Licença-Paternidade em 2027: Lei 15.371/2026 e Novos Prazos",
     excerpt:
       "A nova lei amplia gradualmente a licença-paternidade para até 20 dias, cria o salário-paternidade e garante estabilidade no emprego. Entenda todos os seus direitos.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
-    tags: ["Licença-Paternidade", "Salário-Paternidade", "Lei 15.371", "INSS", "CLT", "2026"],
+    tags: ["Licença-Paternidade", "Salário-Paternidade", "Lei 15.371", "INSS", "CLT", "2027"],
     readTime: "9 min",
     keyTakeaways: [
-      "A licença-paternidade será ampliada gradualmente: 10 dias em 2027, 15 em 2028 e 20 dias a partir de 2029",
+      "A Lei 15.371/2026 entra em vigor em 1º de janeiro de 2027: 10 dias em 2027, 15 em 2028 e 20 em 2029, condicionados à regra fiscal do art. 11",
       "Foi criado o salário-paternidade, custeado pela Previdência Social, nos mesmos moldes do salário-maternidade",
       "O pai terá estabilidade no emprego durante a licença e até 1 mês após o retorno",
       "Em adoção monoparental ou ausência materna, o pai terá direito a 120 dias de licença",
@@ -2035,6 +2058,7 @@ export const blogArticles: BlogArticle[] = [
       "Pai segurando recém-nascido em momento de vínculo afetivo representando a nova licença-paternidade ampliada",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "A Lei 15.371/2026 entra em vigor em 1º de janeiro de 2027. Seu art. 11 prevê 10 dias em 2027 e 15 em 2028; os 20 dias previstos para 2029 dependem da condição fiscal legal. A data da lei permanece 2026." },
       {
         type: "paragraph",
         text: "No dia 31 de março de 2026, o presidente Lula sancionou a Lei nº 15.371, que promove uma reforma histórica na licença-paternidade no Brasil. Após quase 38 anos de espera — desde a Constituição de 1988 —, o direito do pai ao afastamento remunerado após o nascimento ou adoção de um filho foi finalmente regulamentado e ampliado de forma significativa."
@@ -2192,31 +2216,32 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "regras-transicao-aposentadoria-marco-2026",
-    title: "Regras de Transição da Aposentadoria: O Que Muda em Março de 2026",
+    title: "Regras de Transição da Aposentadoria: O Que Muda em 2027",
     excerpt:
-      "Com o avanço progressivo das regras de transição, muitos segurados estão perdendo prazos importantes. Veja como calcular sua melhor data para se aposentar em 2026.",
+      "Em 1º de janeiro de 2027, a regra comum exige 94/104 pontos e a idade progressiva passa a 60/65 anos. Entenda também os pedágios e o direito adquirido.",
     date: "15 de Março, 2026",
     category: "Aposentadoria",
-    tags: ["Reforma", "Transição", "INSS", "2026"],
+    tags: ["Reforma", "Transição", "INSS", "2027"],
     readTime: "8 min",
     keyTakeaways: [
       "Pedágio de 100% pode ser mais vantajoso que a regra por pontos em alguns casos",
-      "Mulheres com 59 anos e homens com 64 precisam agir antes que a idade suba novamente em 2027",
+      "Em 2027, a idade mínima progressiva comum é de 60 anos para mulheres e 65 para homens, com 30/35 anos de contribuição",
       "O planejamento previdenciário pode identificar a regra de transição ideal para cada caso",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: reformaImg,
     imageAlt:
       "Advogado especialista em direito previdenciário analisando documentos de aposentadoria e regras de transição",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "Com o avanço progressivo das regras de transição da Reforma da Previdência, o primeiro trimestre de 2026 marca um ponto crucial para milhares de segurados do INSS. As exigências estão mais rigorosas e a escolha da regra certa pode significar uma diferença de anos no tempo de espera — e milhares de reais no valor do benefício.",
+        text: "As mudanças anuais previstas na EC 103/2019 entram em vigor em 1º de janeiro de 2027, não em março. A regra comum de pontos exige 94 para mulheres e 104 para homens, além de 30 e 35 anos de contribuição. Na idade progressiva, os limites são 60 e 65 anos. A aplicação depende do histórico do segurado.",
       },
       {
         type: "heading",
-        text: "As 5 Regras de Transição Vigentes em 2026",
+        text: "As 5 Regras de Transição Vigentes em 2027",
       },
       {
         type: "paragraph",
@@ -2228,7 +2253,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "Em 2026, a pontuação exigida é de 93 pontos para mulheres e 103 para homens. A soma de idade + tempo de contribuição deve atingir esse mínimo. É a regra mais utilizada por quem começou a trabalhar cedo.",
+        text: "Em 2027, a pontuação exigida é de 94 pontos para mulheres e 104 para homens. A soma de idade + tempo de contribuição deve atingir esse mínimo. É a regra mais utilizada por quem começou a trabalhar cedo.",
       },
       {
         type: "subheading",
@@ -2236,7 +2261,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "A idade mínima em 2026 é de 59 anos e seis meses para mulheres e 64 anos e seis meses para homens, com tempo mínimo de 30 e 35 anos de contribuição, respectivamente. A cada ano, 6 meses são adicionados à idade mínima.",
+        text: "A idade mínima progressiva em 2027 é de 60 anos para mulheres e 65 anos para homens, com 30 e 35 anos de contribuição, respectivamente. Os homens atingem o limite de 65 anos em 2027; para mulheres, a elevação continua até 62 anos em 2031.",
       },
       {
         type: "subheading",
@@ -2264,21 +2289,21 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "highlight",
-        text: "Atenção: Cada regra de transição gera um valor de benefício diferente. A escolha errada pode reduzir seu benefício mensal em até 30%. Um planejamento previdenciário profissional é essencial.",
+        text: "Atenção: as regras de transição podem produzir valores diferentes. A comparação depende do histórico contributivo e não permite prometer um aumento ou percentual de perda.",
       },
       {
         type: "heading",
-        text: "Por Que Março de 2026 é um Momento Crítico?",
+        text: "O Que Muda em Janeiro de 2027 e Como Fica o Direito Adquirido?",
       },
       {
         type: "paragraph",
-        text: "Muitos segurados que completaram requisitos em 2025 não deram entrada no pedido a tempo. Agora, em 2026, precisam atender exigências maiores. Além disso, quem está próximo de completar os requisitos deve ficar atento: a cada 1º de janeiro, as regras ficam mais rigorosas.",
+        text: "Quem completou todos os requisitos em ano anterior preserva o direito adquirido à regra então cumprida, mesmo que faça o pedido depois. Para quem ainda não os completou, aplicam-se as exigências do ano em que os requisitos forem atendidos. Os pedágios de 50% e 100% não têm aumento anual de pontos ou de idade.",
       },
       {
         type: "list",
         items: [
-          "A pontuação sobe 1 ponto por ano (será 93/103 em 2027)",
-          "A idade mínima progressiva sobe 6 meses por ano",
+          "A pontuação sobe 1 ponto por ano (será 94/104 em 2027)",
+          "Para mulheres, a idade progressiva sobe seis meses por ano até 62 anos; para homens, fica em 65 anos a partir de 2027",
           "Períodos de contribuição informal ou rural podem ser reconhecidos judicialmente",
           "O INSS frequentemente erra nos cálculos — sempre peça uma segunda análise",
         ],
@@ -2314,7 +2339,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "auxilio-incapacidade-temporaria-2026-como-solicitar",
-    title: "Auxílio por Incapacidade Temporária em 2026: Como Solicitar e Evitar Indeferimento",
+    title: "Auxílio por Incapacidade Temporária em 2027: Requisitos e Valor",
     excerpt:
       "O antigo auxílio-doença agora é chamado de auxílio por incapacidade temporária. Saiba como funciona o pedido, a perícia e o que fazer se seu benefício for negado.",
     date: "10 de Março, 2026",
@@ -2323,18 +2348,19 @@ export const blogArticles: BlogArticle[] = [
     readTime: "6 min",
     keyTakeaways: [
       "O pedido pode ser acompanhado por advogado, que ajuda a organizar documentos e provas",
-      "A perícia médica por telemedicina foi ampliada em 2026 para mais municípios",
+      "A modalidade de avaliação depende das regras operacionais vigentes e da disponibilidade informada pelo INSS",
       "Recurso administrativo contra indeferimento tem prazo de 30 dias",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: auxilioImg,
     imageAlt:
       "Pessoa recebendo orientação médica sobre auxílio por incapacidade temporária do INSS",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "O auxílio por incapacidade temporária (antigo auxílio-doença) é um dos benefícios mais solicitados do INSS e também um dos mais indeferidos. Em 2026, mudanças no processo de perícia e no sistema digital trouxeram novidades que todo segurado precisa conhecer.",
+        text: "O auxílio por incapacidade temporária (antigo auxílio-doença) depende de incapacidade para o trabalho, qualidade de segurado e carência quando exigida. Não foi confirmada nesta atualização uma nova fórmula geral para 2027; procedimentos de perícia e análise documental devem seguir as normas vigentes.",
       },
       {
         type: "heading",
@@ -2350,7 +2376,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Requisitos para Concessão em 2026",
+        text: "Requisitos para Concessão em 2027",
       },
       {
         type: "list",
@@ -2393,7 +2419,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "O valor do auxílio por incapacidade temporária corresponde a 91% do salário de benefício, calculado com base na média de todas as contribuições desde julho de 1994. O piso é de R$ 1.621,00 (salário mínimo 2026) e o teto é de R$ 8.157,41.",
+        text: "Em regra, o auxílio corresponde a 91% do salário de benefício, observada a limitação à média dos últimos 12 salários de contribuição, ou dos existentes se forem menos. O piso e o teto aplicáveis a 2027 dependem dos valores oficiais; não se devem reutilizar os valores de 2026 como se fossem de 2027.",
       },
       {
         type: "heading",
@@ -2412,9 +2438,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "pensao-por-morte-2026-novas-regras-duracao",
-    title: "Pensão por Morte em 2026: Regras de Duração, Valor e Quem Tem Direito",
+    title: "Pensão por Morte em 2027: Regras de Duração, Valor e Quem Tem Direito",
     excerpt:
-      "A pensão por morte sofreu mudanças importantes após a Reforma. Entenda as regras de duração, quem são os dependentes e como calcular o valor do benefício em 2026.",
+      "A pensão por morte sofreu mudanças importantes após a Reforma. Entenda as regras de duração, quem são os dependentes e como calcular o valor do benefício em 2027.",
     date: "5 de Março, 2026",
     category: "Pensões",
     tags: ["Pensão", "Dependentes", "Óbito", "INSS"],
@@ -2424,16 +2450,17 @@ export const blogArticles: BlogArticle[] = [
       "A duração para cônjuges varia de 3 anos a vitalícia conforme a idade e tempo de casamento",
       "Filhos recebem até 21 anos (ou 24 se universitários, em alguns casos judiciais)",
     ],
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: pensaoImg,
     imageAlt:
       "Família analisando documentos financeiros sobre pensão por morte e planejamento previdenciário",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "highlight", text: "Atualização (Outubro 2026): a Instrução Normativa PRES/INSS nº 212/2026 passou a prever que o filho nascido após a morte do segurado pode receber pensão a partir da data do nascimento, desde que comprovada a filiação." },
       {
         type: "paragraph",
-        text: "A pensão por morte é um dos benefícios previdenciários mais importantes para a proteção da família. Após o falecimento de um segurado do INSS, seus dependentes podem ter direito a receber um valor mensal. Em 2026, as regras continuam seguindo o formato da Reforma da Previdência, com alguns detalhes que merecem atenção.",
+        text: "A pensão por morte é um dos benefícios previdenciários mais importantes para a proteção da família. Após o falecimento de um segurado do INSS, seus dependentes podem ter direito a receber um valor mensal. Em 2027, as regras continuam seguindo o formato da Reforma da Previdência, com alguns detalhes que merecem atenção.",
       },
       {
         type: "heading",
@@ -2457,7 +2484,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Como é Calculado o Valor da Pensão em 2026",
+        text: "Como é Calculado o Valor da Pensão em 2027",
       },
       {
         type: "paragraph",
@@ -2478,7 +2505,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "Se o valor calculado for inferior a um salário mínimo (R$ 1.621,00 em 2026), o beneficiário receberá o mínimo. Quando o dependente que gerou a cota perde a condição (ex: filho completa 21 anos), a cota não é redistribuída.",
+        text: "Se o valor calculado for inferior a um salário mínimo (valor de 2027 sujeito à confirmação oficial), o beneficiário receberá o mínimo. Quando o dependente que gerou a cota perde a condição (ex: filho completa 21 anos), a cota não é redistribuída.",
       },
       {
         type: "heading",
@@ -2552,9 +2579,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-rural-2026-como-comprovar",
-    title: "Aposentadoria Rural 2026: Como Comprovar Tempo de Trabalho no Campo",
+    title: "Aposentadoria Rural 2027: Como Comprovar Tempo de Trabalho no Campo",
     excerpt:
-      "Trabalhadores rurais têm regras diferenciadas para aposentadoria. Saiba como comprovar atividade rural, quais documentos são aceitos e os requisitos atualizados para 2026.",
+      "Trabalhadores rurais têm regras diferenciadas para aposentadoria. Saiba como comprovar atividade rural, quais documentos são aceitos e os requisitos atualizados para 2027.",
     date: "1 de Março, 2026",
     category: "Aposentadoria",
     tags: ["Rural", "Trabalhador do Campo", "INSS", "Comprovação"],
@@ -2564,15 +2591,16 @@ export const blogArticles: BlogArticle[] = [
       "Tempo de atividade rural de 15 anos pode ser comprovado por documentos e testemunhas",
       "Notas fiscais de produtor, contratos de arrendamento e declaração do sindicato são provas aceitas",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: ruralImg,
     imageAlt:
       "Casal de trabalhadores rurais em propriedade agrícola, representando aposentadoria rural no INSS",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "A aposentadoria rural é uma das modalidades mais importantes do sistema previdenciário brasileiro, beneficiando milhões de trabalhadores do campo. Em 2026, as regras continuam diferenciadas em relação à aposentadoria urbana, mas a comprovação do tempo de trabalho rural continua sendo o maior desafio.",
+        text: "A aposentadoria rural é uma das modalidades mais importantes do sistema previdenciário brasileiro, beneficiando milhões de trabalhadores do campo. Em 2027, as regras continuam diferenciadas em relação à aposentadoria urbana, mas a comprovação do tempo de trabalho rural continua sendo o maior desafio.",
       },
       {
         type: "heading",
@@ -2594,7 +2622,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Requisitos para Aposentadoria Rural em 2026",
+        text: "Requisitos para Aposentadoria Rural em 2027",
       },
       {
         type: "paragraph",
@@ -2686,9 +2714,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-especial-insalubridade-2026",
-    title: "Aposentadoria Especial por Insalubridade em 2026: Quem Tem Direito",
+    title: "Aposentadoria Especial por Insalubridade em 2027: Quem Tem Direito",
     excerpt:
-      "Profissionais expostos a agentes nocivos podem se aposentar mais cedo. Conheça as regras da aposentadoria especial em 2026, os agentes reconhecidos e como comprovar a exposição.",
+      "Profissionais expostos a agentes nocivos podem se aposentar mais cedo. Conheça as regras da aposentadoria especial em 2027, os agentes reconhecidos e como comprovar a exposição.",
     date: "22 de Março, 2026",
     category: "Aposentadoria",
     tags: ["Insalubridade", "Agentes Nocivos", "PPP", "LTCAT"],
@@ -2696,17 +2724,18 @@ export const blogArticles: BlogArticle[] = [
     keyTakeaways: [
       "Tempo mínimo de exposição: 15, 20 ou 25 anos conforme o grau de risco",
       "O PPP (Perfil Profissiográfico Previdenciário) é o documento principal de comprovação",
-      "Após a Reforma, exige-se também idade mínima de 55, 58 ou 60 anos conforme o risco",
+      "A decisão do STF na ADI 6309 afastou a idade mínima da aposentadoria especial; os demais requisitos e o enquadramento precisam ser conferidos",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: especialImg,
     imageAlt:
       "Trabalhador com equipamento de proteção individual em ambiente industrial, aposentadoria especial",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "A aposentadoria especial é destinada a trabalhadores que exercem atividades em condições prejudiciais à saúde ou à integridade física. Em 2026, as regras seguem as determinações da Reforma da Previdência, com exigências adicionais de idade mínima que não existiam antes.",
+        text: "A aposentadoria especial é destinada a trabalhadores que exercem atividades em condições prejudiciais à saúde ou à integridade física. Para 2027, deve ser considerada a decisão do STF na ADI 6309, que afastou a idade mínima criada pela Reforma. A comprovação da exposição e as demais regras não foram automaticamente eliminadas.",
       },
       {
         type: "heading",
@@ -2718,7 +2747,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Quem Tem Direito em 2026?",
+        text: "Quem Tem Direito em 2027?",
       },
       {
         type: "paragraph",
@@ -2742,19 +2771,19 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "Antes da Reforma de 2019, bastava comprovar o tempo de exposição. Agora, além do tempo, é necessário cumprir uma idade mínima:",
+        text: "A Reforma instituiu idades de 55, 58 e 60 anos, mas o STF invalidou essa exigência na ADI 6309. O tempo de efetiva exposição continua necessário, conforme o enquadramento legal:",
       },
       {
         type: "list",
         items: [
-          "Risco alto (15 anos de exposição): idade mínima de 55 anos — Ex: mineração subterrânea",
-          "Risco médio (20 anos de exposição): idade mínima de 58 anos — Ex: mineração em superfície, amianto",
-          "Risco baixo (25 anos de exposição): idade mínima de 60 anos — Ex: ruído, calor, agentes químicos",
+          "15 anos de efetiva exposição nas atividades legalmente enquadradas nessa duração",
+          "20 anos de efetiva exposição nas atividades legalmente enquadradas nessa duração",
+          "25 anos de efetiva exposição nas atividades legalmente enquadradas nessa duração",
         ],
       },
       {
         type: "highlight",
-        text: "Regra de transição por pontos: quem já trabalhava antes da Reforma pode usar o sistema de pontos — 66 pontos (15 anos), 76 pontos (20 anos) ou 86 pontos (25 anos) em 2026.",
+        text: "Regra de transição por pontos: quem já trabalhava antes da Reforma pode usar o sistema de pontos — 66 pontos (15 anos), 76 pontos (20 anos) ou 86 pontos (25 anos) em 2027.",
       },
       {
         type: "heading",
@@ -2801,7 +2830,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-pcd-por-idade-tempo-contribuicao-2026",
-    title: "Aposentadoria da Pessoa com Deficiência (PCD): Por Idade e Por Tempo de Contribuição em 2026",
+    title: "Aposentadoria da Pessoa com Deficiência (PCD): Por Idade e Por Tempo de Contribuição em 2027",
     excerpt:
       "A aposentadoria da pessoa com deficiência tem regras próprias e mais favoráveis que a regra geral. Conheça os requisitos por idade e por tempo de contribuição, o diagnóstico previdenciário e como garantir esse direito.",
     date: "20 de Março, 2026",
@@ -2814,15 +2843,16 @@ export const blogArticles: BlogArticle[] = [
       "O diagnóstico previdenciário é essencial para comprovar o grau e a duração da deficiência perante o INSS",
       "Contribuintes individuais com deficiência também têm direito à aposentadoria PCD",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: pcdImg,
     imageAlt:
       "Pessoa com deficiência em consulta com advogado previdenciário sobre aposentadoria PCD",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "A Lei Complementar nº 142/2013 garantiu à pessoa com deficiência regras diferenciadas para aposentadoria, reconhecendo que esses segurados enfrentam barreiras adicionais no mercado de trabalho. Em 2026, essas regras seguem vigentes e representam um dos benefícios mais importantes do sistema previdenciário brasileiro.",
+        text: "A Lei Complementar nº 142/2013 garantiu à pessoa com deficiência regras diferenciadas para aposentadoria, reconhecendo que esses segurados enfrentam barreiras adicionais no mercado de trabalho. Em 2027, essas regras seguem vigentes e representam um dos benefícios mais importantes do sistema previdenciário brasileiro.",
       },
       {
         type: "heading",
@@ -2948,7 +2978,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-especial-ruido-contribuinte-individual-2026",
-    title: "Aposentadoria Especial por Exposição ao Ruído e Tempo Especial para Contribuintes Individuais em 2026",
+    title: "Aposentadoria Especial por Exposição ao Ruído e Tempo Especial para Contribuintes Individuais em 2027",
     excerpt:
       "Trabalhadores expostos ao ruído acima de 85 dB podem ter direito à aposentadoria especial. Saiba também como contribuintes individuais podem conseguir o reconhecimento de tempo especial no INSS.",
     date: "18 de Março, 2026",
@@ -2956,17 +2986,18 @@ export const blogArticles: BlogArticle[] = [
     tags: ["Ruído", "85 dB", "Tempo Especial", "Autônomo"],
     readTime: "8 min",
     keyTakeaways: [
-      "Exposição a ruído acima de 85 dB pode permitir aposentadoria especial com 25 anos de atividade especial, observadas a idade mínima ou a pontuação exigidas após a Reforma",
+      "Exposição ao ruído exige prova técnica e aplicação do limite da época; a ADI 6309 afastou a idade mínima, sem eliminar os demais requisitos",
       "O uso de EPI não descaracteriza a exposição ao ruído para fins de aposentadoria especial (decisão do STF)",
       "Contribuintes individuais podem ter tempo especial reconhecido judicialmente, mesmo sem vínculo CLT",
       "O PPP e o LTCAT são documentos indispensáveis para comprovar a exposição",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: ruidoImg,
     imageAlt:
       "Trabalhador usando proteção auricular em ambiente industrial com exposição a ruído ocupacional",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "A exposição ocupacional ao ruído é uma das causas mais comuns de aposentadoria especial no Brasil. Milhões de trabalhadores em indústrias, construção civil, mineração e transporte convivem diariamente com níveis sonoros prejudiciais à saúde. Além disso, uma questão pouco conhecida é que contribuintes individuais (autônomos) também podem ter direito ao reconhecimento de tempo especial.",
@@ -2984,7 +3015,7 @@ export const blogArticles: BlogArticle[] = [
         items: [
           "Até 05/03/1997: acima de 80 dB era considerado especial",
           "De 06/03/1997 a 18/11/2003: acima de 90 dB",
-          "A partir de 19/11/2003: acima de 85 dB (regra atual vigente em 2026)",
+          "A partir de 19/11/2003: acima de 85 dB (regra atual vigente em 2027)",
         ],
       },
       {
@@ -3013,7 +3044,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Requisitos em 2026",
+        text: "Requisitos em 2027",
       },
       {
         type: "paragraph",
@@ -3023,8 +3054,8 @@ export const blogArticles: BlogArticle[] = [
         type: "list",
         items: [
           "25 anos de efetiva exposição ao agente nocivo",
-          "86 pontos (soma de idade + tempo de contribuição) em 2026",
-          "Ou, para quem completou os requisitos antes da Reforma: idade mínima de 60 anos + 25 anos de exposição",
+          "86 pontos (soma de idade + tempo de contribuição) em 2027",
+          "Quem completou todos os requisitos antes da Reforma preserva o direito adquirido, sem idade mínima adicional",
         ],
       },
       {
@@ -3106,32 +3137,33 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "bpc-loas-2026-quem-tem-direito-como-solicitar",
-    title: "BPC LOAS em 2026: Quem Tem Direito e Como Solicitar o Benefício",
+    title: "BPC LOAS em 2027: Quem Tem Direito e Como Solicitar o Benefício",
     excerpt:
-      "O Benefício de Prestação Continuada (BPC/LOAS) garante um salário mínimo mensal para idosos e pessoas com deficiência de baixa renda. Saiba quem tem direito e como dar entrada em 2026.",
+      "O Benefício de Prestação Continuada (BPC/LOAS) garante um salário mínimo mensal para idosos e pessoas com deficiência de baixa renda. Saiba quem tem direito e como dar entrada em 2027.",
     date: "24 de Março, 2026",
     category: "BPC/LOAS",
     tags: ["BPC", "LOAS", "Baixa Renda", "CadÚnico"],
     readTime: "7 min",
     keyTakeaways: [
       "Idosos acima de 65 anos e pessoas com deficiência de longo prazo podem requerer o BPC",
-      "A renda per capita familiar deve ser inferior a 1/4 do salário mínimo (R$ 405,25 em 2026)",
+      "A renda per capita familiar deve ser inferior a 1/4 do salário mínimo (calculado sobre o salário mínimo oficial de 2027)",
       "Não é necessário ter contribuído ao INSS para receber o BPC/LOAS",
       "O benefício precisa ser revisado a cada 2 anos pelo INSS",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: bpcLoasImg,
     imageAlt:
       "Idoso brasileiro recebendo orientação sobre BPC LOAS em escritório de advocacia previdenciária",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O Benefício de Prestação Continuada (BPC), previsto na Lei Orgânica da Assistência Social (LOAS), é um dos benefícios assistenciais mais importantes do Brasil. Ele garante o pagamento de um salário mínimo mensal para idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem não ter meios de prover a própria manutenção.",
       },
       {
         type: "heading",
-        text: "Quem Tem Direito ao BPC/LOAS em 2026?",
+        text: "Quem Tem Direito ao BPC/LOAS em 2027?",
       },
       {
         type: "paragraph",
@@ -3169,11 +3201,11 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Como Calcular a Renda Familiar em 2026",
+        text: "Como Calcular a Renda Familiar em 2027",
       },
       {
         type: "paragraph",
-        text: "Com o salário mínimo de R$ 1.621,00 em 2026, a renda per capita máxima para ter direito ao BPC é de R$ 405,25 por pessoa. Entram no cálculo: cônjuge, filhos, enteados e irmãos que residam no mesmo domicílio.",
+        text: "Em 2027, a referência legal de renda do BPC permanece em até 1/4 do salário mínimo por pessoa, sem excluir outros elementos de vulnerabilidade e as hipóteses legais de exclusão de renda. O valor em reais depende do mínimo oficial. O grupo familiar segue o art. 20, § 1º, da Lei 8.742/1993: não abrange automaticamente todas as pessoas da casa.",
       },
       {
         type: "paragraph",
@@ -3216,9 +3248,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "revisao-beneficio-inss-2026-aumento-aposentadoria",
-    title: "Revisão de Benefício do INSS em 2026: Como Aumentar Sua Aposentadoria",
+    title: "Revisão de Benefício do INSS em 2027: Quando Pode Ser Cabível",
     excerpt:
-      "Milhares de aposentados têm direito a revisões que podem aumentar significativamente o valor da aposentadoria. Conheça as principais teses revisionais vigentes em 2026.",
+      "Milhares de aposentados têm direito a revisões que podem aumentar significativamente o valor da aposentadoria. Conheça as principais teses revisionais vigentes em 2027.",
     date: "23 de Março, 2026",
     category: "Revisão",
     tags: ["Revisão", "Teses Revisionais", "Aumento", "INSS"],
@@ -3229,27 +3261,28 @@ export const blogArticles: BlogArticle[] = [
       "Revisões podem aumentar aposentadorias em até 40% dependendo do caso",
       "Erros no CNIS (extrato previdenciário) podem reduzir o valor do benefício",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: revisaoImg,
     imageAlt:
       "Profissional calculando revisão de benefício do INSS com documentos e calculadora",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "A revisão de benefício é um direito de todo segurado que acredita que o valor da sua aposentadoria foi calculado incorretamente ou que existem teses jurídicas que podem melhorar o valor recebido. Em 2026, diversas revisões continuam sendo aplicadas pelos tribunais brasileiros.",
+        text: "A revisão de benefício é um direito de todo segurado que acredita que o valor da sua aposentadoria foi calculado incorretamente ou que existem teses jurídicas que podem melhorar o valor recebido. Em 2027, diversas revisões continuam sendo aplicadas pelos tribunais brasileiros.",
       },
       {
         type: "heading",
-        text: "Principais Revisões Disponíveis em 2026",
+        text: "Principais Revisões Disponíveis em 2027",
       },
       {
         type: "subheading",
-        text: "Revisão da Vida Toda (Tema 999 do STF)",
+        text: "Revisão da Vida Toda: Tema 1102 do STF e ADIs 2.110/2.111",
       },
       {
         type: "paragraph",
-        text: "A revisão da vida toda permite que o segurado inclua no cálculo do benefício os salários de contribuição anteriores a julho de 1994. Isso é vantajoso para quem tinha salários altos antes do Plano Real e viu seu benefício ser calculado apenas com as contribuições posteriores.",
+        text: "No Tema 1102 e nas ADIs 2.110/2.111, o STF firmou a obrigatoriedade da regra de transição do art. 3º da Lei 9.876/1999 para os segurados abrangidos. Não há opção geral pela revisão da vida toda apenas porque outro cálculo seria maior. Processos anteriores e efeitos da modulação exigem análise específica.",
       },
       {
         type: "subheading",
@@ -3299,15 +3332,15 @@ export const blogArticles: BlogArticle[] = [
     ],
   faq: [
     { question: "Aposentadoria concedida por acordo judicial pode ser revisada?", answer: "Depende. Se o acordo incluiu cláusula de renúncia à revisão, não será possível. Caso contrário, o prazo de 10 anos se aplica normalmente." },
-    { question: "Revisão da vida toda ainda é possível em 2026?", answer: "Sim, desde que dentro do prazo decadencial de 10 anos e que as contribuições anteriores a julho/1994 sejam mais vantajosas ao cálculo." },
+    { question: "Revisão da vida toda ainda é possível em 2027?", answer: "Não existe um direito geral à revisão da vida toda pelo simples fato de haver contribuições anteriores a julho de 1994. O Tema 1102 do STF tornou obrigatória a regra de transição para os segurados abrangidos; situações processuais e a modulação devem ser examinadas individualmente." },
     { question: "Erro de digitação no nome pode afetar o valor da aposentadoria?", answer: "Indiretamente, sim. Erros cadastrais podem fazer com que contribuições não sejam computadas. A correção é feita pela retificação do CNIS." }
   ]
   },
   {
     slug: "auxilio-acidente-2026-quem-tem-direito-valor",
-    title: "Auxílio-Acidente em 2026: Quem Tem Direito, Valor e Como Solicitar",
+    title: "Auxílio-Acidente em 2027: Quem Tem Direito, Valor e Como Solicitar",
     excerpt:
-      "O auxílio-acidente é um benefício pago ao trabalhador que sofre acidente e fica com sequelas permanentes. Entenda quem tem direito, quanto recebe e como pedir em 2026.",
+      "O auxílio-acidente é um benefício pago ao trabalhador que sofre acidente e fica com sequelas permanentes. Entenda quem tem direito, quanto recebe e como pedir em 2027.",
     date: "21 de Março, 2026",
     category: "Auxílio-Acidente",
     tags: ["Acidente", "Sequela", "Indenização", "INSS"],
@@ -3318,12 +3351,13 @@ export const blogArticles: BlogArticle[] = [
       "Somente segurados empregados, avulsos e segurados especiais têm direito",
       "A sequela deve reduzir permanentemente a capacidade para o trabalho",
     ],
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: auxAcidenteImg,
     imageAlt:
       "Trabalhador brasileiro em consulta com advogado previdenciário sobre auxílio-acidente e documentos",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "highlight", text: "Atualização (Outubro 2026): com a Instrução Normativa PRES/INSS nº 212/2026, a lista de sequelas usada pelo INSS no auxílio-acidente passou a ser exemplificativa. Sequelas não listadas também podem ser analisadas." },
       {
         type: "paragraph",
@@ -3331,7 +3365,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Requisitos para o Auxílio-Acidente em 2026",
+        text: "Requisitos para o Auxílio-Acidente em 2027",
       },
       {
         type: "list",
@@ -3387,9 +3421,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "diagnostico-previdenciario-2026-planejamento-aposentadoria",
-    title: "Diagnóstico Previdenciário em 2026: Planeje Sua Aposentadoria com Segurança",
+    title: "Diagnóstico Previdenciário em 2027: Planeje Sua Aposentadoria com Segurança",
     excerpt:
-      "O diagnóstico previdenciário é a ferramenta essencial para quem quer se aposentar com o melhor benefício possível. Saiba como funciona e por que é indispensável em 2026.",
+      "O diagnóstico previdenciário é a ferramenta essencial para quem quer se aposentar com o melhor benefício possível. Saiba como funciona e por que é indispensável em 2027.",
     date: "19 de Março, 2026",
     category: "Planejamento",
     tags: ["Planejamento", "Diagnóstico", "Simulação", "Aposentadoria"],
@@ -3400,12 +3434,13 @@ export const blogArticles: BlogArticle[] = [
       "Calcula o valor estimado do benefício em diferentes cenários",
       "Evita aposentadorias precipitadas que resultam em valores menores",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: diagnosticoImg,
     imageAlt:
       "Advogado previdenciário realizando diagnóstico previdenciário com gráficos e documentos de aposentadoria",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O diagnóstico previdenciário é uma análise completa e personalizada da vida contributiva do segurado. Ele mapeia todos os vínculos empregatícios, contribuições, tempo de serviço e condições especiais para determinar a melhor estratégia de aposentadoria.",
@@ -3420,7 +3455,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Por Que Fazer um Diagnóstico em 2026?",
+        text: "Por Que Fazer um Diagnóstico em 2027?",
       },
       {
         type: "list",
@@ -3482,9 +3517,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-por-invalidez-2026-requisitos-valor",
-    title: "Aposentadoria por Invalidez em 2026: Requisitos, Valor e Direitos do Segurado",
+    title: "Aposentadoria por Invalidez em 2027: Requisitos, Valor e Direitos do Segurado",
     excerpt:
-      "A aposentadoria por incapacidade permanente (antiga invalidez) garante renda a quem não pode mais trabalhar. Conheça os requisitos, valores e como evitar o indeferimento em 2026.",
+      "A aposentadoria por incapacidade permanente (antiga invalidez) garante renda a quem não pode mais trabalhar. Conheça os requisitos, valores e como evitar o indeferimento em 2027.",
     date: "17 de Março, 2026",
     category: "Incapacidade",
     tags: ["Invalidez", "Incapacidade Permanente", "Perícia", "INSS"],
@@ -3495,19 +3530,20 @@ export const blogArticles: BlogArticle[] = [
       "A carência é de 12 contribuições, exceto para acidentes e doenças graves",
       "O INSS pode convocar o segurado para perícia de reavaliação a qualquer momento",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: invalidezImg,
     imageAlt:
       "Pessoa com incapacidade permanente recebendo orientação sobre aposentadoria por invalidez no INSS",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "A aposentadoria por incapacidade permanente, popularmente conhecida como aposentadoria por invalidez, é concedida ao segurado que, por doença ou acidente, está total e definitivamente incapaz de exercer qualquer atividade laboral. Em 2026, as regras seguem as alterações trazidas pela Reforma da Previdência.",
+        text: "A aposentadoria por incapacidade permanente, popularmente conhecida como aposentadoria por invalidez, é concedida ao segurado que, por doença ou acidente, está total e definitivamente incapaz de exercer qualquer atividade laboral. Em 2027, as regras seguem as alterações trazidas pela Reforma da Previdência.",
       },
       {
         type: "heading",
-        text: "Requisitos para Aposentadoria por Invalidez em 2026",
+        text: "Requisitos para Aposentadoria por Invalidez em 2027",
       },
       {
         type: "list",
@@ -3572,7 +3608,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "tempo-contribuicao-inss-2026-como-calcular",
-    title: "Tempo de Contribuição ao INSS em 2026: Como Calcular e Contar Períodos",
+    title: "Tempo de Contribuição ao INSS em 2027: Como Calcular e Contar Períodos",
     excerpt: "Saiba como calcular seu tempo de contribuição, incluir períodos especiais e evitar perdas que podem atrasar sua aposentadoria.",
     date: "22 de Março, 2026",
     category: "Aposentadoria",
@@ -3584,18 +3620,19 @@ export const blogArticles: BlogArticle[] = [
       "Erros no CNIS podem omitir anos inteiros de contribuição",
       "O planejamento previdenciário identifica períodos perdidos e a melhor estratégia",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: tempoContribuicaoImg,
     imageAlt: "Advogado previdenciário analisando tempo de contribuição e documentos do INSS",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "O tempo de contribuição é o principal requisito para a maioria das aposentadorias do INSS. No entanto, muitos segurados não sabem que existem períodos que podem ser incluídos no cálculo e que, se ignorados, podem atrasar a concessão do benefício em anos.",
       },
       {
         type: "heading",
-        text: "Como Funciona o Tempo de Contribuição em 2026",
+        text: "Como Funciona o Tempo de Contribuição em 2027",
       },
       {
         type: "paragraph",
@@ -3666,7 +3703,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "doenca-ocupacional-burnout-inss-2026",
-    title: "Doença Ocupacional e Burnout: Direitos no INSS em 2026",
+    title: "Doença Ocupacional e Burnout: Direitos no INSS em 2027",
     excerpt: "Burnout, LER/DORT e doenças ocupacionais garantem benefícios específicos no INSS. Veja como comprovar e quais são seus direitos.",
     date: "20 de Março, 2026",
     category: "Direitos Previdenciários",
@@ -3678,14 +3715,15 @@ export const blogArticles: BlogArticle[] = [
       "O segurado com doença ocupacional tem estabilidade de 12 meses após alta",
       "É fundamental ter laudos médicos detalhados que estabeleçam o nexo causal",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: doencaOcupacionalImg,
     imageAlt: "Trabalhadora com dor nas costas no ambiente de trabalho representando doença ocupacional",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "As doenças ocupacionais são aquelas causadas ou agravadas pelo ambiente de trabalho. Em 2026, com o aumento de diagnósticos de Burnout, LER/DORT e transtornos psiquiátricos relacionados ao trabalho, cresce a demanda por benefícios previdenciários específicos.",
+        text: "As doenças ocupacionais são aquelas causadas ou agravadas pelo ambiente de trabalho. O reconhecimento de Burnout, LER/DORT e outros transtornos como doenças ocupacionais depende das provas do nexo com o trabalho. Esta atualização não confirma mudança geral nos requisitos para 2027.",
       },
       {
         type: "heading",
@@ -3752,8 +3790,8 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "salario-maternidade-inss-2026-quem-tem-direito",
-    title: "Salário-Maternidade em 2026: Quem Tem Direito e Como Funciona",
-    excerpt: "Entenda quem pode receber o salário-maternidade em 2026, qual o valor, duração e como solicitar esse benefício do INSS.",
+    title: "Salário-Maternidade em 2027: Quem Tem Direito e Como Funciona",
+    excerpt: "Entenda quem pode receber o salário-maternidade em 2027, qual o valor, duração e como solicitar esse benefício do INSS.",
     date: "18 de Março, 2026",
     category: "Direitos Previdenciários",
     tags: ["Maternidade", "Gestante", "Adoção", "INSS"],
@@ -3764,14 +3802,15 @@ export const blogArticles: BlogArticle[] = [
       "O benefício também cobre casos de aborto espontâneo (14 dias) e natimorto (120 dias)",
       "O valor para empregadas CLT corresponde à remuneração integral",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: salarioMaternidadeImg,
     imageAlt: "Mãe segurando bebê recém-nascido representando salário-maternidade e direitos previdenciários",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "O salário-maternidade é um benefício previdenciário pago à segurada do INSS durante o período de afastamento por motivo de parto, adoção, guarda judicial ou aborto não criminoso. Em 2026, as regras permanecem com ajustes importantes que todo segurado precisa conhecer.",
+        text: "O salário-maternidade é um benefício previdenciário pago à segurada do INSS durante o período de afastamento por motivo de parto, adoção, guarda judicial ou aborto não criminoso. Não foi confirmada nesta atualização uma nova fórmula geral de salário-maternidade para 2027. A categoria da segurada e as normas aplicáveis ao fato gerador continuam determinantes.",
       },
       {
         type: "heading",
@@ -3812,15 +3851,15 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "heading",
-        text: "Valor do Benefício em 2026",
+        text: "Valor do Benefício em 2027",
       },
       {
         type: "paragraph",
-        text: "O valor varia conforme a categoria: empregadas CLT recebem a remuneração integral; domésticas recebem o último salário de contribuição; contribuintes individuais e facultativas recebem a média dos 12 últimos salários; seguradas especiais recebem 1 salário mínimo (R$ 1.621,00 em 2026).",
+        text: "O valor varia conforme a categoria: empregadas CLT recebem a remuneração integral; domésticas recebem o último salário de contribuição; contribuintes individuais e facultativas recebem a média dos 12 últimos salários; seguradas especiais recebem 1 salário mínimo (valor de 2027 sujeito à confirmação oficial).",
       },
       {
         type: "highlight",
-        text: "O salário-maternidade não pode ser inferior ao salário mínimo de R$ 1.621,00 e pode chegar ao teto do INSS de R$ 8.157,41.",
+        text: "O salário-maternidade segue a fórmula da categoria da segurada. Para empregadas, corresponde à remuneração integral e não tem o teto do RGPS como limite geral. Os parâmetros monetários de 2027 dependem da publicação oficial.",
       },
       {
         type: "heading",
@@ -3847,7 +3886,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "contribuinte-individual-inss-2026-direitos-aposentadoria",
-    title: "Contribuinte Individual (Autônomo) no INSS em 2026: Direitos e Aposentadoria",
+    title: "Contribuinte Individual (Autônomo) no INSS em 2027: Direitos e Aposentadoria",
     excerpt: "Trabalhador autônomo, MEI ou profissional liberal? Saiba como contribuir corretamente ao INSS e garantir sua aposentadoria.",
     date: "16 de Março, 2026",
     category: "Aposentadoria",
@@ -3859,24 +3898,25 @@ export const blogArticles: BlogArticle[] = [
       "MEI contribui com 5% do salário mínimo e tem cobertura previdenciária básica",
       "É possível complementar contribuições passadas para melhorar o valor do benefício",
     ],
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: contribuinteIndividualImg,
     imageAlt: "Idoso recebendo pagamento de benefício previdenciário em agência bancária",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "highlight", text: "Atualização (Outubro 2026): pela Instrução Normativa PRES/INSS nº 212/2026, contribuições com alíquota de 5%, 11% ou 12% contam para aposentadoria por idade, mas exigem complementação até 20% para aposentadoria por tempo de contribuição." },
       {
         type: "paragraph",
-        text: "Milhões de brasileiros trabalham como autônomos, profissionais liberais ou microempreendedores individuais (MEI). Em 2026, é fundamental entender as regras de contribuição ao INSS para garantir acesso a benefícios como aposentadoria, auxílio-doença e salário-maternidade.",
+        text: "Milhões de brasileiros trabalham como autônomos, profissionais liberais ou microempreendedores individuais (MEI). Em 2027, é fundamental entender as regras de contribuição ao INSS para garantir acesso a benefícios como aposentadoria, auxílio-doença e salário-maternidade.",
       },
       {
         type: "heading",
-        text: "Formas de Contribuição em 2026",
+        text: "Formas de Contribuição em 2027",
       },
       {
         type: "list",
         items: [
-          "Plano Normal (20%): alíquota sobre a renda, entre o mínimo de R$ 1.518,00 e o teto de R$ 8.157,41. Dá acesso a todas as aposentadorias.",
+          "Plano Normal (20%): contribuição sobre a remuneração, respeitados o mínimo e o teto vigentes. Os valores de 2027 dependem da publicação oficial; o direito a cada aposentadoria exige os demais requisitos.",
           "Plano Simplificado (11%): R$ 166,98/mês (11% do mínimo). Dá direito apenas à aposentadoria por idade.",
           "MEI (5%): R$ 75,90/mês (5% do mínimo). Direito à aposentadoria por idade com valor de 1 salário mínimo.",
         ],
@@ -3931,30 +3971,31 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-professor-2026-regras-requisitos",
-    title: "Aposentadoria do Professor em 2026: Regras Especiais e Requisitos",
-    excerpt: "Professores têm regras diferenciadas de aposentadoria. Conheça os requisitos atualizados para 2026 e como garantir seu direito.",
+    title: "Aposentadoria do Professor em 2027: Regras Especiais e Requisitos",
+    excerpt: "Professores têm regras diferenciadas de aposentadoria. Conheça os requisitos atualizados para 2027 e como garantir seu direito.",
     date: "14 de Março, 2026",
     category: "Aposentadoria",
     tags: ["Professor", "Magistério", "Educação", "Regras Especiais"],
     readTime: "7 min",
     keyTakeaways: [
       "Professores da educação básica têm redução de 5 anos nos requisitos",
-      "A regra de transição por pontos exige 87 pontos (mulheres) e 97 (homens) em 2026",
+      "A regra de transição por pontos exige 89 pontos (mulheres) e 97 (homens) em 2027",
       "Apenas magistério em educação infantil, fundamental e médio conta como tempo especial",
       "Atividades de direção, coordenação e assessoramento pedagógico também contam",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: aposentadoriaProfessorImg,
     imageAlt: "Professor em sala de aula representando aposentadoria especial do magistério",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
         text: "Os professores que exercem funções de magistério na educação infantil, ensino fundamental e ensino médio possuem regras diferenciadas para aposentadoria, com redução de 5 anos nos requisitos de idade e tempo de contribuição em relação às regras gerais.",
       },
       {
         type: "heading",
-        text: "Regras de Transição para Professores em 2026",
+        text: "Regras de Transição para Professores em 2027",
       },
       {
         type: "subheading",
@@ -3962,7 +4003,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "Em 2026, a pontuação exigida para professores é de 87 pontos para mulheres e 97 pontos para homens (soma de idade + tempo de contribuição em magistério). O tempo mínimo em magistério é de 25 anos para mulheres e 30 para homens.",
+        text: "Em 2027, a pontuação exigida para professores é de 89 pontos para mulheres e 99 pontos para homens (soma de idade + tempo de contribuição em magistério). O tempo mínimo em magistério é de 25 anos para mulheres e 30 para homens.",
       },
       {
         type: "subheading",
@@ -3970,7 +4011,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         type: "paragraph",
-        text: "A idade mínima para professores em 2026 é de 54 anos e seis meses para mulheres e 59 anos e seis meses para homens, mantendo o tempo mínimo de 25 e 30 anos de contribuição em magistério, respectivamente.",
+        text: "A idade mínima para professores em 2027 é de 55 anos para mulheres e 60 anos para homens, mantendo o tempo mínimo de 25 e 30 anos de contribuição em magistério, respectivamente.",
       },
       {
         type: "subheading",
@@ -4023,7 +4064,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "cnis-erros-correcao-2026-como-resolver",
-    title: "CNIS com Erros em 2026: Como Identificar e Corrigir para Não Perder Benefícios",
+    title: "CNIS com Erros em 2027: Como Identificar e Corrigir para Não Perder Benefícios",
     excerpt: "Seu CNIS pode conter erros que prejudicam sua aposentadoria. Saiba como identificar e corrigir vínculos, contribuições e pendências.",
     date: "12 de Março, 2026",
     category: "Planejamento",
@@ -4035,14 +4076,15 @@ export const blogArticles: BlogArticle[] = [
       "A retificação pode ser feita administrativamente ou judicialmente",
       "Manter documentos como carteira de trabalho e holerites é fundamental para comprovar",
     ],
-    lastUpdated: "Março 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     image: cnisAnaliseImg,
     imageAlt: "Especialista analisando cadastro previdenciário e documentos para correção de erros no CNIS",
     author: "Thiago Cantarelli",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       {
         type: "paragraph",
-        text: "O Cadastro Nacional de Informações Sociais (CNIS) é o extrato que reúne todo o histórico de contribuições e vínculos do trabalhador junto ao INSS. Em 2026, é o documento mais importante na análise de qualquer pedido de benefício previdenciário — e erros nele podem custar anos de atraso.",
+        text: "O Cadastro Nacional de Informações Sociais (CNIS) é o extrato que reúne todo o histórico de contribuições e vínculos do trabalhador junto ao INSS. Em 2027, é o documento mais importante na análise de qualquer pedido de benefício previdenciário — e erros nele podem custar anos de atraso.",
       },
       {
         type: "heading",
@@ -4176,9 +4218,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "autismo-aposentadoria-pessoa-com-deficiencia",
     title: "Qual Grau de Autismo Aposenta? Entenda a Aposentadoria da Pessoa com Deficiência",
-    seoTitle: "Qual Grau de Autismo Aposenta? Regras do INSS 2026 | Cantarelli",
+    seoTitle: "Qual Grau de Autismo Aposenta? Regras do INSS 2027 | Cantarelli",
     metaDescription: "Qual grau de autismo aposenta? Entenda a aposentadoria da pessoa com deficiência para autistas, graus leve, moderado e grave, e como comprovar no INSS.",
     excerpt: "Pessoas com Transtorno do Espectro Autista (TEA) podem ter direito à aposentadoria por deficiência com tempo reduzido. Entenda os critérios e como garantir o benefício.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Autismo",
     tags: ["Autismo", "TEA", "PCD", "Deficiência", "INSS"],
     readTime: "8 min",
@@ -4191,6 +4234,7 @@ export const blogArticles: BlogArticle[] = [
     image: autismoPcdImg,
     imageAlt: "Mãe abraçando criança com autismo, representando direitos previdenciários da pessoa com deficiência",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "O Transtorno do Espectro Autista (TEA) é reconhecido como deficiência para fins previdenciários, o que garante à pessoa com autismo o direito de se aposentar com requisitos diferenciados. A Lei Complementar 142/2013 assegura tempo de contribuição reduzido para pessoas com deficiência." },
       { type: "heading", text: "Como Funciona a Aposentadoria por Deficiência?" },
       { type: "paragraph", text: "A aposentadoria da pessoa com deficiência é diferente da aposentadoria por invalidez. Nela, o segurado não precisa estar incapaz para trabalhar — basta comprovar a deficiência e cumprir o tempo mínimo de contribuição, que varia conforme o grau avaliado." },
@@ -4224,9 +4268,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "processo-auxilio-acidente-justica-prazos",
     title: "Como Funciona um Processo de Auxílio-Acidente na Justiça? Entenda os Prazos",
-    seoTitle: "Quanto Tempo Demora um Processo de Auxílio-Acidente? 2026 | Cantarelli",
+    seoTitle: "Quanto Tempo Demora um Processo de Auxílio-Acidente? 2027 | Cantarelli",
     metaDescription: "Quanto tempo demora um processo de auxílio-acidente na Justiça? Veja as etapas, a perícia judicial, os atrasados e quando buscar um advogado previdenciário.",
     excerpt: "Teve o auxílio-acidente negado pelo INSS? Entenda como funciona o processo judicial, quais os prazos envolvidos e como um advogado pode ajudar.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Auxílio-Acidente",
     tags: ["Auxílio-Acidente", "Processo Judicial", "INSS", "Prazos"],
     readTime: "7 min",
@@ -4239,6 +4284,7 @@ export const blogArticles: BlogArticle[] = [
     image: processoAuxAcidenteImg,
     imageAlt: "Tribunal com balança da justiça e martelo, representando processo judicial de auxílio-acidente",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Quando o INSS nega o auxílio-acidente, muitos segurados ficam sem saber o que fazer. A boa notícia é que é possível recorrer à Justiça para que o pedido seja reexaminado. Entenda como funciona o processo e quais são os prazos envolvidos." },
       { type: "heading", text: "O Que é o Auxílio-Acidente?" },
       { type: "paragraph", text: "O auxílio-acidente é um benefício indenizatório pago pelo INSS ao segurado que sofreu um acidente (de qualquer natureza) ou desenvolveu doença que resultou em redução permanente da capacidade para o trabalho. Ele é pago junto com o salário, como uma espécie de compensação." },
@@ -4267,6 +4313,7 @@ export const blogArticles: BlogArticle[] = [
     slug: "salario-maternidade-desempregada-quem-tem-direito",
     title: "Salário-Maternidade para Desempregada: Quem Tem Direito?",
     excerpt: "Ficou desempregada e descobriu a gravidez? Saiba que você pode ter direito ao salário-maternidade mesmo sem estar trabalhando. Entenda os requisitos.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
     tags: ["Salário-Maternidade", "Desempregada", "INSS", "Gestante"],
     readTime: "6 min",
@@ -4274,11 +4321,12 @@ export const blogArticles: BlogArticle[] = [
       "A segurada desempregada pode ter direito ao salário-maternidade durante o período de graça do INSS.",
       "O período de graça é de 12 meses após a demissão, podendo ser estendido para 24 ou 36 meses em alguns casos.",
       "É necessário ter cumprido a carência mínima de 10 contribuições mensais.",
-      "O valor do benefício é calculado com base nas últimas contribuições, com piso de um salário mínimo (R$ 1.621,00 em 2026)."
+      "O valor do benefício é calculado com base nas últimas contribuições, com piso de um salário mínimo (valor de 2027 sujeito à confirmação oficial)."
     ],
     image: salMatDesempregadaImg,
     imageAlt: "Mulher analisando documentos sobre direito ao salário-maternidade para desempregadas",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Perder o emprego durante a gravidez ou descobrir a gestação após a demissão é uma situação angustiante. No entanto, a legislação previdenciária brasileira prevê a manutenção da qualidade de segurada mesmo após o desligamento, garantindo o direito ao salário-maternidade em determinadas condições." },
       { type: "heading", text: "O Que é o Período de Graça?" },
       { type: "paragraph", text: "O período de graça é o tempo em que o segurado mantém seus direitos junto ao INSS mesmo sem contribuir. Para quem foi demitido sem justa causa, esse período é de pelo menos 12 meses. Pode ser estendido para 24 meses se a segurada tiver mais de 120 contribuições, e para 36 meses se comprovar situação de desemprego." },
@@ -4290,7 +4338,7 @@ export const blogArticles: BlogArticle[] = [
         "Apresentar certidão de nascimento ou termo de adoção"
       ]},
       { type: "heading", text: "Qual o Valor do Salário-Maternidade?" },
-      { type: "paragraph", text: "Para a segurada desempregada, o valor do salário-maternidade é calculado com base na média dos últimos 12 salários de contribuição. O valor mínimo é de um salário mínimo (R$ 1.621,00 em 2026) e o máximo é o teto do INSS (R$ 8.157,41 em 2026)." },
+      { type: "paragraph", text: "Para a segurada desempregada, o cálculo é de 1/12 da soma dos últimos 12 salários de contribuição apurados em período não superior a 15 meses. É necessário manter a qualidade de segurada. O piso e os limites aplicáveis a 2027 dependem dos parâmetros oficiais, sem reutilizar os valores de 2026." },
       { type: "highlight", text: "Atenção: mesmo que o INSS negue o benefício alegando perda da qualidade de segurada, é possível reverter essa decisão com a documentação correta. Muitas seguradas perdem o benefício por falta de orientação jurídica adequada." },
       { type: "heading", text: "INSS Negou? Saiba o Que Fazer" },
       { type: "paragraph", text: "Se o INSS indeferiu seu pedido de salário-maternidade, não desista. Um advogado previdenciário pode analisar se houve erro na contagem do período de graça ou na verificação da carência e, se necessário, ingressar com ação judicial para garantir seus direitos." },
@@ -4349,6 +4397,7 @@ export const blogArticles: BlogArticle[] = [
     slug: "bpc-negado-o-que-fazer",
     title: "Teve o BPC Negado? Saiba Agora o Que Fazer",
     excerpt: "O INSS negou seu pedido de BPC/LOAS? Entenda os motivos mais comuns de negativa e descubra como reverter essa decisão com ajuda jurídica especializada.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "BPC/LOAS",
     tags: ["BPC", "LOAS", "Negativa", "INSS", "Recurso"],
     readTime: "7 min",
@@ -4361,10 +4410,11 @@ export const blogArticles: BlogArticle[] = [
     image: bpcNegadoImg,
     imageAlt: "Idoso preocupado segurando carta de negativa do BPC LOAS do INSS",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Ter o BPC/LOAS negado é uma situação frustrante, especialmente quando a pessoa realmente precisa do benefício para sobreviver. No entanto, a negativa do INSS não é uma decisão final — existem caminhos legais para reverter essa situação." },
       { type: "heading", text: "Motivos Mais Comuns de Negativa" },
       { type: "list", items: [
-        "Renda per capita familiar acima de 1/4 do salário mínimo (R$ 405,25 em 2026)",
+        "Renda per capita familiar acima de 1/4 do salário mínimo (calculado sobre o salário mínimo oficial de 2027)",
         "Perícia médica que não reconhece a deficiência ou incapacidade",
         "CadÚnico desatualizado ou com informações incorretas",
         "Falta de documentação comprobatória adequada",
@@ -4395,9 +4445,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "aposentadoria-antecipada-como-conseguir",
     title: "Aposentadoria Antecipada: Como Conseguir e Evitar Perder Dinheiro",
-    excerpt: "Descubra se você pode se aposentar antes do tempo e quais cuidados tomar para não reduzir o valor do seu benefício. Entenda as regras de transição em 2026.",
+    excerpt: "Descubra se você pode se aposentar antes do tempo e quais cuidados tomar para não reduzir o valor do seu benefício. Entenda as regras de transição em 2027.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria",
-    tags: ["Aposentadoria Antecipada", "Regras de Transição", "INSS", "2026"],
+    tags: ["Aposentadoria Antecipada", "Regras de Transição", "INSS", "2027"],
     readTime: "8 min",
     keyTakeaways: [
       "As regras de transição da Reforma de 2019 permitem aposentadoria antecipada em alguns casos específicos.",
@@ -4408,13 +4459,14 @@ export const blogArticles: BlogArticle[] = [
     image: aposentAntecipadaImg,
     imageAlt: "Profissional analisando documentos de planejamento de aposentadoria antecipada",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Muitas pessoas desejam se aposentar o mais cedo possível, mas nem sempre isso é a melhor decisão financeira. Aposentar-se antes do tempo pode significar uma redução significativa no valor do benefício mensal. Entenda como funciona e quando vale a pena." },
-      { type: "heading", text: "Regras de Transição Disponíveis em 2026" },
+      { type: "heading", text: "Regras de Transição Disponíveis em 2027" },
       { type: "list", items: [
         "Pedágio de 50%: para quem faltavam até 2 anos para se aposentar em novembro de 2019",
         "Pedágio de 100%: exige idade mínima (57 mulheres, 60 homens) + tempo faltante x2",
-        "Pontos progressivos: soma de idade + tempo de contribuição (93 pontos para mulheres, 103 para homens em 2026)",
-        "Idade mínima progressiva: 59 anos e seis meses para mulheres e 64 anos e seis meses para homens em 2026"
+        "Pontos progressivos: soma de idade + tempo de contribuição (94 pontos para mulheres, 104 para homens em 2027)",
+        "Idade mínima progressiva: 60 anos para mulheres e 65 anos para homens em 2027"
       ]},
       { type: "heading", text: "O Que Pode Reduzir Seu Benefício?" },
       { type: "paragraph", text: "O principal fator que reduz o valor da aposentadoria é o coeficiente de cálculo. Após a Reforma, o cálculo é de 60% da média + 2% por ano que exceder 15 anos (mulheres) ou 20 anos (homens). Aposentar-se com poucos anos além do mínimo resulta em benefício significativamente menor." },
@@ -4433,9 +4485,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "regras-aposentadoria-mulher-2026",
     title: "Conheça as Regras de Aposentadoria para Mulher: Saiba Quando é a Hora Certa",
-    excerpt: "As mulheres têm regras diferenciadas para aposentadoria no INSS. Conheça todas as opções disponíveis em 2026 e descubra quando é o melhor momento para se aposentar.",
+    excerpt: "As mulheres têm regras diferenciadas para aposentadoria no INSS. Conheça todas as opções disponíveis em 2027 e descubra quando é o melhor momento para se aposentar.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria",
-    tags: ["Mulher", "Aposentadoria", "INSS", "2026", "Regras"],
+    tags: ["Mulher", "Aposentadoria", "INSS", "2027", "Regras"],
     readTime: "8 min",
     keyTakeaways: [
       "A idade mínima para aposentadoria da mulher é 62 anos na regra permanente, com pelo menos 15 anos de contribuição.",
@@ -4446,6 +4499,7 @@ export const blogArticles: BlogArticle[] = [
     image: aposentMulherImg,
     imageAlt: "Mulheres profissionais em diferentes fases da carreira representando planejamento de aposentadoria",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "As mulheres possuem regras diferenciadas para aposentadoria no INSS, com requisitos de idade e tempo de contribuição menores do que os homens. No entanto, com tantas regras de transição em vigor, é fundamental entender qual delas oferece o melhor benefício." },
       { type: "heading", text: "Regra Permanente (Pós-Reforma)" },
       { type: "list", items: [
@@ -4453,10 +4507,10 @@ export const blogArticles: BlogArticle[] = [
         "Tempo mínimo de contribuição: 15 anos",
         "Cálculo: 60% da média + 2% por ano acima de 15 anos de contribuição"
       ]},
-      { type: "heading", text: "Regras de Transição para Mulheres em 2026" },
+      { type: "heading", text: "Regras de Transição para Mulheres em 2027" },
       { type: "list", items: [
-        "Pontos: 93 pontos (idade + tempo de contribuição) com mínimo de 30 anos de contribuição",
-        "Idade mínima progressiva: 59 anos e seis meses com 30 anos de contribuição",
+        "Pontos: 94 pontos (idade + tempo de contribuição) com mínimo de 30 anos de contribuição",
+        "Idade mínima progressiva: 60 anos com 30 anos de contribuição",
         "Pedágio de 50%: para quem faltava até 2 anos em novembro/2019",
         "Pedágio de 100%: 57 anos de idade + tempo que faltava x2"
       ]},
@@ -4476,6 +4530,7 @@ export const blogArticles: BlogArticle[] = [
     slug: "transformar-bpc-em-aposentadoria",
     title: "É Possível Transformar o BPC em Aposentadoria? Entenda!",
     excerpt: "Recebe BPC/LOAS e quer saber se pode converter em aposentadoria? Entenda as diferenças, vantagens e como fazer a transição corretamente.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "BPC/LOAS",
     tags: ["BPC", "LOAS", "Aposentadoria", "Conversão", "INSS"],
     readTime: "7 min",
@@ -4488,12 +4543,13 @@ export const blogArticles: BlogArticle[] = [
     image: bpcParaAposentImg,
     imageAlt: "Documentos legais sobre conversão de BPC LOAS em aposentadoria do INSS",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Muitas pessoas que recebem o BPC/LOAS se perguntam se é possível converter esse benefício em aposentadoria. A resposta curta é: não existe uma conversão automática, mas é possível cancelar o BPC e requerer uma aposentadoria, desde que os requisitos sejam cumpridos." },
       { type: "heading", text: "Diferenças Entre BPC e Aposentadoria" },
       { type: "list", items: [
         "BPC: não exige contribuição ao INSS, mas não gera 13º salário nem pensão por morte",
         "Aposentadoria: exige tempo de contribuição, mas oferece 13º salário e gera pensão por morte",
-        "BPC: valor fixo de 1 salário mínimo (R$ 1.621,00 em 2026)",
+        "BPC: valor fixo de 1 salário mínimo (valor de 2027 sujeito à confirmação oficial)",
         "Aposentadoria: pode ser superior ao salário mínimo dependendo das contribuições"
       ]},
       { type: "heading", text: "Quando Vale a Pena Trocar?" },
@@ -4513,9 +4569,9 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "quem-recebe-loas-pode-receber-pensao-por-morte",
     title: "Quem Recebe LOAS Pode Receber Pensão por Morte do Marido?",
-    seoTitle: "Quem Recebe LOAS Pode Receber Pensão por Morte? (2026) | Cantarelli",
+    seoTitle: "Quem Recebe LOAS Pode Receber Pensão por Morte? (2027) | Cantarelli",
     metaDescription: "Quem recebe LOAS pode receber pensão por morte do marido ou companheiro? Veja por que a lei não permite acumular e quando vale optar pela pensão.",
-    lastUpdated: "9 de Novembro, 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     excerpt: "Descubra se é possível acumular o BPC/LOAS com a pensão por morte do cônjuge e quais são as regras de acumulação de benefícios do INSS.",
     category: "BPC/LOAS",
     tags: ["LOAS", "Pensão por Morte", "Acumulação", "INSS", "BPC"],
@@ -4529,12 +4585,13 @@ export const blogArticles: BlogArticle[] = [
     image: loasPensaoMorteImg,
     imageAlt: "Idosa recebendo orientação jurídica sobre acumulação de LOAS e pensão por morte",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Essa é uma dúvida muito comum entre beneficiários do BPC/LOAS: após o falecimento do cônjuge, é possível receber também a pensão por morte? A legislação traz uma regra geral de não acumulação, mas existem nuances importantes que precisam ser analisadas." },
       { type: "heading", text: "Regra Geral: Não Acumulação" },
       { type: "paragraph", text: "A Lei 8.742/93 (Lei Orgânica da Assistência Social) estabelece que o BPC não pode ser acumulado com nenhum outro benefício da Seguridade Social, exceto assistência médica e pensão especial de natureza indenizatória. Isso inclui a pensão por morte." },
       { type: "heading", text: "Quando Optar pela Pensão por Morte?" },
       { type: "list", items: [
-        "Quando o valor da pensão é superior ao BPC (R$ 1.621,00 em 2026)",
+        "Quando o valor da pensão é superior ao BPC (valor de 2027 sujeito à confirmação oficial)",
         "Quando a pensão garante 13º salário (que o BPC não oferece)",
         "Quando a pensão pode ser paga a outros dependentes ou não depende de reavaliação de renda familiar"
       ]},
@@ -4590,8 +4647,8 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "deficiencia-auditiva-aposentadoria-pcd",
     title: "Deficiência Auditiva Aposenta? Conheça Seus Direitos no INSS",
-    seoTitle: "Perda Auditiva Bilateral Aposenta? Regras do INSS 2026 | Cantarelli",
-    lastUpdated: "9 de Novembro, 2026",
+    seoTitle: "Perda Auditiva Bilateral Aposenta? Regras do INSS 2027 | Cantarelli",
+    lastUpdated: "14 de Dezembro, 2026",
     metaDescription: "Surdez ou perda auditiva bilateral aposenta? Veja como funciona a aposentadoria da pessoa com deficiência, a avaliação do INSS e os laudos usados.",
     excerpt: "Entenda quando a perda auditiva pode dar acesso à aposentadoria da pessoa com deficiência ou por invalidez e quais documentos são necessários.",
     category: "Autismo",
@@ -4606,6 +4663,7 @@ export const blogArticles: BlogArticle[] = [
     image: defAuditivaImg,
     imageAlt: "Documentos de aposentadoria por deficiência auditiva",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "A deficiência auditiva é uma das condições que podem dar acesso à aposentadoria da pessoa com deficiência, com redução no tempo de contribuição e na idade mínima. Porém, muitos segurados não sabem que têm esse direito ou desconhecem os critérios utilizados pelo INSS na avaliação." },
       { type: "heading", text: "Quando a Perda Auditiva Pode Dar Direito à Aposentadoria?" },
       { type: "paragraph", text: "A Lei Complementar 142/2013 prevê aposentadoria com requisitos reduzidos para pessoas com deficiência. A perda auditiva pode ser classificada como deficiência leve, moderada ou grave, dependendo do grau de comprometimento e das barreiras enfrentadas no dia a dia." },
@@ -4627,9 +4685,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "depressao-aposentadoria-por-invalidez",
     title: "Depressão Aposenta por Invalidez? Entenda os Requisitos do INSS",
-    seoTitle: "Depressão Aposenta por Invalidez? Requisitos INSS 2026 | Cantarelli",
+    seoTitle: "Depressão Aposenta por Invalidez? Requisitos INSS 2027 | Cantarelli",
     metaDescription: "Depressão aposenta por invalidez? Saiba quando o INSS concede o benefício, quais laudos e tratamentos comprovam a incapacidade e o papel da perícia.",
     excerpt: "Saiba quando a depressão grave e outros transtornos mentais podem gerar aposentadoria por invalidez e como provar a incapacidade.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Incapacidade",
     tags: ["Depressão", "Invalidez", "Saúde Mental", "INSS", "Auxílio-Doença"],
     readTime: "8 min",
@@ -4642,6 +4701,7 @@ export const blogArticles: BlogArticle[] = [
     image: depressaoImg,
     imageAlt: "Consulta sobre depressão e aposentadoria por invalidez",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "A depressão é uma das doenças que mais afasta trabalhadores no Brasil, e em casos graves pode gerar direito à aposentadoria por invalidez. Porém, o INSS frequentemente nega esses pedidos, exigindo comprovação robusta da incapacidade permanente para o trabalho." },
       { type: "heading", text: "Quando a Depressão Gera Aposentadoria por Invalidez?" },
       { type: "paragraph", text: "Para obter aposentadoria por invalidez por depressão, é necessário comprovar que: a doença é grave e persistente, o tratamento adequado já foi tentado sem sucesso (refratariedade), e a pessoa está total e permanentemente incapaz para qualquer atividade profissional." },
@@ -4661,8 +4721,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-por-idade-planejamento-2026",
-    title: "Aposentadoria por Idade em 2026: Como Planejar e Não Perder Dinheiro",
+    title: "Aposentadoria por Idade em 2027: Requisitos e Planejamento",
     excerpt: "Descubra os requisitos atualizados da aposentadoria por idade, como planejar suas contribuições e evitar erros que reduzem o benefício.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Planejamento",
     tags: ["Aposentadoria por Idade", "Planejamento", "INSS", "Contribuição"],
     readTime: "7 min",
@@ -4675,8 +4736,9 @@ export const blogArticles: BlogArticle[] = [
     image: casalPlanejImg,
     imageAlt: "Casal planejando aposentadoria por idade",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "A aposentadoria por idade é a modalidade mais comum no Brasil, mas muitos segurados se surpreendem negativamente com o valor do benefício por falta de planejamento. Entender as regras e planejar suas contribuições pode significar centenas de reais a mais por mês." },
-      { type: "heading", text: "Requisitos em 2026" },
+      { type: "heading", text: "Requisitos em 2027" },
       { type: "list", items: ["Homens: 65 anos de idade + 15 anos de contribuição", "Mulheres: 62 anos de idade + 15 anos de contribuição", "Para quem começou a contribuir após a reforma: 20 anos de contribuição (homens)", "Carência de 180 meses de contribuição efetiva"] },
       { type: "heading", text: "Como é Calculado o Valor" },
       { type: "paragraph", text: "O cálculo considera a média de todos os salários de contribuição desde julho de 1994. O benefício corresponde a 60% dessa média + 2% por ano que exceder 20 anos de contribuição (homem) ou 15 anos (mulher). Isso significa que contribuir mais tempo aumenta significativamente o valor." },
@@ -4827,7 +4889,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "mei-aposentadoria-direitos-beneficios",
-    lastUpdated: "Outubro 2026",
+    lastUpdated: "14 de Dezembro, 2026",
     title: "MEI Tem Direito a Aposentadoria? Entenda os Benefícios e Limitações",
     excerpt: "Descubra quais benefícios do INSS o MEI tem direito, como funciona a contribuição e como garantir aposentadoria por tempo de contribuição.",
     category: "Contribuição",
@@ -4842,14 +4904,15 @@ export const blogArticles: BlogArticle[] = [
     image: meiAposentImg,
     imageAlt: "Microempreendedor individual e direitos previdenciários",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "highlight", text: "Atualização (Outubro 2026): pela Instrução Normativa PRES/INSS nº 212/2026, as contribuições de 5% do MEI contam para aposentadoria por idade; para tempo de contribuição, é necessário complementar até 20%." },
       { type: "paragraph", text: "O Microempreendedor Individual (MEI) tem direitos previdenciários garantidos, mas com limitações importantes que muitos desconhecem. A contribuição reduzida de 5% sobre o salário mínimo garante acesso a alguns benefícios, mas não a todos." },
       { type: "heading", text: "Como o MEI Contribui para o INSS?" },
-      { type: "paragraph", text: "O MEI paga uma contribuição mensal fixa via DAS (Documento de Arrecadação do Simples Nacional), que inclui 5% do salário mínimo para o INSS (R$ 81,05 em 2026), mais valores de ICMS e ISS conforme a atividade." },
+      { type: "paragraph", text: "O MEI paga uma contribuição mensal fixa via DAS (Documento de Arrecadação do Simples Nacional), que inclui 5% do salário mínimo para o INSS (valor em reais dependente do salário mínimo oficial de 2027), mais valores de ICMS e ISS conforme a atividade." },
       { type: "heading", text: "Quais Benefícios o MEI Tem Direito?" },
       { type: "list", items: ["Aposentadoria por idade (65 anos homem / 62 anos mulher)", "Auxílio por incapacidade temporária (auxílio-doença)", "Aposentadoria por invalidez", "Salário-maternidade", "Pensão por morte e auxílio-reclusão para dependentes"] },
       { type: "heading", text: "Limitação: Aposentadoria por Tempo de Contribuição" },
-      { type: "paragraph", text: "Com a contribuição de 5%, o MEI NÃO tem direito à aposentadoria por tempo de contribuição. Para obter esse direito, é necessário complementar a contribuição com mais 15% sobre o salário mínimo (R$ 243,15 em 2026) via GPS." },
+      { type: "paragraph", text: "Com a contribuição de 5%, o MEI NÃO tem direito à aposentadoria por tempo de contribuição. Para obter esse direito, é necessário complementar a contribuição com mais 15% sobre o salário mínimo (valor em reais dependente do salário mínimo oficial de 2027) via GPS." },
       { type: "highlight", text: "Dica importante: se você pretende se aposentar por tempo de contribuição, complemente suas contribuições mensalmente. Pagar retroativamente com juros e multas sai muito mais caro." },
       { type: "heading", text: "Conclusão" },
       { type: "paragraph", text: "O MEI tem direitos previdenciários importantes, mas é fundamental entender as limitações. A Cantarelli Advocacia pode ajudar a planejar sua aposentadoria e identificar se a complementação de contribuição vale a pena no seu caso." }
@@ -4916,7 +4979,7 @@ export const blogArticles: BlogArticle[] = [
       { type: "list", items: ["Cegueira total ou visão severamente comprometida", "Paralisia de membros superiores ou inferiores", "Perda de membros que impeça autonomia", "Doença de Alzheimer ou demência avançada", "Transtornos mentais graves que impeçam autocuidado", "Qualquer condição que exija cuidador permanente"] },
       { type: "heading", text: "Extensão para Outras Aposentadorias" },
       { type: "paragraph", text: "Embora a lei preveja o adicional apenas para aposentadoria por invalidez, o STJ tem reconhecido o direito para aposentados por idade e por tempo de contribuição que passem a necessitar de cuidador permanente. Essa é uma tese importante que pode beneficiar muitos segurados." },
-      { type: "highlight", text: "O adicional de 25% pode ser o único benefício previdenciário que ultrapassa o teto do INSS. Se sua aposentadoria é de R$ 8.157,41 (teto), o adicional eleva para R$ 10.196,76." },
+      { type: "highlight", text: "O adicional de 25% é restrito à aposentadoria por incapacidade permanente quando comprovada a necessidade de assistência permanente de outra pessoa. Pode ultrapassar o teto, mas não se estende automaticamente às demais aposentadorias. O teto de 2027 depende de confirmação oficial." },
       { type: "heading", text: "Conclusão" },
       { type: "paragraph", text: "Se você ou um familiar aposentado precisa de cuidador permanente, pode ter direito ao adicional de 25%. A Cantarelli Advocacia pode avaliar o caso e ingressar com o pedido administrativo ou judicial." }
     ],
@@ -4929,46 +4992,49 @@ export const blogArticles: BlogArticle[] = [
 ,
   {
     slug: "teto-inss-2026-valor-como-chegar",
-    title: "Teto do INSS 2026: Qual o Valor e Como Chegar ao Benefício Máximo",
-    excerpt: "O teto do INSS em 2026 é de R$ 8.475,55. Descubra como planejar suas contribuições para alcançar o benefício máximo na aposentadoria.",
+    title: "Teto do INSS em 2027: Valor Oficial Pendente e Como Funciona",
+    excerpt: "O teto do INSS de 2027 depende de publicação oficial. Entenda a correção pelo INPC e por que contribuir pelo teto não garante receber o máximo.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria",
-    tags: ["Teto INSS", "Contribuição", "Planejamento", "2026"],
+    tags: ["Teto INSS", "Contribuição", "Planejamento", "2027"],
     readTime: "7 min",
     keyTakeaways: [
-      "O teto do INSS em 2026 é de R$ 8.475,55 após reajuste de 3,9%",
+      "O teto de 2027 ainda não tem valor oficial confirmado nesta atualização",
       "Nem todo segurado que contribui pelo teto receberá o valor máximo",
       "O planejamento previdenciário é essencial para maximizar o benefício",
       "Contribuições abaixo do teto ao longo da vida reduzem a média salarial"
     ],
     image: tetoInssImg,
-    imageAlt: "Advogado previdenciário analisando documentos sobre o teto do INSS e valores de aposentadoria em 2026",
+    imageAlt: "Advogado previdenciário analisando documentos sobre o teto do INSS e valores de aposentadoria em 2027",
     content: [
-      { type: "paragraph", text: "O teto do INSS é o valor máximo que um segurado pode receber de benefício previdenciário. Em 2026, esse valor foi reajustado para R$ 8.475,55, representando um aumento de 3,9% em relação ao ano anterior. Porém, alcançar esse valor na prática exige planejamento e estratégia contributiva ao longo de toda a vida laboral." },
-      { type: "heading", text: "Qual o Teto do INSS em 2026?" },
-      { type: "paragraph", text: "O valor de R$ 8.475,55 representa o limite máximo para qualquer benefício pago pelo INSS, incluindo aposentadorias, pensões e auxílios. Nenhum segurado pode receber mais do que esse valor, independentemente de quanto tenha contribuído — com exceção do adicional de 25% para grande invalidez, que pode ultrapassar o teto." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "O teto é o limite geral do salário de contribuição e do salário de benefício no RGPS. O valor de 2027 depende do INPC acumulado de 2026 e da publicação oficial, não apenas das estimativas orçamentárias." },
+      { type: "heading", text: "Qual o Teto do INSS em 2027?" },
+      { type: "paragraph", text: "Nesta atualização, não se atribui um número definitivo ao teto de 2027. O adicional de 25% da aposentadoria por incapacidade permanente pode ultrapassar esse limite quando cumpridos os requisitos próprios." },
       { type: "heading", text: "Por Que Poucos Segurados Atingem o Teto?" },
       { type: "paragraph", text: "Para receber o valor máximo, é necessário ter contribuído sempre sobre o teto ao longo de toda a carreira. Na prática, a maioria dos trabalhadores tem salários que variam ao longo da vida, e contribuições menores puxam a média para baixo." },
       { type: "list", items: ["Oscilações salariais ao longo da carreira reduzem a média", "Períodos sem contribuição (desemprego, informalidade) afetam o cálculo", "A fórmula pós-reforma considera 100% dos salários, incluindo os mais baixos", "Contribuir como autônomo pelo mínimo reduz significativamente a média"] },
       { type: "heading", text: "Como Maximizar o Valor da Aposentadoria" },
       { type: "paragraph", text: "A estratégia para se aproximar do teto envolve manter contribuições consistentes sobre valores altos e evitar lacunas no histórico contributivo. Um planejamento previdenciário identifica os períodos que mais impactam o cálculo e orienta sobre a melhor estratégia de contribuição." },
       { type: "highlight", text: "Contribuir pelo teto nos últimos anos antes da aposentadoria não garante o benefício máximo. O que importa é a média de toda a vida contributiva." },
-      { type: "heading", text: "Tabela de Contribuição INSS 2026" },
-      { type: "paragraph", text: "As alíquotas de contribuição em 2026 variam de 7,5% a 14% de forma progressiva. Empregados com salário acima de R$ 7.786,02 contribuem com a alíquota máxima efetiva. Já contribuintes individuais recolhem 20% sobre o salário de contribuição escolhido, até o teto." },
+      { type: "heading", text: "Tabela de Contribuição INSS 2027" },
+      { type: "paragraph", text: "Empregados recolhem por faixas progressivas, com alíquotas de 7,5%, 9%, 12% e 14%, e não aplicam 14% sobre todo o salário. As faixas em reais de 2027 dependem da tabela oficial. O plano normal do contribuinte individual tem alíquota de 20%, respeitados os limites vigentes." },
       { type: "heading", text: "A Importância do Planejamento" },
       { type: "paragraph", text: "Um advogado previdenciário pode simular diferentes cenários de contribuição e identificar a estratégia mais eficiente para maximizar o valor do seu benefício. Muitas vezes, ajustes simples no padrão de contribuição podem significar milhares de reais a mais na aposentadoria." }
     ],
     faq: [
-      { question: "Autônomo pode contribuir pelo teto do INSS?", answer: "Sim. O contribuinte individual pode escolher contribuir com 20% sobre qualquer valor entre o salário mínimo e o teto (R$ 8.475,55)." },
+      { question: "Autônomo pode contribuir pelo teto do INSS?", answer: "O plano normal do contribuinte individual aplica 20% sobre a remuneração, respeitados o piso e o teto vigentes. O teto de 2027 depende da publicação oficial. Contribuir pelo máximo não assegura uma aposentadoria nesse valor." },
       { question: "Se eu ganho acima do teto, o excedente é perdido?", answer: "Para fins previdenciários, sim. O INSS não considera valores acima do teto. Quem ganha mais pode complementar com previdência privada." },
       { question: "O teto do INSS é reajustado todo ano?", answer: "Sim. O reajuste é anual, geralmente baseado no INPC, e entra em vigor em janeiro de cada ano." }
     ]
   },
   {
     slug: "pente-fino-inss-2026-como-se-proteger",
-    title: "Pente-Fino do INSS 2026: Como se Proteger e Não Perder Seu Benefício",
-    excerpt: "O INSS intensificou a revisão de benefícios em 2026. Saiba como funciona o pente-fino e o que fazer para proteger sua aposentadoria ou auxílio.",
+    title: "Pente-Fino do INSS em 2027: Revisão de Benefícios e Direitos",
+    excerpt: "Entenda a revisão de benefícios do INSS em 2027, os direitos do segurado e os cuidados ao receber convocação. Não há garantia de manutenção do benefício.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
-    tags: ["Pente-Fino", "INSS", "Revisão", "Benefícios", "2026"],
+    tags: ["Pente-Fino", "INSS", "Revisão", "Benefícios", "2027"],
     readTime: "8 min",
     keyTakeaways: [
       "O pente-fino convoca beneficiários para reavaliação periódica",
@@ -4979,7 +5045,8 @@ export const blogArticles: BlogArticle[] = [
     image: penteFinoImg,
     imageAlt: "Revisão de benefícios do INSS com lupa sobre documentos previdenciários em escritório jurídico",
     content: [
-      { type: "paragraph", text: "O pente-fino do INSS é um programa de revisão de benefícios que visa identificar irregularidades e pagamentos indevidos. Em 2026, o INSS intensificou essas ações, convocando milhares de beneficiários para reavaliação. Se você recebe aposentadoria por invalidez, auxílio-doença ou BPC, precisa estar preparado." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "O INSS pode revisar benefícios conforme a legislação e as hipóteses de dispensa. A existência de revisão não significa cancelamento automático. Esta atualização não confirma um novo programa específico para 2027; convocações devem ser verificadas nos canais oficiais." },
       { type: "heading", text: "O Que É o Pente-Fino do INSS?" },
       { type: "paragraph", text: "O pente-fino consiste na revisão periódica dos benefícios concedidos pelo INSS para verificar se os requisitos que geraram a concessão ainda são atendidos. O programa foi intensificado nos últimos anos como medida de economia fiscal." },
       { type: "heading", text: "Quem Pode Ser Convocado?" },
@@ -5000,27 +5067,29 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "auxilio-reclusao-2026-quem-tem-direito",
-    title: "Auxílio-Reclusão 2026: Quem Tem Direito e Como Solicitar",
-    excerpt: "O auxílio-reclusão é um benefício pago aos dependentes do segurado preso. Entenda as regras atualizadas para 2026 e quem pode receber.",
+    title: "Auxílio-Reclusão 2027: Quem Tem Direito e Como Solicitar",
+    excerpt: "O auxílio-reclusão é um benefício pago aos dependentes do segurado preso. Entenda as regras atualizadas para 2027 e quem pode receber.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
-    tags: ["Auxílio-Reclusão", "Dependentes", "INSS", "2026"],
+    tags: ["Auxílio-Reclusão", "Dependentes", "INSS", "2027"],
     readTime: "6 min",
     keyTakeaways: [
       "O auxílio-reclusão é pago aos dependentes, não ao preso",
-      "O segurado deve ter renda igual ou inferior a R$ 1.819,26 em 2026",
+      "A baixa renda é apurada pela média dos salários de contribuição dos 12 meses anteriores à prisão, conforme o limite oficial aplicável à data do recolhimento",
       "É necessário comprovar a qualidade de segurado na data da prisão",
-      "O benefício é de um salário mínimo (R$ 1.621,00) por família"
+      "O benefício é de um salário mínimo (valor de 2027 sujeito à confirmação oficial) por família"
     ],
     image: auxReclusaoImg,
     imageAlt: "Família buscando orientação jurídica sobre auxílio-reclusão com advogado especialista em direito previdenciário",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "O auxílio-reclusão é um dos benefícios previdenciários mais controversos e menos compreendidos. Diferente do que muitos pensam, ele não é pago ao preso, mas sim aos seus dependentes que ficam desamparados com a prisão do provedor da família." },
       { type: "heading", text: "Como Funciona o Auxílio-Reclusão" },
-      { type: "paragraph", text: "O benefício é destinado aos dependentes de segurados do INSS que foram presos em regime fechado ou semiaberto. O objetivo é garantir a subsistência da família durante o período de reclusão." },
-      { type: "heading", text: "Requisitos para 2026" },
-      { type: "list", items: ["O segurado preso deve ter renda bruta mensal igual ou inferior a R$ 1.819,26", "O segurado deve estar em dia com as contribuições ao INSS na data da prisão", "O requerente deve ser dependente habilitado (cônjuge, filhos menores de 21 anos ou inválidos)", "A prisão deve ser em regime fechado ou semiaberto"] },
+      { type: "paragraph", text: "Para prisões desde 18/01/2019, o benefício exige regime fechado, qualidade de segurado, baixa renda e carência de 24 contribuições, além da habilitação dos dependentes. Prisões anteriores seguem a legislação da época." },
+      { type: "heading", text: "Requisitos para 2027" },
+      { type: "list", items: ["A média dos salários de contribuição nos 12 meses anteriores à prisão deve atender ao limite oficial de baixa renda aplicável", "O segurado deve ter qualidade de segurado na data da prisão e cumprir a carência de 24 contribuições quando exigida", "O requerente deve ser dependente habilitado (cônjuge, filhos menores de 21 anos ou inválidos)", "Para prisões desde 18/01/2019, exige-se regime fechado; situações anteriores seguem a legislação da data da prisão"] },
       { type: "heading", text: "Valor do Benefício" },
-      { type: "paragraph", text: "Após a Reforma da Previdência de 2019, o valor do auxílio-reclusão passou a ser de um salário mínimo (R$ 1.621,00 em 2026), independentemente da remuneração anterior do segurado. O benefício é dividido entre todos os dependentes habilitados." },
+      { type: "paragraph", text: "Após a Reforma da Previdência de 2019, o valor do auxílio-reclusão passou a ser de um salário mínimo (valor de 2027 sujeito à confirmação oficial), independentemente da remuneração anterior do segurado. O benefício é dividido entre todos os dependentes habilitados." },
       { type: "highlight", text: "O auxílio-reclusão cessa quando o preso é solto, foge, morre, ou quando o dependente perde essa condição (filho completa 21 anos, por exemplo)." },
       { type: "heading", text: "Documentação Necessária" },
       { type: "list", items: ["Certidão de nascimento ou casamento (comprovação de dependência)", "Certidão de recolhimento à prisão emitida pela autoridade carcerária", "Documentos pessoais do segurado e do dependente", "Carteira de trabalho e comprovantes de contribuição do preso"] },
@@ -5068,10 +5137,11 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "prova-de-vida-inss-2026-como-funciona",
-    title: "Prova de Vida INSS 2026: Como Funciona e Como Fazer pela Internet",
-    excerpt: "A prova de vida do INSS em 2026 é majoritariamente digital. Entenda o novo processo, os prazos e como evitar a suspensão do seu benefício.",
+    title: "Prova de Vida INSS 2027: Como Funciona e Como Fazer pela Internet",
+    excerpt: "A prova de vida do INSS em 2027 é majoritariamente digital. Entenda o novo processo, os prazos e como evitar a suspensão do seu benefício.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
-    tags: ["Prova de Vida", "INSS", "Digital", "Aposentadoria", "2026"],
+    tags: ["Prova de Vida", "INSS", "Digital", "Aposentadoria", "2027"],
     readTime: "6 min",
     keyTakeaways: [
       "A prova de vida agora é feita de forma digital e automática na maioria dos casos",
@@ -5082,7 +5152,8 @@ export const blogArticles: BlogArticle[] = [
     image: provaVidaImg,
     imageAlt: "Aposentado realizando prova de vida digital pelo celular no aplicativo Meu INSS",
     content: [
-      { type: "paragraph", text: "A prova de vida é um procedimento obrigatório para todos os beneficiários do INSS, com o objetivo de confirmar que o titular do benefício está vivo. Em 2026, o processo foi amplamente digitalizado, reduzindo a necessidade de comparecimento presencial às agências bancárias." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "A prova de vida é um procedimento obrigatório para todos os beneficiários do INSS, com o objetivo de confirmar que o titular do benefício está vivo. Em 2027, é necessário acompanhar as orientações e eventuais convocações pelos canais oficiais. Não foi confirmada nesta revisão uma nova mudança geral de procedimento para esse ano." },
       { type: "heading", text: "Como Funciona a Prova de Vida Digital" },
       { type: "paragraph", text: "O INSS realiza a prova de vida de forma automática cruzando dados de diferentes bases governamentais. Se o beneficiário realizou qualquer atividade que comprove estar vivo — como consulta no SUS, vacinação, votação, movimentação bancária com biometria — a prova é considerada realizada." },
       { type: "heading", text: "Situações que Comprovam Automaticamente" },
@@ -5136,31 +5207,32 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "aposentadoria-por-pontos-2026-regras",
-    title: "Aposentadoria por Pontos 2026: Quantos Pontos Você Precisa?",
-    seoTitle: "Aposentadoria por Pontos 2026: Tabela Homem e Mulher | Cantarelli",
-    metaDescription: "Aposentadoria por pontos em 2026: 93 pontos para mulher e 103 para homem. Veja a tabela até 2033, o tempo mínimo de contribuição e como somar seus pontos.",
-    excerpt: "A regra de pontos exige 93 pontos para mulheres e 103 para homens em 2026. Entenda como calcular e se essa é a melhor regra para você.",
-    lastUpdated: "9 de Novembro, 2026",
+    title: "Aposentadoria por Pontos 2027: Quantos Pontos Você Precisa?",
+    seoTitle: "Aposentadoria por Pontos 2027: Tabela Homem e Mulher | Cantarelli",
+    metaDescription: "Aposentadoria por pontos em 2027: 94 pontos para mulher e 104 para homem. Veja a tabela até 2033, o tempo mínimo de contribuição e como somar seus pontos.",
+    excerpt: "A regra de pontos exige 94 pontos para mulheres e 104 para homens em 2027. Entenda como calcular e se essa é a melhor regra para você.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria",
-    tags: ["Pontos", "Regra de Transição", "INSS", "2026", "Reforma"],
+    tags: ["Pontos", "Regra de Transição", "INSS", "2027", "Reforma"],
     readTime: "7 min",
     keyTakeaways: [
-      "Em 2026: mulheres precisam de 93 pontos e homens de 103 pontos",
+      "Em 2027: mulheres precisam de 94 pontos e homens de 104 pontos",
       "Pontos = idade + tempo de contribuição",
       "É necessário ter no mínimo 30 anos (mulher) ou 35 anos (homem) de contribuição",
       "Essa pode não ser a regra mais vantajosa — compare com as demais"
     ],
     image: aposentPontosImg,
-    imageAlt: "Trabalhador calculando pontos necessários para aposentadoria por regra de transição do INSS em 2026",
+    imageAlt: "Trabalhador calculando pontos necessários para aposentadoria por regra de transição do INSS em 2027",
     content: [
-      { type: "paragraph", text: "Em 2026, a regra de transição por pontos exige 93 pontos para mulheres e 103 para homens, além de pelo menos 30 e 35 anos de contribuição, respectivamente. Ela combina idade e tempo de contribuição em uma pontuação mínima que aumenta a cada ano. Entender como funciona é essencial para planejar o melhor momento de se aposentar." },
-      { type: "heading", text: "Quantos Pontos São Necessários em 2026?" },
-      { type: "paragraph", text: "A pontuação mínima em 2026 é de 93 pontos para mulheres e 103 pontos para homens. Esses pontos são calculados somando a idade com o tempo de contribuição. Por exemplo: uma mulher com 58 anos e 35 anos de contribuição soma 93 pontos e atinge a pontuação dessa regra; a concessão depende da conferência do CNIS e dos demais requisitos." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "Em 2027, a regra de transição por pontos exige 94 pontos para mulheres e 104 para homens, além de pelo menos 30 e 35 anos de contribuição, respectivamente. Ela combina idade e tempo de contribuição em uma pontuação mínima que aumenta a cada ano. Entender como funciona é essencial para planejar o melhor momento de se aposentar." },
+      { type: "heading", text: "Quantos Pontos São Necessários em 2027?" },
+      { type: "paragraph", text: "A pontuação mínima em 2027 é de 94 pontos para mulheres e 104 pontos para homens. Esses pontos são calculados somando a idade com o tempo de contribuição. Por exemplo: uma mulher com 59 anos e 35 anos de contribuição soma 94 pontos e atinge a pontuação dessa regra; a concessão depende da conferência do CNIS e dos demais requisitos." },
       { type: "heading", text: "Requisitos Completos" },
-      { type: "list", items: ["Mulheres: 93 pontos + mínimo de 30 anos de contribuição", "Homens: 103 pontos + mínimo de 35 anos de contribuição", "Já estar contribuindo antes da Reforma de 2019 (13/11/2019)", "A pontuação aumenta 1 ponto por ano até atingir o limite (100 para mulheres, 105 para homens)"] },
+      { type: "list", items: ["Mulheres: 94 pontos + mínimo de 30 anos de contribuição", "Homens: 104 pontos + mínimo de 35 anos de contribuição", "Já estar contribuindo antes da Reforma de 2019 (13/11/2019)", "A pontuação aumenta 1 ponto por ano até atingir o limite (100 para mulheres, 105 para homens)"] },
       { type: "heading", text: "Como Calcular Seus Pontos" },
       { type: "paragraph", text: "O cálculo é simples: some sua idade atual com seu tempo total de contribuição ao INSS. A conversão de tempo especial em comum exige comprovação e é limitada ao trabalho anterior a 13/11/2019; não se aplica automaticamente a qualquer período." },
-      { type: "highlight", text: "Exemplo prático: João tem 61 anos e 42 anos de contribuição. Seus pontos: 61 + 42 = 103 pontos. A pontuação é um dos critérios; a concessão depende da conferência dos demais requisitos e do histórico contributivo." },
+      { type: "highlight", text: "Exemplo prático: João tem 62 anos e 42 anos de contribuição. Seus pontos: 62 + 42 = 104 pontos. A pontuação é um dos critérios; a concessão depende da conferência dos demais requisitos e do histórico contributivo." },
       { type: "heading", text: "Valor do Benefício pela Regra de Pontos" },
       { type: "paragraph", text: "O cálculo segue a regra geral pós-reforma: 60% da média salarial + 2% para cada ano acima de 20 anos de contribuição (homem) ou 15 anos (mulher). Com bastante tempo de contribuição, o percentual pode chegar a 100% da média ou ultrapassá-lo, sempre limitado ao teto do INSS." },
       { type: "heading", text: "Essa É a Melhor Regra Para Você?" },
@@ -5209,10 +5281,11 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "margem-consignavel-inss-2026-novas-regras",
-    title: "Margem Consignável INSS 2026: Novas Regras e Como Calcular",
-    excerpt: "As regras da margem consignável para aposentados mudaram em 2026. Entenda os novos limites, como calcular e como se proteger de fraudes.",
+    title: "Margem Consignável INSS em 2027: Limites e Cuidados",
+    excerpt: "Entenda a margem consignável do INSS em 2027 e os cuidados com descontos e fraudes. Mudanças de limites exigem norma específica; o reajuste não altera sozinho os percentuais.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Direitos Previdenciários",
-    tags: ["Consignado", "Margem", "Aposentadoria", "INSS", "2026"],
+    tags: ["Consignado", "Margem", "Aposentadoria", "INSS", "2027"],
     readTime: "6 min",
     keyTakeaways: [
       "A margem consignável é o valor máximo que pode ser descontado do benefício",
@@ -5223,10 +5296,11 @@ export const blogArticles: BlogArticle[] = [
     image: margemConsigImg,
     imageAlt: "Aposentado analisando margem consignável do INSS com advogado especialista em empréstimo consignado",
     content: [
-      { type: "paragraph", text: "A margem consignável é o percentual do benefício do INSS que pode ser comprometido com empréstimos e cartões consignados. Em 2026, com o reajuste dos benefícios, as margens foram recalculadas, e é fundamental entender os limites para evitar comprometer demais sua renda." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "A margem consignável limita os descontos de empréstimos e cartões. O reajuste de 2027 pode alterar o valor disponível em reais, mas não muda automaticamente os percentuais legais. Não foi confirmada nesta atualização uma nova margem geral para 2027." },
       { type: "heading", text: "Como Funciona a Margem Consignável" },
       { type: "paragraph", text: "A margem é calculada sobre o valor líquido do benefício (após descontos obrigatórios como IR e contribuição de saúde). O beneficiário pode comprometer até 45% do seu benefício líquido com consignações." },
-      { type: "heading", text: "Distribuição da Margem em 2026" },
+      { type: "heading", text: "Distribuição da Margem em 2027" },
       { type: "list", items: ["35% para empréstimo consignado", "5% para cartão de crédito consignado (RMC)", "5% para cartão de benefício consignado (RCC)", "Total: até 45% do benefício líquido pode ser comprometido"] },
       { type: "heading", text: "Como Consultar Sua Margem" },
       { type: "paragraph", text: "A margem disponível pode ser consultada pelo aplicativo ou site Meu INSS, na opção 'Empréstimo Consignado'. A atualização é feita mensalmente pela Dataprev após o processamento da folha de pagamento." },
@@ -5243,27 +5317,29 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "reajuste-aposentadoria-inss-2026-como-funciona",
-    title: "Reajuste da Aposentadoria 2026: Como Funciona e Quanto Você Vai Receber",
-    excerpt: "Entenda como funciona o reajuste das aposentadorias do INSS em 2026, quais os novos valores e como verificar se seu benefício foi corrigido corretamente.",
+    title: "Reajuste da Aposentadoria em 2027: O Que Já Está Confirmado",
+    excerpt: "Entenda o reajuste do INSS em 2027: piso vinculado ao mínimo, correção pelo INPC e valores ainda sujeitos à publicação oficial.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria",
-    tags: ["Reajuste", "Aposentadoria", "INSS", "Salário Mínimo", "2026"],
+    tags: ["Reajuste", "Aposentadoria", "INSS", "Salário Mínimo", "2027"],
     readTime: "6 min",
     keyTakeaways: [
-      "O salário mínimo em 2026 é de R$ 1.621,00 e o teto é de R$ 8.475,55",
-      "Quem recebe acima do mínimo teve reajuste de 3,9% (INPC)",
-      "Os novos valores passaram a valer em fevereiro de 2026",
+      "O piso e o teto de 2027 precisam de publicação oficial; projeções não são valores definitivos",
+      "O percentual de reajuste de 2027 depende do INPC de 2026 e da publicação oficial",
+      "O reajuste anual tem referência em janeiro; as datas de pagamento seguem o calendário oficial",
       "É importante verificar se o reajuste foi aplicado corretamente no seu benefício"
     ],
     image: reajusteImg,
-    imageAlt: "Aposentado conferindo extrato de pagamento do INSS com novos valores de reajuste para 2026",
+    imageAlt: "Aposentado conferindo extrato de pagamento do INSS com novos valores de reajuste para 2027",
     content: [
-      { type: "paragraph", text: "Todo início de ano, os benefícios do INSS passam por reajuste. Em 2026, os valores foram atualizados com base no INPC (Índice Nacional de Preços ao Consumidor), garantindo a manutenção do poder de compra dos aposentados e pensionistas. Entender como esse reajuste funciona é essencial para conferir se seu benefício está correto." },
-      { type: "heading", text: "Novos Valores em 2026" },
-      { type: "list", items: ["Salário mínimo: R$ 1.621,00 (ganho real acima da inflação)", "Teto do INSS: R$ 8.475,55 (reajuste de 3,9%)", "Benefícios acima do mínimo: reajuste de 3,9% baseado no INPC", "Benefícios de um salário mínimo: acompanham o reajuste do mínimo"] },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "Todo início de ano, os benefícios do INSS passam por reajuste. Para 2027, o reajuste dos benefícios acima do piso depende do INPC acumulado em 2026 e da publicação oficial. Entender como esse reajuste funciona é essencial para conferir se seu benefício está correto." },
+      { type: "heading", text: "Novos Valores em 2027" },
+      { type: "list", items: ["Piso previdenciário: acompanha o salário mínimo oficial de 2027; previsão não equivale a decreto publicado", "Teto do INSS: valor de 2027 pendente de publicação oficial", "Benefícios acima do mínimo: percentual de 2027 depende do INPC acumulado em 2026 e da publicação oficial", "Benefícios de um salário mínimo: acompanham o reajuste do mínimo"] },
       { type: "heading", text: "Quem Recebe Um Salário Mínimo" },
-      { type: "paragraph", text: "Quem recebe o piso previdenciário teve o benefício reajustado para R$ 1.621,00. Esse grupo geralmente tem reajuste maior em termos percentuais, pois o salário mínimo é corrigido com ganho real (inflação + crescimento do PIB)." },
+      { type: "paragraph", text: "Quem recebe um salário mínimo acompanha o piso oficial de 2027. Não é correto substituir o valor de 2026 por uma estimativa sem informar que ainda depende da oficialização." },
       { type: "heading", text: "Quem Recebe Acima do Mínimo" },
-      { type: "paragraph", text: "Para quem recebe acima do mínimo, o reajuste segue o INPC acumulado no ano anterior. Em 2026, o índice aplicado foi de 3,9%. Isso significa que um benefício de R$ 3.000 passou para R$ 3.117,00." },
+      { type: "paragraph", text: "Para quem recebe acima do mínimo, o reajuste segue o INPC acumulado no ano anterior. Em 14 de dezembro de 2026, o índice de 2027 ainda não estava fechado; benefícios iniciados no ano anterior podem ter reajuste proporcional. Não há valor definitivo a simular." },
       { type: "highlight", text: "Importante: o reajuste é aplicado sobre o valor total do benefício, e não sobre o último reajuste. Sempre confira seu extrato de pagamento no Meu INSS para verificar a correção." },
       { type: "heading", text: "Como Verificar Seu Reajuste" },
       { type: "list", items: ["Acesse o aplicativo ou site Meu INSS", "Consulte o extrato de pagamento atualizado", "Compare o valor anterior com o novo valor", "Se houver divergência, procure um advogado para análise"] },
@@ -5364,23 +5440,25 @@ export const blogArticles: BlogArticle[] = [
     slug: "bpc-loas-crianca-autismo-como-solicitar",
     title: "BPC/LOAS para Criança com Autismo: Como Solicitar e Garantir o Benefício",
     excerpt: "Crianças com Transtorno do Espectro Autista (TEA) podem ter direito ao BPC/LOAS. Entenda os requisitos de renda, a avaliação e como dar entrada no pedido.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Autismo",
     tags: ["BPC", "LOAS", "Autismo", "TEA", "Criança"],
     readTime: "8 min",
     keyTakeaways: [
-      "Crianças com autismo podem receber um salário mínimo mensal (R$ 1.621,00 em 2026) pelo BPC/LOAS",
-      "A renda familiar per capita deve ser inferior a 1/4 do salário mínimo (R$ 405,25)",
+      "Crianças com autismo podem receber um salário mínimo mensal (valor de 2027 sujeito à confirmação oficial) pelo BPC/LOAS",
+      "A referência legal de renda familiar per capita é de até 1/4 do salário mínimo, com análise das demais regras de vulnerabilidade (calculada sobre o salário mínimo oficial de 2027)",
       "A avaliação é biopsicossocial, considerando as barreiras enfrentadas pela criança",
       "O cadastro no CadÚnico é obrigatório antes de solicitar o benefício"
     ],
     image: bpcCriancaAutismoImg,
     imageAlt: "Peças de quebra-cabeça coloridas representando autismo ao lado de documentos legais do BPC LOAS",
     content: [
-      { type: "paragraph", text: "O Benefício de Prestação Continuada (BPC/LOAS) é um direito constitucional que garante um salário mínimo mensal para pessoas com deficiência de baixa renda, incluindo crianças com Transtorno do Espectro Autista (TEA). Em 2026, o valor é de R$ 1.621,00." },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "O BPC considera a referência legal de renda de até 1/4 do salário mínimo por pessoa, com as demais regras de vulnerabilidade e exclusões legais. O limite em reais de 2027 depende do salário mínimo oficial." },
       { type: "heading", text: "Requisitos para o BPC/LOAS" },
       { type: "list", items: [
         "A criança deve ter diagnóstico de TEA (CID F84)",
-        "A renda familiar per capita deve ser inferior a 1/4 do salário mínimo (R$ 405,25 em 2026)",
+        "A referência legal de renda familiar per capita é de até 1/4 do salário mínimo, com análise das demais regras de vulnerabilidade (calculado sobre o salário mínimo oficial de 2027)",
         "Inscrição no CadÚnico atualizada",
         "A deficiência deve impor barreiras de longo prazo (mínimo 2 anos)"
       ]},
@@ -5406,8 +5484,9 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "autismo-adulto-direitos-previdenciarios-2026",
-    title: "Autismo no Adulto: Direitos Previdenciários e Benefícios Disponíveis em 2026",
+    title: "Autismo no Adulto: Direitos Previdenciários e Benefícios Disponíveis em 2027",
     excerpt: "Adultos com Transtorno do Espectro Autista têm direitos previdenciários específicos, desde aposentadoria com tempo reduzido até BPC/LOAS. Conheça todas as possibilidades.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Autismo",
     tags: ["Autismo", "TEA", "Adulto", "Aposentadoria", "BPC"],
     readTime: "8 min",
@@ -5420,6 +5499,7 @@ export const blogArticles: BlogArticle[] = [
     image: autismoAdultoDireitosImg,
     imageAlt: "Fita de conscientização do autismo ao lado de pasta profissional e documentos legais",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "O número de diagnósticos de autismo em adultos tem crescido significativamente nos últimos anos, especialmente entre pessoas com TEA nível 1 (antigo Asperger). Muitos desses adultos desconhecem seus direitos previdenciários, que incluem aposentadoria com requisitos reduzidos e benefícios assistenciais." },
       { type: "heading", text: "Aposentadoria da Pessoa com Deficiência" },
       { type: "paragraph", text: "A Lei Complementar 142/2013 garante que pessoas com deficiência, incluindo autistas, possam se aposentar com tempo de contribuição reduzido. O tempo varia conforme o grau de deficiência avaliado pela perícia biopsicossocial." },
@@ -5430,7 +5510,7 @@ export const blogArticles: BlogArticle[] = [
         "Por idade: 60 anos (homem) / 55 anos (mulher) com 15 anos de contribuição"
       ]},
       { type: "heading", text: "BPC/LOAS para Autista Adulto" },
-      { type: "paragraph", text: "Autistas adultos que não contribuíram ao INSS ou que estão em situação de vulnerabilidade econômica podem ter direito ao BPC/LOAS, no valor de R$ 1.621,00 em 2026. É necessário comprovar renda familiar per capita inferior a 1/4 do salário mínimo." },
+      { type: "paragraph", text: "O BPC considera a referência legal de renda de até 1/4 do salário mínimo por pessoa, com as demais regras de vulnerabilidade e exclusões legais. O limite em reais de 2027 depende do salário mínimo oficial." },
       { type: "highlight", text: "Diagnóstico tardio: mesmo que o diagnóstico de TEA tenha sido feito na vida adulta, é possível comprovar que a condição existia desde a infância para fins de aposentadoria PCD." },
       { type: "heading", text: "Tomada de Decisão Apoiada" },
       { type: "paragraph", text: "Diferente da curatela, a Tomada de Decisão Apoiada permite que o autista adulto mantenha sua autonomia enquanto recebe suporte para decisões complexas. É uma alternativa menos restritiva e mais respeitosa à capacidade do indivíduo." },
@@ -5484,21 +5564,23 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: "bpc-loas-autismo-adulto-como-garantir",
     title: "BPC/LOAS para Adulto com Autismo: Requisitos e Como Garantir o Benefício",
-    seoTitle: "BPC/LOAS para Adulto com Autismo: Quem Tem Direito 2026 | Cantarelli",
+    seoTitle: "BPC/LOAS para Adulto com Autismo: Quem Tem Direito 2027 | Cantarelli",
     metaDescription: "Adulto com autismo tem direito ao BPC/LOAS? Veja os requisitos de renda, laudos, avaliação do INSS e o que fazer se o pedido for negado.",
     excerpt: "Adultos com TEA que não contribuíram ao INSS podem ter direito ao BPC/LOAS. Entenda os critérios de renda, a avaliação e como superar o indeferimento.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Autismo",
     tags: ["BPC", "LOAS", "Autismo", "TEA", "Adulto"],
     readTime: "7 min",
     keyTakeaways: [
-      "O BPC paga um salário mínimo (R$ 1.621,00 em 2026) a autistas adultos que cumprem os requisitos de deficiência e baixa renda",
-      "A renda familiar per capita deve ser inferior a R$ 405,25 em 2026",
+      "O BPC paga um salário mínimo (valor de 2027 sujeito à confirmação oficial) a autistas adultos que cumprem os requisitos de deficiência e baixa renda",
+      "A renda familiar per capita deve ser igual ou inferior a 1/4 do salário mínimo de 2027, sem excluir a avaliação de outros elementos de vulnerabilidade",
       "A Justiça frequentemente flexibiliza o critério de renda quando há gastos com tratamentos",
       "O benefício não é aposentadoria e não gera 13º salário"
     ],
     image: autismoBpcAdultoImg,
     imageAlt: "Símbolo do infinito colorido representando neurodiversidade ao lado de documentos do BPC LOAS",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "O BPC/LOAS é uma importante rede de proteção social para adultos com autismo que não possuem meios de prover sua subsistência. Diferente da aposentadoria, não exige contribuições ao INSS, bastando comprovar a deficiência e a vulnerabilidade socioeconômica." },
       { type: "heading", text: "Requisitos do BPC para Autista Adulto" },
       { type: "list", items: [
@@ -5530,6 +5612,7 @@ export const blogArticles: BlogArticle[] = [
     slug: "engenheiro-mecanico-aposentadoria-especial-tempo-especial",
     title: "Engenheiro Mecânico: Direito à Aposentadoria Especial e Conversão de Tempo Especial",
     excerpt: "Engenheiros mecânicos que trabalharam até 28/04/1995 têm direito à aposentadoria especial ou à conversão de tempo especial em comum. Entenda o enquadramento por categoria profissional.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Aposentadoria Especial",
     tags: ["Engenheiro Mecânico", "Aposentadoria Especial", "Tempo Especial", "Conversão"],
     readTime: "9 min",
@@ -5542,6 +5625,7 @@ export const blogArticles: BlogArticle[] = [
     image: engenheiroMecanicoImg,
     imageAlt: "Ferramentas de engenharia mecânica, engrenagens e capacete de segurança ao lado de documentos de aposentadoria",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "A aposentadoria especial é um benefício concedido a trabalhadores expostos a agentes nocivos à saúde ou à integridade física. Para engenheiros mecânicos, o enquadramento por categoria profissional até 28/04/1995 representa uma oportunidade significativa de antecipar a aposentadoria ou aumentar o tempo de contribuição." },
       { type: "heading", text: "Enquadramento por Categoria Profissional até 28/04/1995" },
       { type: "paragraph", text: "Até a publicação da Lei 9.032/1995 (em 28/04/1995), o reconhecimento de atividade especial era feito pelo enquadramento por categoria profissional, sem necessidade de comprovar exposição individual a agentes nocivos. Bastava exercer a profissão listada nos Decretos 53.831/64 e 83.080/79." },
@@ -5576,30 +5660,32 @@ export const blogArticles: BlogArticle[] = [
     faq: [
       { question: "Engenheiro mecânico que trabalhou em escritório tem direito à aposentadoria especial?", answer: "Até 28/04/1995, sim, pelo enquadramento por categoria. Após essa data, apenas se comprovar exposição efetiva a agentes nocivos no ambiente de trabalho." },
       { question: "A empresa fechou e não consigo o PPP. O que fazer?", answer: "É possível recorrer à Justiça do Trabalho, utilizar laudos técnicos de empresas similares (perícia por similaridade) ou outros documentos que comprovem a exposição." },
-      { question: "O enquadramento por categoria profissional ainda pode ser usado em 2026?", answer: "Sim. O direito adquirido garante que períodos trabalhados até 28/04/1995 podem ser enquadrados pela categoria profissional, independentemente de quando o pedido de aposentadoria é feito." }
+      { question: "O enquadramento por categoria profissional ainda pode ser usado em 2027?", answer: "Sim. O direito adquirido garante que períodos trabalhados até 28/04/1995 podem ser enquadrados pela categoria profissional, independentemente de quando o pedido de aposentadoria é feito." }
     ]
   },
   {
     slug: "bpc-loas-idoso-2026-como-solicitar",
-    title: "BPC/LOAS para Idoso em 2026: Requisitos Atualizados e Como Solicitar",
+    title: "BPC/LOAS para Idoso em 2027: Requisitos Atualizados e Como Solicitar",
     excerpt: "Idosos com 65 anos ou mais e baixa renda têm direito ao BPC/LOAS. Entenda os requisitos atualizados, como dar entrada e o que fazer se o pedido for negado.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "BPC/LOAS",
-    tags: ["BPC", "LOAS", "Idoso", "Baixa Renda", "2026"],
+    tags: ["BPC", "LOAS", "Idoso", "Baixa Renda", "2027"],
     readTime: "7 min",
     keyTakeaways: [
-      "Idosos com 65 anos ou mais e renda per capita inferior a R$ 405,25 têm direito ao BPC",
+      "Idosos com 65 anos ou mais e renda per capita igual ou inferior a 1/4 do salário mínimo vigente, observadas as demais regras de avaliação têm direito ao BPC",
       "O BPC para idoso não exige contribuição prévia ao INSS",
       "Inscrição no CadÚnico é obrigatória antes de solicitar",
-      "O valor do BPC em 2026 é de R$ 1.621,00 (um salário mínimo)"
+      "O valor do BPC em 2027 é de um salário mínimo vigente em 2027 (ainda sujeito à confirmação oficial) (um salário mínimo)"
     ],
     image: bpcIdosoSolicitarImg,
     imageAlt: "Documentos de aposentadoria e óculos de leitura sobre mesa de escritório para solicitação de BPC idoso",
     content: [
-      { type: "paragraph", text: "O BPC/LOAS para idoso é um benefício assistencial que garante um salário mínimo mensal para pessoas com 65 anos ou mais que não possuem meios de prover sua subsistência. Em 2026, com o salário mínimo de R$ 1.621,00, o critério de renda também foi atualizado." },
-      { type: "heading", text: "Requisitos em 2026" },
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
+      { type: "paragraph", text: "O BPC considera a referência legal de renda de até 1/4 do salário mínimo por pessoa, com as demais regras de vulnerabilidade e exclusões legais. O limite em reais de 2027 depende do salário mínimo oficial." },
+      { type: "heading", text: "Requisitos em 2027" },
       { type: "list", items: [
         "Idade mínima: 65 anos",
-        "Renda familiar per capita inferior a 1/4 do salário mínimo (R$ 405,25)",
+        "Renda familiar per capita inferior a 1/4 do salário mínimo (calculada sobre o salário mínimo oficial de 2027)",
         "Inscrição atualizada no CadÚnico",
         "Residir no Brasil",
         "Não receber outro benefício previdenciário ou assistencial (exceto assistência médica e pensão especial)"
@@ -5620,54 +5706,90 @@ export const blogArticles: BlogArticle[] = [
     ],
     faq: [
       { question: "O BPC para idoso é vitalício?", answer: "O BPC é mantido enquanto as condições de elegibilidade forem atendidas. Revisões periódicas verificam se o beneficiário ainda se enquadra." },
-      { question: "Idoso que mora com filho que trabalha perde o direito ao BPC?", answer: "Depende. Se a renda per capita familiar ultrapassar R$ 405,25, o BPC pode ser negado. Porém, a Justiça pode flexibilizar o critério." },
+      { question: "Idoso que mora com filho que trabalha perde o direito ao BPC?", answer: "Depende. Se a renda per capita familiar ultrapassar o limite legal de renda calculado sobre o salário mínimo vigente, o BPC pode ser negado. Porém, a Justiça pode flexibilizar o critério." },
       { question: "O BPC gera 13º salário?", answer: "Não. O BPC não é aposentadoria e não gera 13º salário, embora haja projetos de lei para incluir esse direito." }
     ]
   },
   {
     slug: "revisao-da-vida-toda-2026-entenda",
-    title: "Revisão da Vida Toda em 2026: O Que Mudou e Quem Ainda Tem Direito",
-    excerpt: "A revisão da vida toda permite incluir contribuições anteriores a julho de 1994 no cálculo do benefício. Entenda o cenário atual e se você pode se beneficiar.",
+    title: "Revisão da Vida Toda em 2027: Decisão do STF e Limites",
+    excerpt: "O STF tornou obrigatória a regra de transição para os segurados abrangidos. Entenda o Tema 1102 e os limites da modulação, sem promessa de recálculo.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Revisão",
     tags: ["Revisão", "Vida Toda", "STF", "INSS", "Cálculo"],
     readTime: "8 min",
     keyTakeaways: [
-      "A revisão da vida toda inclui todas as contribuições no cálculo, inclusive as anteriores a julho/1994",
-      "O STF julgou constitucional a tese, mas existem critérios de elegibilidade",
-      "O prazo decadencial de 10 anos deve ser observado para cada beneficiário",
-      "Nem todos os aposentados se beneficiam — é necessário fazer a simulação"
-    ],
+      "Não há direito geral de escolher a revisão da vida toda por ser mais favorável",
+      "O Tema 1102 do STF determina a aplicação obrigatória da regra de transição aos segurados abrangidos",
+      "A modulação protege valores e despesas em hipóteses específicas, não cria um direito geral ao recálculo",
+      "Processos anteriores devem ser examinados individualmente com os documentos judiciais"
+],
     image: revisaoVidaTodaImg,
     imageAlt: "Lupa sobre documentos financeiros e cálculos de revisão de aposentadoria do INSS",
     content: [
-      { type: "paragraph", text: "A revisão da vida toda é uma das teses revisionais mais importantes do direito previdenciário brasileiro. Ela permite que o segurado inclua no cálculo do benefício todas as contribuições realizadas ao longo da vida, inclusive aquelas anteriores a julho de 1994 — que normalmente são descartadas pela regra de transição." },
-      { type: "heading", text: "O Que é a Revisão da Vida Toda" },
-      { type: "paragraph", text: "A Lei 9.876/1999 criou uma regra de transição que considera apenas as contribuições a partir de julho de 1994 para o cálculo dos benefícios. A revisão da vida toda questiona essa regra, permitindo o uso de TODAS as contribuições quando isso for mais vantajoso para o segurado." },
-      { type: "heading", text: "Quem Pode se Beneficiar" },
-      { type: "list", items: [
-        "Aposentados que tinham salários altos antes de julho de 1994",
-        "Segurados que tiveram redução salarial após 1994",
-        "Benefícios concedidos após a Lei 9.876/1999 (novembro de 1999)",
-        "Aposentados dentro do prazo decadencial de 10 anos da concessão"
-      ]},
-      { type: "highlight", text: "Atenção: nem sempre a revisão da vida toda é vantajosa. Se as contribuições anteriores a 1994 eram baixas, o recálculo pode reduzir o benefício. Sempre faça a simulação antes de entrar com o pedido." },
-      { type: "heading", text: "Prazo para Solicitar" },
-      { type: "paragraph", text: "O prazo decadencial para revisões é de 10 anos a contar da data de concessão do benefício (primeiro pagamento). Quem se aposentou há mais de 10 anos pode ter perdido o direito. Porém, há discussões jurídicas sobre o início da contagem desse prazo." },
-      { type: "heading", text: "Conclusão" },
-      { type: "paragraph", text: "A revisão da vida toda pode significar um aumento significativo no valor da aposentadoria. Mas é essencial fazer a simulação antes de ingressar com a ação. A Cantarelli Advocacia realiza o cálculo completo e orienta sobre a viabilidade da revisão para cada caso." }
-    ],
+      {
+            "type": "highlight",
+            "text": "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas."
+      },
+      {
+            "type": "paragraph",
+            "text": "A revisão da vida toda discutia a inclusão de contribuições anteriores a julho de 1994 no cálculo do benefício. O entendimento favorável anterior foi superado: o STF, nas ADIs 2.110/2.111 e no Tema 1102, fixou a aplicação obrigatória da regra de transição do art. 3º da Lei 9.876/1999 para os segurados abrangidos. Atualizar o ano do artigo não reabre essa possibilidade."
+      },
+      {
+            "type": "heading",
+            "text": "O Que o STF Decidiu"
+      },
+      {
+            "type": "paragraph",
+            "text": "O segurado abrangido pela regra de transição não pode optar pelo cálculo definitivo do art. 29 da Lei 8.213/1991 apenas porque o resultado seria maior. Ter salários altos antes de julho de 1994 e estar dentro do prazo decadencial não são suficientes para reconhecer a revisão."
+      },
+      {
+            "type": "heading",
+            "text": "Limites da Modulação"
+      },
+      {
+            "type": "paragraph",
+            "text": "A tese do Tema 1102 registra a não devolução de valores recebidos por decisões judiciais provisórias ou definitivas proferidas até 5 de abril de 2024. Também trata da não cobrança de honorários sucumbenciais, custas e perícias contábeis dos autores de ações pendentes naquela data. Essas proteções não equivalem a um direito geral a novos pagamentos ou recálculo."
+      },
+      {
+            "type": "heading",
+            "text": "Processos Anteriores e Outras Revisões"
+      },
+      {
+            "type": "paragraph",
+            "text": "A situação de cada processo depende de suas decisões, datas e efeitos jurídicos. A data de ajuizamento, por si só, não cria exceção geral. Outras revisões por erro de cálculo ou de contribuições têm fundamentos próprios e não se confundem com a revisão da vida toda."
+      },
+      {
+            "type": "heading",
+            "text": "Orientação para 2027"
+      },
+      {
+            "type": "paragraph",
+            "text": "Antes de qualquer medida, o escritório deve examinar a carta de concessão, os cálculos, o CNIS e eventual processo judicial, confrontando-os com a tese oficial. Não há promessa de aumento de benefício ou êxito."
+      }
+],
     faq: [
-      { question: "Pensionistas também podem pedir a revisão da vida toda?", answer: "Sim. Se o benefício originário (aposentadoria do falecido) pode ser revisado, a pensão derivada também será recalculada." },
-      { question: "Quem recebe um salário mínimo pode se beneficiar?", answer: "Se as contribuições anteriores a 1994 eram maiores, sim. Se sempre contribuiu sobre o mínimo, provavelmente não haverá diferença." },
-      { question: "A revisão é feita administrativamente ou na Justiça?", answer: "O INSS não faz essa revisão administrativamente. É necessário ingressar com ação judicial para obter o recálculo." }
-    ]
+      {
+            "question": "Ter contribuições anteriores a 1994 garante a revisão?",
+            "answer": "Não. O Tema 1102 tornou obrigatória a regra de transição para os segurados abrangidos, sem escolha automática pelo cálculo mais favorável."
+      },
+      {
+            "question": "A modulação autoriza novos pedidos de revisão?",
+            "answer": "Não como regra geral. Ela protege valores recebidos e despesas processuais em situações delimitadas na tese. O processo concreto deve ser analisado."
+      },
+      {
+            "question": "Outras revisões do INSS continuam possíveis?",
+            "answer": "Podem existir revisões com fundamentos diferentes, como erros de cálculo ou vínculos, sujeitas aos requisitos e prazos próprios. Não há concessão automática."
+      }
+]
   },
   {
     slug: "planejamento-previdenciario-quando-continuar-contribuindo",
     title: "Quando Vale a Pena Continuar Contribuindo ao INSS? Planejamento Estratégico",
-    excerpt: "Descubra se vale a pena continuar pagando o INSS para aumentar o valor da aposentadoria ou se é melhor dar entrada agora. Análise estratégica para 2026.",
+    excerpt: "Descubra se vale a pena continuar pagando o INSS para aumentar o valor da aposentadoria ou se é melhor dar entrada agora. Análise estratégica para 2027.",
+    lastUpdated: "14 de Dezembro, 2026",
     category: "Planejamento",
-    tags: ["Planejamento", "Contribuição", "INSS", "Estratégia", "2026"],
+    tags: ["Planejamento", "Contribuição", "INSS", "Estratégia", "2027"],
     readTime: "7 min",
     keyTakeaways: [
       "Cada ano adicional de contribuição pode aumentar o benefício em 2%",
@@ -5678,6 +5800,7 @@ export const blogArticles: BlogArticle[] = [
     image: planejamentoContinuarImg,
     imageAlt: "Caderno de planejamento financeiro com gráficos de aposentadoria e calculadora",
     content: [
+      { type: "highlight", text: "Conteúdo atualizado para 2027 em 14 de dezembro de 2026. As mudanças confirmadas estão separadas de projeções; valores anuais ainda sem publicação oficial não são tratados como definitivos. Datas históricas de normas e decisões foram preservadas." },
       { type: "paragraph", text: "Uma das decisões mais importantes na vida previdenciária é determinar o momento ideal para requerer a aposentadoria. Parar de contribuir cedo demais pode significar um benefício menor para o resto da vida, enquanto contribuir por tempo desnecessário representa dinheiro desperdiçado." },
       { type: "heading", text: "Como Funciona o Cálculo do Benefício" },
       { type: "paragraph", text: "Após a Reforma da Previdência, o cálculo da aposentadoria considera 60% da média salarial + 2% por ano que exceder 20 anos de contribuição (homens) ou 15 anos (mulheres). Isso significa que cada ano adicional pode aumentar significativamente o valor." },
