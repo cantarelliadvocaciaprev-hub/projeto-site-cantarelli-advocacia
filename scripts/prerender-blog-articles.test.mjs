@@ -39,8 +39,8 @@ test("prerender contains real article text, service text and correct page schema
     }
     plugin.writeBundle();
     const article = fs.readFileSync("output/blog/aposentadoria-por-pontos-2026-regras/index.html", "utf8");
-    assert.match(article, /61 \+ 42 = 103/);
-    assert.match(article, /"dateModified":"2026-11-09"/);
+    assert.match(article, /62 \+ 42 = 104/);
+    assert.match(article, /"dateModified":"2026-12-14"/);
     assert.match(article, /"@type":"BlogPosting"/);
     const service = fs.readFileSync("output/bpc-loas-recife/index.html", "utf8");
     assert.match(service, /"@type":"WebPage"/);

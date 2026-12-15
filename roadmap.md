@@ -24,8 +24,9 @@
 - [ ] Conferir artigos do painel sem foto — consulta ao Lovable Cloud indisponível nesta conferência
 - [x] Aplicar estrutura da Fase 3: campos editoriais, seis hubs, datas existentes, aviso, sumário H2/H3, links relacionados e HTML inicial — 504 combinações sem excesso lateral ou H1/breadcrumb duplicados; testes passaram; pendências editoriais listadas
 - [ ] Completar Fase 3: respostas rápidas restantes, fontes estruturadas, autoria/revisão/foto, vigência, FAQs adicionais e páginas de serviço solicitadas — aguarda informações confirmadas e conteúdo jurídico do escritório; editor administrativo/HTML de posts exclusivos do painel depende do Lovable Cloud indisponível
-- [ ] Atualizar artigos anuais para 2027 sem alterar datas de normas, fontes e URLs já indexadas
-- [ ] Corrigir informações anuais não confirmadas e anomalias nas imagens indicadas; conferir testes e navegação
+- [x] Atualizar 61 artigos anuais para 2027, distinguindo mudanças confirmadas de valores pendentes, preservando datas históricas e URLs; 19 testes do catálogo/editoriais e três de HTML público passaram; os cinco artigos citados foram abertos na prévia
+- [x] Corrigir informações anuais não confirmadas, valores antigos e contradições de aposentadoria especial e revisão da vida toda; testes e navegação conferidos
+- [ ] Corrigir anomalias nas fotografias — aguarda indicação das imagens afetadas
 - [x] Corrigir URLs canônicas, sitemap, robots, HTML inicial, metadados e links conforme roteiro técnico — 135 URLs publicadas retornam 200; sete aliases recuperam conteúdo na prévia; cache anual de assets confirmado
 - [ ] Aplicar alterações técnicas no domínio público e conferir código-fonte após publicação — aguarda nova publicação
 - [ ] Implementar 301 personalizados e trocar www 302 por 301 — hospedagem não oferece controle desses redirecionamentos; exige camada externa de domínio/CDN

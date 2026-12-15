@@ -11,3 +11,4 @@
 - Share blog topic assignment, editorial fields, dates and related-link selection between the browser and prerender generator so public HTML matches the article model; unknown editorial facts stay empty.
 - Render the Metricool pixel only inside the accepted-cookie boundary on public pages; never embed it in static HTML, so refusal prevents third-party requests.
 - Generate content-hashed 1200×630 JPEG sharing renditions from the same article and service photographs during prerendering; emit one matching OG/Twitter image and remove inherited image metadata to keep static previews accurate and lightweight.
+- Annual article updates preserve indexed slugs and historical statute dates; update both the catalog and editorial dates, and distinguish enacted rules from unconfirmed monetary forecasts so browser and prerender content stay consistent.
