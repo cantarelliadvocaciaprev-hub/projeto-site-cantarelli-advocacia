@@ -16,34 +16,40 @@ const BancarioSection = () => {
 
   const comparisonData = [
     {
-      criterion: "Tipo de Benefício",
-      b31: "Auxílio-Doença (B31)",
-      b91: "Auxílio-Acidente (B91)",
-    },
-    {
       criterion: "Natureza",
-      b31: "Temporário - durante incapacidade",
-      b91: "Indenização mensal até à aposentadoria",
+      b31: "Incapacidade temporária sem relação com o trabalho",
+      b91: "Incapacidade temporária por acidente ou doença do trabalho",
+      b94: "Indenização por sequela permanente que reduz a capacidade",
     },
     {
       criterion: "Valor",
-      b31: "91% da média salarial",
-      b91: "50% do salário de benefício",
+      b31: "91% do salário de benefício",
+      b91: "91% do salário de benefício",
+      b94: "50% do salário de benefício",
     },
     {
-      criterion: "Depósitos FGTS",
-      b31: "Mantidos durante afastamento",
-      b91: "Mantidos + direito a recolhimento",
+      criterion: "Carência",
+      b31: "12 contribuições, salvo exceções legais",
+      b91: "Não exige",
+      b94: "Não exige",
+    },
+    {
+      criterion: "FGTS",
+      b31: "Sem depósito no afastamento",
+      b91: "Depósito obrigatório durante o afastamento",
+      b94: "Segue normal sobre o salário",
     },
     {
       criterion: "Estabilidade",
-      b31: "12 meses após alta médica",
-      b91: "Estabilidade provisória garantida",
+      b31: "Não há",
+      b91: "12 meses após a alta (art. 118 da Lei 8.213/91)",
+      b94: "Decorre do B91 anterior",
     },
     {
-      criterion: "Acúmulo",
-      b31: "Não acumula com trabalho",
-      b91: "Acumula com salário e pode continuar trabalhando",
+      criterion: "Trabalho",
+      b31: "Afastado",
+      b91: "Afastado",
+      b94: "Pode trabalhar; acumula com o salário; pago até a aposentadoria",
     },
   ];
 
@@ -103,10 +109,12 @@ const BancarioSection = () => {
             itemProp="description"
             style={{ fontSize: '18px' }}
           >
-            <strong>Bancários com LER/DORT ou Síndrome de Burnout têm direito ao Auxílio-Acidente (B91)</strong>, 
-            indenização que paga 50% do salário do benefício. 
-            O Nexo Concausal comprova a relação entre a doença e as metas abusivas do banco, 
-            garantindo também estabilidade de 12 meses e continuidade dos depósitos de FGTS.
+            <strong>Bancários com LER/DORT, Burnout ou outra doença relacionada ao trabalho podem ter direito a benefícios acidentários do INSS</strong>: 
+            o auxílio por incapacidade temporária acidentário (B91), durante o afastamento, e o auxílio-acidente (B94), 
+            quando fica sequela permanente que reduz a capacidade para o trabalho. 
+            O B91 assegura depósitos de FGTS durante o afastamento e estabilidade de 12 meses após a alta. 
+            O B94 corresponde a 50% do salário de benefício, acumula com o salário e é pago até a aposentadoria. 
+            Cada caso depende de perícia e da comprovação do nexo com o trabalho.
           </p>
         </div>
 
@@ -115,10 +123,10 @@ const BancarioSection = () => {
           <span>Nexo Concausal</span>
           <span>CID-11 QD85 Burnout</span>
           <span>CID-11 Z73.0</span>
-          <span>Metas Abusivas Bancários</span>
+          <span>Doença Ocupacional Bancários</span>
           <span>LER DORT Bancário</span>
           <span>Auxílio-Acidente Bancário</span>
-          <span>B91 Benefício INSS</span>
+          <span>B91 e B94 INSS</span>
         </div>
 
         {/* Conditions Grid */}
@@ -146,18 +154,19 @@ const BancarioSection = () => {
           ))}
         </div>
 
-        {/* Comparison Table B31 vs B91 */}
+        {/* Comparison Table B31 vs B91 vs B94 */}
         <div className="max-w-5xl mx-auto mb-16">
           <h3 className="text-2xl font-display font-bold text-foreground text-center mb-8">
-            Comparativo: Auxílio-Doença (B31) vs Auxílio-Acidente (B91)
+            Comparativo: B31 (comum), B91 (acidentário) e B94 (auxílio-acidente)
           </h3>
           <div className="bg-background rounded-xl border border-border overflow-hidden shadow-lg">
             <Table>
               <TableHeader>
                 <TableRow className="bg-primary/5">
                   <TableHead className="font-display font-bold text-foreground">Critério</TableHead>
-                  <TableHead className="font-display font-bold text-foreground">Auxílio-Doença (B31)</TableHead>
-                  <TableHead className="font-display font-bold text-primary">Auxílio-Acidente (B91)</TableHead>
+                  <TableHead className="font-display font-bold text-foreground">B31 (comum)</TableHead>
+                  <TableHead className="font-display font-bold text-foreground">B91 (acidentário)</TableHead>
+                  <TableHead className="font-display font-bold text-primary">B94 (auxílio-acidente)</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -165,7 +174,8 @@ const BancarioSection = () => {
                   <TableRow key={index} className="hover:bg-muted/50">
                     <TableCell className="font-semibold text-foreground">{row.criterion}</TableCell>
                     <TableCell className="text-muted-foreground">{row.b31}</TableCell>
-                    <TableCell className="text-primary font-medium">{row.b91}</TableCell>
+                    <TableCell className="text-muted-foreground">{row.b91}</TableCell>
+                    <TableCell className="text-primary font-medium">{row.b94}</TableCell>
                   </TableRow>
                 ))}
               </TableBody>
@@ -187,7 +197,7 @@ const BancarioSection = () => {
                 FGTS Mantido
               </h4>
               <p className="text-sm text-muted-foreground font-body">
-                Depósitos continuam durante todo o período de afastamento
+                Depósitos durante o afastamento acidentário (B91)
               </p>
             </div>
             <div className="bg-background p-6 rounded-lg border-2 border-primary/30 text-center">
@@ -198,7 +208,7 @@ const BancarioSection = () => {
                 Estabilidade 12 Meses
               </h4>
               <p className="text-sm text-muted-foreground font-body">
-                Proteção contra demissão após retorno ao trabalho
+                Após a alta do B91
               </p>
             </div>
             <div className="bg-background p-6 rounded-lg border-2 border-primary/30 text-center">
@@ -209,7 +219,7 @@ const BancarioSection = () => {
                 Indenização 50%
               </h4>
               <p className="text-sm text-muted-foreground font-body">
-                Auxílio-Acidente vitalício que acumula com salário
+                Auxílio-acidente (B94), pago até a aposentadoria e acumulável com o salário
               </p>
             </div>
           </div>

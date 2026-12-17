@@ -32,7 +32,7 @@ const Stars = ({ count = 5 }: { count?: number }) => (
 
 const GoogleReviewsWidget = () => {
   const [rating, setRating] = useState("4.9");
-  const [count, setCount] = useState(141);
+  const [count, setCount] = useState(182);
   const [reviews, setReviews] = useState<Review[]>(FALLBACK_REVIEWS);
 
   useEffect(() => {

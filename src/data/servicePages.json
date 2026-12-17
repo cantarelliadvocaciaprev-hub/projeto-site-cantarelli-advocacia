@@ -631,7 +631,7 @@
       },
       {
         "question": "A perícia é feita em qual estado?",
-        "answer": "A perícia do INSS é agendada em agência próxima da residência do segurado. Nas ações judiciais, em regra, o processo tramita na Justiça Federal do domicílio do segurado e a perícia judicial ocorre nessa localidade. O segurado não precisa viajar a Recife para ser avaliado. O acompanhamento jurídico, a organização dos documentos e as orientações sobre a perícia são feitos à distância."
+        "answer": "A perícia do INSS é agendada em agência próxima da residência do segurado. Nas ações judiciais, a Justiça competente depende do benefício: nos benefícios acidentários (B91 e B94, decorrentes de acidente ou doença do trabalho), a ação tramita na Justiça Estadual da comarca do segurado; nos demais, na Justiça Federal do domicílio do segurado. Em ambos os casos, a perícia judicial ocorre nessa localidade. O segurado não precisa viajar a Recife para ser avaliado. O acompanhamento jurídico, a organização dos documentos e as orientações sobre a perícia são feitos à distância."
       },
       {
         "question": "Posso contratar um advogado previdenciário de outro estado?",
