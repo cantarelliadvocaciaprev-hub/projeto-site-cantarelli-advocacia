@@ -61,7 +61,7 @@ const BancarioSection = () => {
     },
     {
       title: "Síndrome de Burnout",
-      description: "Esgotamento profissional por metas abusivas",
+      description: "Esgotamento profissional relacionado ao trabalho",
       technical: "CID-11 QD85 (anteriormente Z73.0)",
     },
     {
@@ -116,17 +116,6 @@ const BancarioSection = () => {
             O B94 corresponde a 50% do salário de benefício, acumula com o salário e é pago até a aposentadoria. 
             Cada caso depende de perícia e da comprovação do nexo com o trabalho.
           </p>
-        </div>
-
-        {/* Technical Keywords for SEO - Hidden but crawlable */}
-        <div className="sr-only" aria-hidden="true">
-          <span>Nexo Concausal</span>
-          <span>CID-11 QD85 Burnout</span>
-          <span>CID-11 Z73.0</span>
-          <span>Doença Ocupacional Bancários</span>
-          <span>LER DORT Bancário</span>
-          <span>Auxílio-Acidente Bancário</span>
-          <span>B91 e B94 INSS</span>
         </div>
 
         {/* Conditions Grid */}
