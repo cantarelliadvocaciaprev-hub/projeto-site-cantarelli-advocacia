@@ -11,7 +11,7 @@ test("prerender contains real article text, service text and correct page schema
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "cantarelli-prerender-"));
   try {
     fs.mkdirSync(path.join(dir, "src/data"), { recursive: true });
-    for (const file of ["blogArticles.ts", "servicePages.json"]) fs.copyFileSync(path.join(root, "src/data", file), path.join(dir, "src/data", file));
+    for (const file of ["blogArticles.ts", "servicePages.json", "privacyPolicy.json"]) fs.copyFileSync(path.join(root, "src/data", file), path.join(dir, "src/data", file));
     fs.mkdirSync(path.join(dir, "src/components"), { recursive: true });
     fs.copyFileSync(path.join(root, "src/components/Hero.tsx"), path.join(dir, "src/components/Hero.tsx"));
     fs.mkdirSync(path.join(dir, "output"));
@@ -71,6 +71,9 @@ test("prerender contains real article text, service text and correct page schema
     for (const page of JSON.parse(fs.readFileSync("src/data/servicePages.json", "utf8"))) {
       assertPreview(fs.readFileSync(`output/${page.slug}/index.html`, "utf8"), "office-building");
     }
+    const privacyHtml = fs.readFileSync("output/politica-de-privacidade/index.html", "utf8");
+    for (const section of JSON.parse(fs.readFileSync("src/data/privacyPolicy.json", "utf8")).sections) assert.ok(privacyHtml.includes(`<h2>${section.heading}</h2>`), section.heading);
+    assert.match(privacyHtml, /<a href="https:\/\/lovable\.dev\/privacy">/);
     const home = fs.readFileSync("output/index.html", "utf8");
     assert.match(home, /Seu futuro planejado\. Sua previdência segura\./);
     assert.match(home, /A Cantarelli Advocacia é especialista em Direito Previdenciário/);

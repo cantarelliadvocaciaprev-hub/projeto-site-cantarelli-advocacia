@@ -32,3 +32,5 @@
 - [ ] Implementar 301 personalizados e trocar www 302 por 301 — hospedagem não oferece controle desses redirecionamentos; exige camada externa de domínio/CDN
 - [ ] Medir e reduzir JS/CSS não usado e bloqueios restantes — números do roteiro não reproduzidos; depende de auditoria de performance atual
 - [x] Conferir as 135 páginas em celular/computador e temas claro/escuro — 540 combinações; corrigidos excesso lateral dos artigos, título duplicado e serviço com barra final; links relacionados abertos
+- [x] Reescrever a política de privacidade conforme a LGPD com base no que o site coleta — página e HTML público conferidos; testes passaram
+- [ ] Validar a política com o escritório: nome/e-mail do encarregado, prazos de conservação e base legal da medição própria — aguarda definição do escritório
