@@ -99,6 +99,9 @@ import doencaOcupacionalAcidenteImg from "@/assets/blog/doenca-ocupacional-acide
 import pensaoUniaoEstavelImg from "@/assets/blog/pensao-morte-uniao-estavel-2026.jpg?format=webp&quality=78";
 import autismoCuratelaImg from "@/assets/blog/autismo-curatela-previdencia-2026.jpg?format=webp&quality=78";
 import autismoBpcAdultoImg from "@/assets/blog/autismo-bpc-adulto-2026.jpg?format=webp&quality=78";
+import bpcAutistaNegadoImg from "@/assets/blog/bpc-autista-negado-o-que-fazer.jpg?format=webp&quality=78";
+import rendaFamiliarBpcAutistaImg from "@/assets/blog/renda-familiar-bpc-autista.jpg?format=webp&quality=78";
+import avaliacaoBpcAutistaImg from "@/assets/blog/avaliacao-medica-social-bpc-autista.jpg?format=webp&quality=78";
 import licencaPaternidadeImg from "@/assets/blog/licenca-paternidade-lei-15371-2026.jpg?format=webp&quality=78";
 import salMatPrazo30Img from "@/assets/blog/salario-maternidade-prazo-30-dias-2026.jpg?format=webp&quality=78";
 import motoristaCobradorOnibusImg from "@/assets/blog/motorista-cobrador-onibus-aposentadoria-especial-2026.jpg?format=webp&quality=78";
@@ -5908,7 +5911,166 @@ export const blogArticles: BlogArticle[] = [
       { question: "A empresa pode demitir após doença ocupacional?", answer: "Não durante os 12 meses de estabilidade após o retorno. A demissão nesse período gera direito à reintegração ou indenização." },
       { question: "Doença degenerativa pode ser considerada ocupacional?", answer: "Sim, quando o trabalho acelerou ou agravou a doença. Hérnias de disco e artrose, por exemplo, podem ser reconhecidas como ocupacionais em trabalhadores com esforço físico." }
     ]
+  },
+  {
+    slug: "bpc-loas-autista-negado-o-que-fazer",
+    title: "BPC/LOAS para Autista Negado: O Que Fazer",
+    seoTitle: "BPC para Autista Negado: O Que Fazer | Cantarelli",
+    metaDescription: "BPC/LOAS do autista negado? Veja os motivos comuns de indeferimento e a diferença entre recurso administrativo, novo pedido e ação judicial.",
+    excerpt: "Quando o INSS nega o BPC/LOAS de uma pessoa com autismo, o primeiro passo é entender o motivo. Veja as causas mais comuns e os caminhos possíveis: recurso, novo pedido ou ação judicial.",
+    date: "17 de Dezembro, 2026",
+    category: "Autismo",
+    tags: ["BPC", "LOAS", "Autismo", "TEA", "Indeferimento", "Recurso"],
+    readTime: "6 min",
+    keyTakeaways: [
+      "A Lei 12.764/2012 considera a pessoa com TEA pessoa com deficiência para todos os efeitos legais, mas o BPC também exige impedimento de longo prazo e baixa renda familiar",
+      "Os indeferimentos mais comuns envolvem renda familiar acima do limite, avaliação que não reconheceu a deficiência, CadÚnico desatualizado e exigências não cumpridas",
+      "Recurso administrativo, novo pedido e ação judicial são caminhos diferentes; a escolha depende do motivo da negativa e das provas disponíveis",
+      "Nenhum desses caminhos tem resultado garantido: cada caso depende dos documentos e do processo administrativo"
+    ],
+    image: bpcAutistaNegadoImg,
+    imageAlt: "Mãe lê a carta de indeferimento do BPC à mesa de casa enquanto o filho brinca ao fundo",
+    content: [
+      { type: "paragraph", text: "Receber a negativa do BPC/LOAS depois de reunir laudos, relatórios e cadastros é frustrante, mas a decisão do INSS não encerra a discussão. Antes de escolher o próximo passo, é preciso saber por que o pedido foi indeferido, porque cada motivo aponta para uma providência diferente." },
+      { type: "heading", text: "Por que o BPC do autista é negado" },
+      { type: "paragraph", text: "O BPC previsto na Lei 8.742/1993 (LOAS) exige dois requisitos ao mesmo tempo: a deficiência, entendida como impedimento de longo prazo, e a renda familiar por pessoa dentro do limite legal. A Lei 12.764/2012 reconhece a pessoa com Transtorno do Espectro Autista como pessoa com deficiência, mas o INSS ainda avalia o impacto do impedimento e a situação econômica da família. Os motivos mais frequentes de indeferimento são:" },
+      { type: "list", items: [
+        "Renda familiar por pessoa calculada acima de 1/4 do salário mínimo",
+        "Avaliação médica ou social que não reconheceu impedimento de longo prazo ou considerou reduzidas as barreiras enfrentadas",
+        "Cadastro Único desatualizado ou com composição familiar e renda diferentes da realidade",
+        "Exigência de documento não atendida no prazo ou falta à avaliação agendada",
+        "Laudos e relatórios que informam o diagnóstico, mas não descrevem as limitações no dia a dia"
+      ]},
+      { type: "paragraph", text: "O fundamento da decisão consta do comunicado de indeferimento e, com mais detalhes, do processo administrativo. É nele que se verifica qual renda foi considerada, quem foi incluído no grupo familiar e o que as avaliações registraram." },
+      { type: "heading", text: "Recurso administrativo" },
+      { type: "paragraph", text: "O recurso é dirigido ao Conselho de Recursos da Previdência Social e deve ser apresentado em 30 dias contados da ciência da decisão. Ele discute o mesmo requerimento e costuma ser adequado quando o problema está na análise feita pelo INSS, como um erro no cálculo da renda ou a desconsideração de documentos que já estavam no processo." },
+      { type: "heading", text: "Novo pedido" },
+      { type: "paragraph", text: "Um novo requerimento faz sentido quando a situação mudou depois da negativa: a renda da família diminuiu, a composição do grupo familiar foi corrigida no Cadastro Único ou surgiram laudos e relatórios mais completos. O novo pedido tem uma nova data de entrada, o que pode influenciar eventuais valores retroativos. Por isso, a comparação com o recurso deve ser feita antes da escolha." },
+      { type: "heading", text: "Ação judicial" },
+      { type: "paragraph", text: "A negativa administrativa também pode ser discutida na Justiça Federal. No processo judicial, costumam ser realizados uma perícia médica e um estudo social, e o juiz pode considerar outros elementos de vulnerabilidade além do cálculo numérico da renda, como o comprometimento do orçamento com tratamentos. O Supremo Tribunal Federal já decidiu que o critério de 1/4 do salário mínimo não é o único meio de demonstrar a necessidade da família." },
+      { type: "highlight", text: "Importante: não existe um caminho melhor em abstrato. A escolha entre recurso, novo pedido e ação judicial depende do motivo do indeferimento, dos prazos e das provas. Nenhuma dessas medidas garante a concessão do benefício." },
+      { type: "heading", text: "O que ajuda a entender a negativa" },
+      { type: "list", items: [
+        "Comunicado de indeferimento e cópia do processo administrativo",
+        "Laudo médico com CID e descrição das limitações e do suporte necessário",
+        "Relatórios de terapias e da escola",
+        "Folha resumo do Cadastro Único",
+        "Comprovantes de renda e de despesas com tratamento"
+      ]},
+      { type: "heading", text: "Conclusão" },
+      { type: "paragraph", text: "A negativa do BPC para a pessoa com autismo deve ser lida com atenção antes de qualquer providência. A Cantarelli Advocacia pode analisar o processo administrativo, explicar o fundamento da decisão e orientar sobre as alternativas cabíveis no seu caso." }
+    ],
+    faq: [
+      { question: "O laudo de autismo garante o BPC?", answer: "Não. O diagnóstico é o ponto de partida, mas o INSS avalia o impedimento de longo prazo, as barreiras enfrentadas e a renda familiar. Os dois requisitos precisam ser comprovados." },
+      { question: "Qual é o prazo para recorrer da negativa do BPC?", answer: "O recurso ao Conselho de Recursos da Previdência Social deve ser apresentado em 30 dias contados da ciência da decisão do INSS." },
+      { question: "Preciso recorrer ao INSS antes de entrar na Justiça?", answer: "É necessário ter feito o requerimento administrativo e recebido a negativa, mas não é obrigatório esgotar os recursos administrativos antes da ação judicial. A conveniência de cada caminho depende do caso." },
+      { question: "Posso fazer um novo pedido depois da negativa?", answer: "Sim. O novo pedido costuma ser indicado quando a renda, a composição familiar ou a documentação mudaram. Ele terá uma nova data de entrada." }
+    ]
+  },
+  {
+    slug: "renda-familiar-bpc-autista-quem-entra-no-calculo",
+    title: "Renda Familiar no BPC do Autista: Quem Entra no Cálculo",
+    seoTitle: "Renda Familiar no BPC do Autista: Quem Entra | Cantarelli",
+    metaDescription: "Entenda o critério de 1/4 do salário mínimo no BPC do autista, quem compõe o grupo familiar e como os gastos com tratamento e terapias são considerados.",
+    excerpt: "O BPC/LOAS exige renda familiar por pessoa de até 1/4 do salário mínimo. Entenda quem faz parte do grupo familiar, quais rendimentos são considerados e o papel das despesas com tratamento e terapias.",
+    date: "17 de Dezembro, 2026",
+    category: "Autismo",
+    tags: ["BPC", "LOAS", "Autismo", "TEA", "Renda Familiar", "CadÚnico"],
+    readTime: "6 min",
+    keyTakeaways: [
+      "A LOAS exige renda familiar mensal por pessoa igual ou inferior a 1/4 do salário mínimo",
+      "O grupo familiar é definido pela lei e reúne apenas as pessoas listadas que vivem sob o mesmo teto",
+      "A lei prevê rendimentos que não entram no cálculo, como o BPC já recebido por outra pessoa com deficiência ou idosa da família",
+      "Gastos comprovados com tratamentos e terapias podem ser considerados na análise da vulnerabilidade, sem efeito automático"
+    ],
+    image: rendaFamiliarBpcAutistaImg,
+    imageAlt: "Casal confere contas, recibos e anotações da renda da família à mesa de casa",
+    content: [
+      { type: "paragraph", text: "No BPC/LOAS da pessoa com autismo, a renda da família costuma gerar tantas dúvidas quanto a avaliação da deficiência. O cálculo parece simples, mas depende de duas perguntas: quem faz parte do grupo familiar e quais rendimentos são contados." },
+      { type: "heading", text: "O critério de 1/4 do salário mínimo" },
+      { type: "paragraph", text: "A Lei 8.742/1993 (LOAS) considera incapaz de prover a manutenção da pessoa com deficiência a família cuja renda mensal por pessoa seja igual ou inferior a 1/4 do salário mínimo. O cálculo soma os rendimentos mensais dos integrantes do grupo familiar e divide o total pelo número de integrantes. Como o salário mínimo é reajustado anualmente, o limite em reais muda a cada ano e deve ser conferido na publicação oficial." },
+      { type: "heading", text: "Quem compõe o grupo familiar" },
+      { type: "paragraph", text: "A LOAS define a família, para o BPC, como o conjunto formado pelas pessoas abaixo, desde que vivam sob o mesmo teto:" },
+      { type: "list", items: [
+        "O requerente",
+        "O cônjuge ou companheiro",
+        "Os pais e, na ausência de um deles, a madrasta ou o padrasto",
+        "Os irmãos solteiros",
+        "Os filhos e enteados solteiros",
+        "Os menores tutelados"
+      ]},
+      { type: "paragraph", text: "Parentes que não aparecem nessa lista, como avós, tios e irmãos casados, em regra não integram o grupo familiar do BPC, ainda que morem na mesma casa. Quem está na lista, mas mora em outro endereço, também não é incluído. As informações declaradas no Cadastro Único precisam refletir essa realidade, porque o INSS as utiliza na análise." },
+      { type: "heading", text: "Rendimentos que não entram no cálculo" },
+      { type: "paragraph", text: "A própria LOAS prevê rendimentos que não são computados. É o caso do BPC ou do benefício previdenciário de até um salário mínimo recebido por idoso acima de 65 anos ou por outra pessoa com deficiência da família, e dos rendimentos de estágio supervisionado e de aprendizagem. Essas regras já foram alteradas por leis posteriores, por isso a conferência com o texto vigente e com o regulamento é indispensável." },
+      { type: "heading", text: "Despesas com tratamento e terapias" },
+      { type: "paragraph", text: "Famílias de pessoas com autismo frequentemente comprometem parte relevante do orçamento com terapias, medicamentos, alimentação especial e deslocamentos. A LOAS admite que outros elementos sejam considerados na análise da vulnerabilidade, entre eles o grau da deficiência, a dependência de terceiros e o comprometimento do orçamento com gastos de saúde não atendidos pela rede pública. O Supremo Tribunal Federal também já decidiu que o critério de 1/4 do salário mínimo não é o único meio de demonstrar a necessidade." },
+      { type: "highlight", text: "Importante: as despesas não reduzem a renda de forma automática. Elas precisam ser comprovadas e são avaliadas caso a caso, no INSS ou na Justiça." },
+      { type: "heading", text: "O que costuma ser conferido" },
+      { type: "list", items: [
+        "Composição familiar e renda declaradas no Cadastro Único",
+        "Comprovantes de renda de cada integrante do grupo familiar",
+        "Benefícios recebidos por outros membros da família",
+        "Recibos e notas de terapias, medicamentos e outros gastos de saúde",
+        "Relatórios que indiquem a necessidade dos tratamentos"
+      ]},
+      { type: "heading", text: "Conclusão" },
+      { type: "paragraph", text: "O cálculo da renda no BPC do autista depende da composição correta do grupo familiar e da identificação dos rendimentos que a lei manda considerar. A Cantarelli Advocacia pode analisar a situação da sua família e esclarecer como esses critérios se aplicam ao seu caso." }
+    ],
+    faq: [
+      { question: "Avós que moram na mesma casa entram no cálculo da renda?", answer: "Em regra, não. Avós não constam da definição legal de família do BPC. A situação deve ser conferida com as informações declaradas no Cadastro Único." },
+      { question: "O BPC de um irmão com deficiência conta como renda?", answer: "A LOAS prevê que o BPC recebido por outra pessoa com deficiência ou por idoso acima de 65 anos da família não é computado no cálculo da renda do novo pedido." },
+      { question: "Gastos com terapias diminuem a renda considerada?", answer: "Não de forma automática. Despesas comprovadas com tratamentos podem ser consideradas na análise da vulnerabilidade, conforme os critérios legais e a avaliação do caso." },
+      { question: "A renda acima de 1/4 do salário mínimo impede o BPC?", answer: "Ela costuma levar ao indeferimento no INSS, mas a lei e a jurisprudência admitem a análise de outros elementos de vulnerabilidade. O resultado depende das provas de cada caso." }
+    ]
+  },
+  {
+    slug: "avaliacao-medica-social-bpc-autista-como-funciona",
+    title: "Avaliação Médica e Social do BPC para Autista: Como Funciona",
+    seoTitle: "Avaliação Médica e Social do BPC para Autista | Cantarelli",
+    metaDescription: "Entenda a avaliação biopsicossocial do BPC para autista: o que a perícia médica e a avaliação social analisam e quais laudos e relatórios são úteis.",
+    excerpt: "O BPC/LOAS da pessoa com autismo depende de uma avaliação médica e de uma avaliação social. Entenda o que cada uma analisa e quais documentos ajudam a demonstrar as limitações do dia a dia.",
+    date: "17 de Dezembro, 2026",
+    category: "Autismo",
+    tags: ["BPC", "LOAS", "Autismo", "TEA", "Avaliação Biopsicossocial", "Perícia"],
+    readTime: "6 min",
+    keyTakeaways: [
+      "A LOAS condiciona o BPC da pessoa com deficiência a uma avaliação médica e a uma avaliação social realizadas pelo INSS",
+      "A avaliação é biopsicossocial: considera o impedimento, as barreiras do ambiente e a participação da pessoa na vida social, e não apenas o diagnóstico",
+      "Para crianças e adolescentes, analisa-se o impacto nas atividades e na participação social compatíveis com a idade",
+      "Laudo com CID, relatórios de terapias e relatório da escola ajudam a descrever as limitações, mas não garantem o resultado"
+    ],
+    image: avaliacaoBpcAutistaImg,
+    imageAlt: "Assistente social conversa com avó e neta durante a avaliação social do BPC",
+    content: [
+      { type: "paragraph", text: "A Lei 12.764/2012 reconhece a pessoa com Transtorno do Espectro Autista como pessoa com deficiência para todos os efeitos legais. Para o BPC/LOAS, porém, o INSS precisa verificar se há impedimento de longo prazo e como ele afeta a vida da pessoa. Essa verificação é feita em duas etapas: a avaliação médica e a avaliação social." },
+      { type: "heading", text: "O que é a avaliação biopsicossocial" },
+      { type: "paragraph", text: "A Lei 8.742/1993 (LOAS) define a pessoa com deficiência como aquela que tem impedimento de longo prazo, com efeitos por pelo menos dois anos, de natureza física, mental, intelectual ou sensorial, que, em interação com barreiras, pode dificultar sua participação plena na sociedade. Por isso, a avaliação não se limita ao diagnóstico. Ela observa o corpo e a saúde, o ambiente em que a pessoa vive e as atividades que ela consegue ou não realizar." },
+      { type: "heading", text: "Avaliação médica" },
+      { type: "paragraph", text: "É realizada pela perícia médica e examina as funções afetadas pelo impedimento, sua duração e as limitações que ele provoca. No autismo, costumam ser relevantes a comunicação, a interação social, o comportamento, a autonomia para as atividades diárias e a necessidade de apoio de outras pessoas." },
+      { type: "heading", text: "Avaliação social" },
+      { type: "paragraph", text: "É feita por assistente social e analisa o contexto da pessoa: a composição e a rotina da família, as condições de moradia, o acesso a tratamentos, escola e transporte, e as barreiras encontradas no dia a dia. Também registra quem presta os cuidados e como isso afeta a renda e a organização familiar." },
+      { type: "heading", text: "Crianças e adolescentes" },
+      { type: "paragraph", text: "Para menores de 16 anos, o regulamento do BPC determina que se avalie o impacto da deficiência na limitação do desempenho de atividades e na restrição da participação social, de forma compatível com a idade. A análise não trata de capacidade para o trabalho, e sim de como a criança ou o adolescente participa da escola, das brincadeiras e do convívio em comparação com outros da mesma idade." },
+      { type: "heading", text: "Documentos úteis" },
+      { type: "list", items: [
+        "Laudo médico com CID, descrição das limitações e do nível de suporte necessário",
+        "Relatórios de terapias, como psicologia, fonoaudiologia e terapia ocupacional",
+        "Relatório da escola sobre adaptações, acompanhamento e dificuldades observadas",
+        "Receitas e comprovantes de tratamentos em andamento",
+        "Cadastro Único atualizado"
+      ]},
+      { type: "highlight", text: "Importante: os documentos ajudam a descrever a realidade da pessoa, mas a conclusão cabe aos avaliadores. Nenhum laudo isolado antecipa a decisão do INSS ou da Justiça." },
+      { type: "heading", text: "Depois da avaliação" },
+      { type: "paragraph", text: "O resultado das duas avaliações é combinado com a análise da renda familiar para a decisão sobre o benefício. Se o pedido for concedido, a LOAS prevê a revisão periódica para verificar se as condições que deram origem ao benefício permanecem. Se for negado, o conteúdo das avaliações consta do processo administrativo e orienta a escolha das medidas cabíveis." },
+      { type: "heading", text: "Conclusão" },
+      { type: "paragraph", text: "Compreender o que a avaliação médica e a avaliação social analisam ajuda a família a reunir informações que retratem a rotina da pessoa com autismo. A Cantarelli Advocacia pode esclarecer quais documentos são pertinentes ao seu caso e como os critérios legais se aplicam." }
+    ],
+    faq: [
+      { question: "A avaliação médica e a avaliação social acontecem no mesmo dia?", answer: "Nem sempre. São etapas distintas, agendadas pelo INSS, e podem ocorrer em datas diferentes." },
+      { question: "O nível de suporte do autismo define o resultado?", answer: "Não isoladamente. O nível de suporte é uma informação relevante, mas a avaliação considera também as barreiras do ambiente, a participação social e os demais requisitos do BPC." },
+      { question: "O relatório da escola é obrigatório?", answer: "A lei não o exige como documento obrigatório, mas ele costuma ser útil para descrever o desempenho e a participação de crianças e adolescentes." },
+      { question: "O que acontece se o INSS não reconhecer a deficiência?", answer: "O pedido é indeferido, e o fundamento consta do processo administrativo. A partir dele, avaliam-se as medidas cabíveis, como recurso, novo pedido ou ação judicial." }
+    ]
   }
 
 ];
-

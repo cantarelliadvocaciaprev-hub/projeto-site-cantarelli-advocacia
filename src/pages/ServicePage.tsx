@@ -17,7 +17,7 @@ export default function ServicePage() {
   if (!page) return null;
   const canonical = `https://cantarelliadvocacia.com.br/${page.slug}`;
   return <div className="min-h-screen bg-background">
-    <SEO title={page.slug === "advogado-previdenciario-recife" ? "Orientação Previdenciária em Recife | Cantarelli Advocacia" : `${page.title} | Cantarelli Advocacia`} description={page.description} canonical={canonical} />
+    <SEO title={page.slug === "advogado-previdenciario-recife" ? "Orientação Previdenciária em Recife | Cantarelli Advocacia" : (page.seoTitle ?? `${page.title} | Cantarelli Advocacia`)} description={page.description} canonical={canonical} />
     <LegalServiceSchema />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.faq.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) }) }} />
     <Header />
@@ -41,7 +41,7 @@ export default function ServicePage() {
         </section>
         <section className="py-6">
           <h2 className="text-xl font-bold mb-4">Fontes oficiais</h2>
-          <ul className="space-y-3">{page.sources.map((url, index) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline break-words">Base legal e fonte oficial {index + 1}</a></li>)}</ul>
+          <ul className="space-y-3">{page.sources.map((url: string, index: number) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline break-words">Base legal e fonte oficial {index + 1}</a></li>)}</ul>
         </section>
         <nav aria-label="Serviços e atendimento" className="border-t border-border py-8">
           <h2 className="text-xl font-bold mb-4">Serviços e atendimento</h2>

@@ -11,17 +11,18 @@ describe("Ampliação das categorias com menos de quatro artigos", () => {
     ["Revisão", 7],
     ["Contribuição", 8],
     ["Acidente de Trabalho", 7],
+    ["Autismo", 10],
   ] as const;
 
   for (const [category, count] of expectedCounts) {
-    it(`acrescenta cinco artigos em ${category}`, () => {
+    it(`mantém a contagem de artigos em ${category}`, () => {
       expect(blogArticles.filter((article) => article.category === category)).toHaveLength(count);
     });
   }
 
-  it("mantém endereços únicos para os 119 artigos", () => {
-    expect(blogArticles).toHaveLength(119);
-    expect(new Set(blogArticles.map((article) => article.slug)).size).toBe(119);
+  it("mantém endereços únicos para os 122 artigos", () => {
+    expect(blogArticles).toHaveLength(122);
+    expect(new Set(blogArticles.map((article) => article.slug)).size).toBe(122);
   });
 
   it("applies the 2027 general transition of 94 and 104 points", () => {
@@ -77,5 +78,18 @@ describe("Regras anuais de 2027 e preservação histórica", () => {
     expect(article.date).toBe("15 de Outubro, 2026");
     expect(article.lastUpdated).toBe("14 de Dezembro, 2026");
     expect(blogArticles.some(item => item.slug === "aposentadoria-por-pontos-2027-regras")).toBe(false);
+  });
+});
+
+describe("Artigos de BPC para autismo", () => {
+  const slugs = ["bpc-loas-autista-negado-o-que-fazer", "renda-familiar-bpc-autista-quem-entra-no-calculo", "avaliacao-medica-social-bpc-autista-como-funciona"];
+  it("traz pontos principais, perguntas frequentes e nenhuma promessa ou oferta sem custo", () => {
+    for (const slug of slugs) {
+      const article = blogArticles.find(item => item.slug === slug)!;
+      expect(article.category).toBe("Autismo");
+      expect(article.keyTakeaways.length).toBeGreaterThanOrEqual(3);
+      expect(article.faq!.length).toBeGreaterThanOrEqual(3);
+      expect(JSON.stringify(article)).not.toMatch(/grátis|gratuit|garantimos|causa ganha/i);
+    }
   });
 });

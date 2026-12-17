@@ -1012,7 +1012,9 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1281,7 +1283,9 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1477,7 +1481,9 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1852,7 +1858,11 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona",
+      "renda-familiar-bpc-autista-quem-entra-no-calculo",
+      "bpc-loas-autista-negado-o-que-fazer"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1871,7 +1881,10 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona",
+      "bpc-loas-autista-negado-o-que-fazer"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1885,7 +1898,10 @@
     "updatedAt": "",
     "quickAnswer": "",
     "sources": [],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "avaliacao-medica-social-bpc-autista-como-funciona",
+      "bpc-loas-autista-negado-o-que-fazer"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -1904,7 +1920,11 @@
         "url": "https://www12.senado.leg.br/noticias/materias/2026/08/31/executivo-envia-orcamento-de-2027-ao-congresso-com-minimo-de-r-1.741"
       }
     ],
-    "relatedSlugs": [],
+    "relatedSlugs": [
+      "bpc-loas-autista-negado-o-que-fazer",
+      "renda-familiar-bpc-autista-quem-entra-no-calculo",
+      "avaliacao-medica-social-bpc-autista-como-funciona"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",
@@ -2009,6 +2029,114 @@
     "quickAnswer": "",
     "sources": [],
     "relatedSlugs": [],
+    "serviceSlug": "",
+    "author": "",
+    "reviewedBy": "",
+    "reviewedAt": "",
+    "asOf": "",
+    "validUntil": "",
+    "asOfSource": ""
+  },
+  "bpc-loas-autista-negado-o-que-fazer": {
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "quickAnswer": "Se o BPC/LOAS do autista foi negado, o primeiro passo é identificar o motivo no processo administrativo. Conforme o fundamento, é possível apresentar recurso ao Conselho de Recursos em 30 dias, fazer um novo pedido com a situação atualizada ou discutir a negativa na Justiça Federal. Nenhum caminho garante a concessão.",
+    "sources": [
+      {
+        "title": "Lei 8.742/1993 — Lei Orgânica da Assistência Social (LOAS)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm"
+      },
+      {
+        "title": "Lei 12.764/2012 — Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm"
+      },
+      {
+        "title": "Decreto 6.214/2007 — Regulamento do Benefício de Prestação Continuada",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm"
+      },
+      {
+        "title": "INSS — Benefício assistencial à pessoa com deficiência (BPC/LOAS)",
+        "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/beneficio-assistencial-a-pessoa-com-deficiencia-bpc-loas"
+      }
+    ],
+    "relatedSlugs": [
+      "renda-familiar-bpc-autista-quem-entra-no-calculo",
+      "avaliacao-medica-social-bpc-autista-como-funciona",
+      "bpc-loas-autismo-adulto-como-garantir",
+      "bpc-loas-crianca-autismo-como-solicitar"
+    ],
+    "serviceSlug": "",
+    "author": "",
+    "reviewedBy": "",
+    "reviewedAt": "",
+    "asOf": "",
+    "validUntil": "",
+    "asOfSource": ""
+  },
+  "renda-familiar-bpc-autista-quem-entra-no-calculo": {
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "quickAnswer": "No BPC do autista, a renda familiar por pessoa deve ser igual ou inferior a 1/4 do salário mínimo. Entram no cálculo o requerente, cônjuge ou companheiro, pais ou padrastos, irmãos solteiros, filhos e enteados solteiros e menores tutelados que vivam sob o mesmo teto. Despesas comprovadas com tratamentos podem ser consideradas na análise, sem efeito automático.",
+    "sources": [
+      {
+        "title": "Lei 8.742/1993 — Lei Orgânica da Assistência Social (LOAS)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm"
+      },
+      {
+        "title": "Lei 12.764/2012 — Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm"
+      },
+      {
+        "title": "Decreto 6.214/2007 — Regulamento do Benefício de Prestação Continuada",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm"
+      },
+      {
+        "title": "INSS — Benefício assistencial à pessoa com deficiência (BPC/LOAS)",
+        "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/beneficio-assistencial-a-pessoa-com-deficiencia-bpc-loas"
+      }
+    ],
+    "relatedSlugs": [
+      "bpc-loas-autista-negado-o-que-fazer",
+      "avaliacao-medica-social-bpc-autista-como-funciona",
+      "bpc-loas-crianca-autismo-como-solicitar",
+      "bpc-loas-autismo-adulto-como-garantir"
+    ],
+    "serviceSlug": "",
+    "author": "",
+    "reviewedBy": "",
+    "reviewedAt": "",
+    "asOf": "",
+    "validUntil": "",
+    "asOfSource": ""
+  },
+  "avaliacao-medica-social-bpc-autista-como-funciona": {
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "quickAnswer": "No BPC para autista, o INSS realiza uma avaliação médica e uma avaliação social. Juntas, elas verificam o impedimento de longo prazo, as barreiras do ambiente e a participação da pessoa na vida social. Laudo com CID e relatórios de terapias e da escola ajudam a descrever as limitações, mas não garantem o resultado.",
+    "sources": [
+      {
+        "title": "Lei 8.742/1993 — Lei Orgânica da Assistência Social (LOAS)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm"
+      },
+      {
+        "title": "Lei 12.764/2012 — Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm"
+      },
+      {
+        "title": "Lei 13.146/2015 — Lei Brasileira de Inclusão da Pessoa com Deficiência",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+      },
+      {
+        "title": "Decreto 6.214/2007 — Regulamento do Benefício de Prestação Continuada",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm"
+      }
+    ],
+    "relatedSlugs": [
+      "bpc-loas-autista-negado-o-que-fazer",
+      "renda-familiar-bpc-autista-quem-entra-no-calculo",
+      "bpc-loas-crianca-autismo-como-solicitar",
+      "autismo-adulto-direitos-previdenciarios-2026"
+    ],
     "serviceSlug": "",
     "author": "",
     "reviewedBy": "",

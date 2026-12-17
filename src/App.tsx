@@ -27,6 +27,7 @@ const SearchQueries = lazy(() => import("./pages/SearchQueries"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const ServicePage = lazy(() => import("./pages/ServicePage"));
 const Privacy = lazy(() => import("./pages/Privacy"));
+const Sobre = lazy(() => import("./pages/Sobre"));
 
 
 
@@ -63,6 +64,8 @@ const App = () => (
                 <Route path="/advogado-previdenciario-olinda" element={<ServicePage />} />
                 <Route path="/jaboatao" element={<ServicePage />} />
                 <Route path="/paulista" element={<ServicePage />} />
+                <Route path="/atendimento-online" element={<ServicePage />} />
+                <Route path="/sobre" element={<Sobre />} />
                 <Route path="/politica-de-privacidade" element={<Privacy />} />
                 <Route path="/verificacao-deploy" element={<DeployCheck />} />
                 <Route path="/admin/avaliacoes" element={<ReviewStats />} />

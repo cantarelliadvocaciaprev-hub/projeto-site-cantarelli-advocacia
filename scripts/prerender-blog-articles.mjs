@@ -18,7 +18,11 @@ import { enrichArticle, topicFor, topics, relatedFor, sortUpdated, isoDate } fro
 
 const MAX_PRERENDER_PAGES = 1000;
 const SITE_URL = "https://cantarelliadvocacia.com.br";
-const publicUrls = JSON.parse(fs.readFileSync(new URL("../src/data/publicUrls.json", import.meta.url), "utf8"));
+const readData = name => JSON.parse(fs.readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), "utf8"));
+const publicUrls = readData("publicUrls");
+// Office facts and the institutional text are shared with the browser components.
+const officeProfile = readData("officeProfile");
+const aboutPage = readData("aboutPage");
 
 const FIELDS = ["slug", "title", "excerpt", "seoTitle", "metaDescription", "imageAlt", "date", "lastUpdated", "category"];
 
@@ -133,6 +137,7 @@ function buildHeadBlock(article, ogImageUrl, canonical, kind = "BlogPosting") {
     datePublished: isoDate(article.publishedAt),
     dateModified: isoDate(article.updatedAt),
     mainEntityOfPage: canonical,
+    ...(kind === "AboutPage" ? { about: { "@id": `${SITE_URL}/#organization` }, mainEntity: { "@id": `${SITE_URL}/#organization` } } : {}),
     author: article.author ? { "@type": "Person", name: article.author } : undefined,
     publisher: {
       "@type": "Organization",
@@ -152,7 +157,7 @@ function buildHeadBlock(article, ogImageUrl, canonical, kind = "BlogPosting") {
   const graph = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": ["Organization", "LegalService"], "@id": `${SITE_URL}/#organization`, name: "Cantarelli Advocacia", url: SITE_URL, telephone: "+558130493799", address: { "@type": "PostalAddress", streetAddress: "Estrada dos Remédios, 2115", addressLocality: "Recife", addressRegion: "PE", postalCode: "50720-715", addressCountry: "BR" } },
+      { "@type": ["Organization", "LegalService"], "@id": `${SITE_URL}/#organization`, name: "Cantarelli Advocacia", url: SITE_URL, telephone: "+558130493799", email: officeProfile.email, identifier: officeProfile.identifier, areaServed: [...officeProfile.areaServedCities.map(name => ({ "@type": "City", name })), { "@type": "Country", name: officeProfile.areaServedCountry }], address: { "@type": "PostalAddress", streetAddress: "Estrada dos Remédios, 2115", addressLocality: "Recife", addressRegion: "PE", postalCode: "50720-715", addressCountry: "BR" } },
       { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "Cantarelli Advocacia", url: SITE_URL },
       { "@type": "BreadcrumbList", itemListElement: breadcrumb },
       jsonLd,
@@ -306,7 +311,7 @@ export function prerenderBlogArticlesPlugin() {
       }
       for (const page of pages) {
         const canonical = `${SITE_URL}/${page.slug}`;
-        const seoTitle = page.slug === "advogado-previdenciario-recife" ? "Orientação Previdenciária em Recife | Cantarelli Advocacia" : `${page.title} | Cantarelli Advocacia`;
+        const seoTitle = page.slug === "advogado-previdenciario-recife" ? "Orientação Previdenciária em Recife | Cantarelli Advocacia" : page.seoTitle ?? `${page.title} | Cantarelli Advocacia`;
         const officeShare = shareAssetMap.get("office-building.jpg");
         const html = injectBody(stripConflictingHeadTags(noHeroPreload).replace("</head>", `${buildHeadBlock({ title: page.title, seoTitle, excerpt: page.description, imageAlt: "Fachada do escritório Cantarelli Advocacia na Madalena, Recife" }, officeShare ? `${SITE_URL}/${officeShare}` : undefined, canonical, "WebPage")}</head>`), `<h1>${escapeAttr(page.title)}</h1><p>${escapeAttr(page.description)}</p>${page.sections.map(section => `<h2>${escapeAttr(section.heading)}</h2><p>${escapeAttr(section.text)}</p>`).join("")}<h2>Perguntas frequentes</h2>${page.faq.map(faq => `<details><summary>${escapeAttr(faq.question)}</summary><p>${escapeAttr(faq.answer)}</p></details>`).join("")}<a href="https://wa.me/5581995441368">Fale com especialista</a>`).replace('content="article"', 'content="website"');
         const dest = path.join(absOutDir, page.slug, "index.html");
@@ -323,16 +328,18 @@ export function prerenderBlogArticlesPlugin() {
       const privacy = JSON.parse(fs.readFileSync(path.resolve("src/data/privacyPolicy.json"), "utf8"));
       const privacyRich = text => escapeAttr(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
       const privacyBody = `<h1>${escapeAttr(privacy.title)}</h1><p>Última atualização: ${escapeAttr(privacy.updatedAt)}</p><p>${escapeAttr(privacy.intro)}</p>${privacy.sections.map(section => `<h2>${escapeAttr(section.heading)}</h2>${section.paragraphs.map(text => `<p>${privacyRich(text)}</p>`).join("")}${section.items ? `<ul>${section.items.map(item => `<li>${privacyRich(item)}</li>`).join("")}</ul>` : ""}${(section.after ?? []).map(text => `<p>${privacyRich(text)}</p>`).join("")}`).join("")}`;
+      const aboutBody = `<h1>${escapeAttr(aboutPage.title)}</h1><p>${escapeAttr(aboutPage.intro)}</p>${aboutPage.sections.map(section => `<h2>${escapeAttr(section.heading)}</h2>${section.paragraphs.map(text => `<p>${privacyRich(text)}</p>`).join("")}${section.items ? `<ul>${section.items.map(item => `<li>${privacyRich(item)}</li>`).join("")}</ul>` : ""}${(section.after ?? []).map(text => `<p>${privacyRich(text)}</p>`).join("")}`).join("")}<a href="https://wa.me/5581995441368">Fale com especialista</a>`;
       // Institutional HTML remains meaningful even before the application loads.
       const staticPages = [
-        { slug: "contato", title: "Contato em Recife | Cantarelli Advocacia", description: "Endereço, canais oficiais e horário de atendimento da Cantarelli Advocacia na Madalena, Recife.", body: "<h1>Contato, endereço e horário em Recife – PE</h1><p>Estrada dos Remédios, 2115, Madalena, Recife – PE, CEP 50720-715.</p><p>Telefone: (81) 3049-3799. WhatsApp: (81) 99544-1368.</p><p>Segunda a quinta: 08:30–17:00. Sexta: 08:30–12:00.</p><a href=\"https://wa.me/5581995441368\">Fale com especialista</a>" },
-        { slug: "blog", title: "Blog Previdenciário | Cantarelli Advocacia", description: "Artigos, notícias e atualizações sobre Direito Previdenciário, INSS, aposentadorias, BPC/LOAS e mais. Conteúdo atualizado por especialistas.", body: `<nav aria-label="Temas do blog">${topics.map(topic => `<a href="/blog/tema/${topic.slug}">${escapeAttr(topic.title)}</a>`).join(" · ")}</nav><h1>Blog</h1><p>Novidades do INSS, regras de aposentadoria e dicas para garantir seus direitos.</p><ul>${sortUpdated(articles).map(article => `<li><a href="/blog/${article.slug}">${escapeAttr(article.title)}</a><p>${escapeAttr(article.excerpt)}</p></li>`).join("")}</ul>` },
+        { slug: "contato", modified: publicUrls.pageUpdates?.["/contato"], title: "Contato, Endereço e Horário | Cantarelli Advocacia", description: "Cantarelli Advocacia: escritório na Madalena, Recife/PE, e atendimento online em todo o Brasil. Telefones oficiais, WhatsApp, horário e como chegar.", body: "<h1>Contato, endereço e horário – Recife/PE e atendimento online em todo o Brasil</h1><p>A Cantarelli Advocacia atende presencialmente na Madalena, em Recife, e de forma online, por videochamada e WhatsApp, para todo o Brasil.</p><p>Estrada dos Remédios, 2115, Madalena, Recife – PE, CEP 50720-715.</p><p>Telefone: (81) 3049-3799. WhatsApp: (81) 99544-1368.</p><p>Segunda a quinta: 08:30–17:00. Sexta: 08:30–12:00.</p><h2>Onde atendemos: Recife, Região Metropolitana e todo o Brasil (online)</h2><p><a href=\"/atendimento-online\">Atendimento online para todo o Brasil</a></p><a href=\"https://wa.me/5581995441368\">Fale com especialista</a>" },
+        { slug: "sobre", kind: "AboutPage", modified: publicUrls.pageUpdates?.["/sobre"], title: aboutPage.seoTitle, description: aboutPage.description, body: aboutBody },
+        { slug: "blog", modified: latest(articles), title: "Blog Previdenciário | Cantarelli Advocacia", description: "Artigos, notícias e atualizações sobre Direito Previdenciário, INSS, aposentadorias, BPC/LOAS e mais. Conteúdo atualizado por especialistas.", body: `<nav aria-label="Temas do blog">${topics.map(topic => `<a href="/blog/tema/${topic.slug}">${escapeAttr(topic.title)}</a>`).join(" · ")}</nav><h1>Blog</h1><p>Novidades do INSS, regras de aposentadoria e dicas para garantir seus direitos.</p><ul>${sortUpdated(articles).map(article => `<li><a href="/blog/${article.slug}">${escapeAttr(article.title)}</a><p>${escapeAttr(article.excerpt)}</p></li>`).join("")}</ul>` },
         { slug: "seguranca", title: "Segurança | Cantarelli Advocacia", description: "Confira os canais oficiais e proteja-se contra golpes do falso advogado.", body: "<h1>Sua Segurança é Nossa Prioridade</h1><p>Confirme contatos pelos canais oficiais. Desconfie de pedidos de pagamento para liberar valores.</p><a href=\"/contato\">Contatos oficiais</a>" },
         { slug: "trabalhe-conosco", title: "Trabalhe Conosco | Cantarelli Advocacia", description: "Conheça os setores do escritório e envie sua candidatura pelo formulário.", body: "<h1>Trabalhe Conosco</h1><p>Conheça os setores da Cantarelli Advocacia e envie sua candidatura pelo formulário do site.</p>" },
-        { slug: "politica-de-privacidade", title: privacy.seoTitle, description: privacy.description, body: privacyBody }
+        { slug: "politica-de-privacidade", modified: isoDate(privacy.updatedAt.replace(/ de (\d{4})$/, " $1")), title: privacy.seoTitle, description: privacy.description, body: privacyBody }
       ];
       for (const page of staticPages) {
-        const html = injectBody(stripConflictingHeadTags(noHeroPreload).replace("</head>", `${buildHeadBlock({ title: page.title, seoTitle: page.title, excerpt: page.description }, undefined, `${SITE_URL}/${page.slug}`, "WebPage")}</head>`), page.body).replace('content="article"', 'content="website"');
+        const html = injectBody(stripConflictingHeadTags(noHeroPreload).replace("</head>", `${buildHeadBlock({ title: page.title, seoTitle: page.title, excerpt: page.description }, undefined, `${SITE_URL}/${page.slug}`, page.kind ?? "WebPage")}</head>`), page.body).replace('content="article"', 'content="website"');
         const dest = path.join(absOutDir, page.slug, "index.html"); fs.mkdirSync(path.dirname(dest), { recursive: true }); fs.writeFileSync(dest, html);
       }
       const heroPath = path.resolve("src/components/Hero.tsx");
@@ -341,8 +348,8 @@ export function prerenderBlogArticlesPlugin() {
       const h1 = heroText(heroSource.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? "Seu futuro planejado. Sua previdência segura.");
       const paragraphs = [...heroSource.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].filter(match => !match[1].includes("{")).map(match => `<p>${escapeAttr(heroText(match[1]))}</p>`).join("");
       const featured = publicUrls.featuredSlugs.flatMap(slug => articles.filter(article => article.slug === slug));
-      const homeBody = `<h1>${escapeAttr(h1)}</h1>${paragraphs}<h2>Áreas de Atuação</h2><ul>${pages.map(page => `<li><a href="/${page.slug}">${escapeAttr(page.title)}</a></li>`).join("")}</ul><h2>Blog</h2><ul>${featured.map(article => `<li><a href="/blog/${article.slug}">${escapeAttr(article.title)}</a></li>`).join("")}</ul><a href="https://wa.me/5581995441368">Agende seu atendimento</a>`;
-      fs.writeFileSync(indexPath, injectBody(stripConflictingHeadTags(baseHtml).replace("</head>", `${buildHeadBlock({ title: "Advogado Previdenciário em Recife | Cantarelli Advocacia", seoTitle: "Advogado Previdenciário em Recife | Cantarelli Advocacia", excerpt: "Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. 17+ anos de experiência." }, undefined, SITE_URL, "WebPage")}</head>`), homeBody));
+      const homeBody = `<h1>${escapeAttr(h1)}</h1>${paragraphs}<h2>Áreas de Atuação</h2><ul>${pages.map(page => `<li><a href="/${page.slug}">${escapeAttr(page.title)}</a></li>`).join("")}</ul><h2>Blog</h2><ul>${featured.map(article => `<li><a href="/blog/${article.slug}">${escapeAttr(article.title)}</a></li>`).join("")}</ul><a href="/sobre">Sobre a Cantarelli Advocacia</a> <a href="https://wa.me/5581995441368">Agende seu atendimento</a>`;
+      fs.writeFileSync(indexPath, injectBody(stripConflictingHeadTags(baseHtml).replace("</head>", `${buildHeadBlock({ title: "Advogado Previdenciário em Recife | Cantarelli Advocacia", seoTitle: "Advogado Previdenciário em Recife | Cantarelli Advocacia", excerpt: "Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. +15 anos de experiência." }, undefined, SITE_URL, "WebPage")}</head>`), homeBody));
       // Recovery pages are real HTML with the destination canonical, NOT HTTP redirects.
       for (const [alias, target] of Object.entries(publicUrls.aliases)) {
         const source = path.join(absOutDir, target, "index.html");
@@ -360,17 +367,20 @@ export function prerenderBlogArticlesPlugin() {
   };
 }
 
+// A list page changes when its newest article does.
+const latest = posts => posts.map(post => isoDate(post.updatedAt || post.lastUpdated)).filter(Boolean).sort().pop();
+
 export function buildSitemap(articles, services, staticPages, existing = "") {
-  // Unknown existing dates are preserved; never use build time or today's date.
+  // Dates come from each page's own record; unknown existing dates are preserved; never use build time or today's date.
   const oldDates = new Map([...existing.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(match => {
     const loc = match[1].match(/<loc>(.*?)<\/loc>/)?.[1]?.replace(/\/$/, "");
     return [loc, match[1].match(/<lastmod>(.*?)<\/lastmod>/)?.[1]];
   }));
   const entries = [
-    { url: SITE_URL },
-    ...staticPages.map(page => ({ url: `${SITE_URL}/${page.slug}` })),
-    ...services.map(page => ({ url: `${SITE_URL}/${page.slug}` })),
-    ...topics.map(topic => ({url:`${SITE_URL}/blog/tema/${topic.slug}`})),
+    { url: SITE_URL, modified: publicUrls.pageUpdates?.["/"] },
+    ...staticPages.map(page => ({ url: `${SITE_URL}/${page.slug}`, modified: page.modified })),
+    ...services.map(page => ({ url: `${SITE_URL}/${page.slug}`, modified: page.updatedAt })),
+    ...topics.map(topic => ({ url: `${SITE_URL}/blog/tema/${topic.slug}`, modified: latest(articles.filter(article => topicFor(article).slug === topic.slug)) })),
     ...articles.map(article => ({ url: `${SITE_URL}/blog/${article.slug}`, modified: isoDate(article.updatedAt || article.lastUpdated) })),
   ];
   const urls = [...new Map(entries.map(entry => [entry.url, entry])).values()];

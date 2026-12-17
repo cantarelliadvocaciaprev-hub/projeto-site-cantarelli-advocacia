@@ -59,14 +59,14 @@ const Contato = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Contato, Endereço e Horário | Advocacia Previdenciária em Recife – PE"
-        description="Fale com a Cantarelli Advocacia em Recife/PE: Estrada dos Remédios, 2115 – Madalena. Telefones oficiais, WhatsApp, horário de atendimento e como chegar."
-        keywords="advogado previdenciário Recife, escritório de advocacia Pernambuco, contato advogado INSS Recife, endereço advocacia Madalena Recife, horário de atendimento advogado PE"
+        description="Cantarelli Advocacia: escritório na Madalena, Recife/PE, e atendimento online em todo o Brasil. Telefones oficiais, WhatsApp, horário e como chegar."
+        keywords="advogado previdenciário Recife, advogado previdenciário online, atendimento online em todo o Brasil, contato advogado INSS, endereço advocacia Madalena Recife, horário de atendimento advogado PE"
         canonical="https://cantarelliadvocacia.com.br/contato"
       />
       <SchemaMarkup
         type="webpage"
         pageTitle="Contato, Endereço e Horário | Cantarelli Advocacia — Recife/PE"
-        pageDescription="Endereço, telefones oficiais, WhatsApp e horário de atendimento da Cantarelli Advocacia em Recife, Pernambuco."
+        pageDescription="Endereço, telefones oficiais, WhatsApp e horário da Cantarelli Advocacia em Recife/PE, com atendimento online em todo o Brasil."
         pageUrl="https://cantarelliadvocacia.com.br/contato"
         breadcrumbs={[
           { name: "Início", url: "https://cantarelliadvocacia.com.br/" },
@@ -83,12 +83,12 @@ const Contato = () => {
 
           <header className="max-w-3xl mt-8 mb-12">
             <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
-              Contato, endereço e horário em Recife – PE
+              Contato, endereço e horário – Recife/PE e atendimento online em todo o Brasil
             </h1>
             <div className="w-20 h-1 bg-primary mb-6" />
             <p className="text-lg text-muted-foreground font-body">
               A Cantarelli Advocacia atende presencialmente na Madalena, em Recife, e
-              de forma remota em todo o estado de Pernambuco. Abaixo estão nossos
+              de forma online, por videochamada e WhatsApp, para todo o Brasil. Abaixo estão nossos
               canais oficiais, o horário de funcionamento e como chegar ao escritório.
             </p>
           </header>
@@ -228,11 +228,11 @@ const Contato = () => {
 
               <div>
                 <h2 className="text-2xl font-display font-bold text-foreground mb-3">
-                  Onde atendemos em Pernambuco
+                  Onde atendemos: Recife, Região Metropolitana e todo o Brasil (online)
                 </h2>
                 <p className="text-muted-foreground font-body mb-4">
                   Além do atendimento presencial na Região Metropolitana do Recife,
-                  acompanhamos clientes de todo o estado por atendimento on-line:
+                  acompanhamos clientes de todo o Brasil por atendimento online:
                 </p>
                 <ul className="flex flex-wrap gap-2">
                   {CITIES.map((city) => (

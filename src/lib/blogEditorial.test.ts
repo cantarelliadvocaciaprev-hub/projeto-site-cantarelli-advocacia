@@ -21,7 +21,7 @@ describe("Fase 3 editorial rules", () => {
         incoming.add(other.slug);
       }
     }
-    expect(incoming.size).toBe(119);
+    expect(incoming.size).toBe(122);
   });
   it("never supplies today's date or a reviewer for missing facts", () => {
     expect(isoDate(undefined)).toBeUndefined();
@@ -33,5 +33,21 @@ describe("Fase 3 editorial rules", () => {
   it("orders confirmed updates ahead of undated posts", () => {
     const sorted=sortUpdated([{...blogArticles[0],slug:"old",updatedAt:"2026-01-01"},{...blogArticles[0],slug:"new",updatedAt:"2026-11-09"}]);
     expect(sorted.map(article=>article.slug)).toEqual(["new","old"]);
+  });
+  it("cross-links the three BPC autism articles with the existing autism articles, with answer and official sources", () => {
+    const added = ["bpc-loas-autista-negado-o-que-fazer", "renda-familiar-bpc-autista-quem-entra-no-calculo", "avaliacao-medica-social-bpc-autista-como-funciona"];
+    const autism = blogArticles.filter(article => article.category === "Autismo").map(enrichArticle);
+    expect(autism).toHaveLength(10);
+    for (const slug of added) {
+      const article = autism.find(item => item.slug === slug)!;
+      expect(article.quickAnswer.length).toBeGreaterThan(80);
+      expect(article.sources.map(source => source.url).join(" ")).toMatch(/l8742\.htm.*l12764\.htm/);
+      expect(article.updatedAt).toBe("2026-12-17");
+      expect(article.reviewedBy).toBe("");
+      expect(relatedFor(article, blogArticles).some(other => added.includes(other.slug))).toBe(true);
+    }
+    for (const article of autism.filter(item => !added.includes(item.slug))) {
+      expect(article.relatedSlugs.some(slug => added.includes(slug))).toBe(true);
+    }
   });
 });

@@ -1,0 +1,21 @@
+{
+  "email": "contato@cantarelliadvocacia.com.br",
+  "areaServedCities": [
+    "Recife",
+    "Olinda",
+    "Jaboatão dos Guararapes",
+    "Paulista",
+    "Camaragibe",
+    "Cabo de Santo Agostinho",
+    "Ipojuca",
+    "Igarassu",
+    "Abreu e Lima",
+    "São Lourenço da Mata"
+  ],
+  "areaServedCountry": "Brasil",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Registro OAB/PE",
+    "value": "28498"
+  }
+}

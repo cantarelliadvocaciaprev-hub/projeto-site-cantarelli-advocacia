@@ -1,5 +1,6 @@
 import { Scale, FileCheck, Shield, Heart, Briefcase, ClipboardCheck, Building2, Gavel, Users, Target, BadgeCheck, Calculator, TrendingUp, FileText, UserCheck, Baby, Lock } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { Link } from "react-router-dom";
 
 const Services = () => {
   const { isVisible: primaryVisible, elementRef: primaryRef } = useScrollAnimation(0.1);
@@ -86,6 +87,9 @@ const Services = () => {
           </p>
           <p className="text-sm text-muted-foreground font-body mt-2">
             Última atualização: Setembro de 2026
+          </p>
+          <p className="text-base font-body mt-4">
+            <Link to="/atendimento-online" className="text-primary underline underline-offset-4">Atendimento online para todo o Brasil</Link>
           </p>
         </div>
 

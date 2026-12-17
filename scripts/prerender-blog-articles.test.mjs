@@ -59,7 +59,7 @@ test("prerender contains real article text, service text and correct page schema
       assert.equal([...html.matchAll(/property="og:image:alt"/g)].length, 1);
       assert.doesNotMatch(html, /example\.com|content="999"/);
     };
-    assert.equal(articles.length, 119);
+    assert.equal(articles.length, 122);
     for (const slug of articles) {
       const html = fs.readFileSync(`output/blog/${slug}/index.html`, "utf8");
       assert.match(html, /<h2>/, slug);
@@ -82,7 +82,24 @@ test("prerender contains real article text, service text and correct page schema
       assert.ok(html.includes(`href="https://cantarelliadvocacia.com.br${target}"`));
     }
     const sitemap = fs.readFileSync("output/sitemap.xml", "utf8");
-    assert.equal([...sitemap.matchAll(/<loc>/g)].length, 141);
+    assert.equal([...sitemap.matchAll(/<loc>/g)].length, 146);
+    for (const slug of ["atendimento-online", "sobre", "blog/bpc-loas-autista-negado-o-que-fazer", "blog/renda-familiar-bpc-autista-quem-entra-no-calculo", "blog/avaliacao-medica-social-bpc-autista-como-funciona", "contato", "blog/tema/bpc-loas-deficiencia"]) {
+      assert.ok(sitemap.includes(`<loc>https://cantarelliadvocacia.com.br/${slug}</loc><lastmod>2026-12-17</lastmod>`), slug);
+    }
+    const about = fs.readFileSync("output/sobre/index.html", "utf8");
+    assert.match(about, /"@type":"AboutPage"/);
+    assert.match(about, /"about":\{"@id":"https:\/\/cantarelliadvocacia\.com\.br\/#organization"\}/);
+    assert.match(about, /Em abril de 2012/);
+    const online = fs.readFileSync("output/atendimento-online/index.html", "utf8");
+    assert.match(online, /<h1>Advogado Previdenciário Online para Todo o Brasil<\/h1>/);
+    assert.equal([...online.matchAll(/<details>/g)].length, 5);
+    assert.match(online, /"@type":"Country","name":"Brasil"/);
+    assert.match(online, /"propertyID":"Registro OAB\/PE","value":"28498"/);
+    assert.match(online, /"email":"contato@cantarelliadvocacia\.com\.br"/);
+    assert.doesNotMatch(fs.readFileSync("output/jaboatao/index.html", "utf8"), /atendimento remoto em Pernambuco/);
+    assert.match(fs.readFileSync("output/contato/index.html", "utf8"), /atendimento online em todo o Brasil/);
+    assert.match(home, /\+15 anos de experiência/);
+    assert.doesNotMatch(home, /17\+ anos/);
     assert.doesNotMatch(sitemap, /\/admin|verificacao-deploy|<loc>https:\/\/www\./);
   } finally {
     process.chdir(root);
@@ -103,8 +120,10 @@ test("search and permitted training agents all exclude private pages", () => {
 });
 
 test("sitemap preserves unknown dates and adds only page-specific update dates", () => {
-  const result = buildSitemap([{ slug: "changed", lastUpdated: "2026-11-09" }, { slug: "undated" }], [], [], '<url><loc>https://cantarelliadvocacia.com.br</loc><lastmod>2026-03-24</lastmod></url>');
-  assert.match(result, /<loc>https:\/\/cantarelliadvocacia.com.br<\/loc><lastmod>2026-03-24/);
+  const result = buildSitemap([{ slug: "changed", lastUpdated: "2026-11-09" }, { slug: "undated" }], [{ slug: "service", updatedAt: "2026-12-17" }], [{ slug: "seguranca" }, { slug: "sobre", modified: "2026-12-17" }], '<url><loc>https://cantarelliadvocacia.com.br/seguranca</loc><lastmod>2026-03-24</lastmod></url>');
+  assert.match(result, /\/seguranca<\/loc><lastmod>2026-03-24/);
+  assert.match(result, /\/sobre<\/loc><lastmod>2026-12-17/);
+  assert.match(result, /\/service<\/loc><lastmod>2026-12-17/);
   assert.match(result, /\/changed<\/loc><lastmod>2026-11-09/);
   assert.match(result, /\/undated<\/loc><\/url>/);
 });

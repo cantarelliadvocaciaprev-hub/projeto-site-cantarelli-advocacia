@@ -13,3 +13,5 @@
 - Generate content-hashed 1200×630 JPEG sharing renditions from the same article and service photographs during prerendering; emit one matching OG/Twitter image and remove inherited image metadata to keep static previews accurate and lightweight.
 - Annual article updates preserve indexed slugs and historical statute dates; update both the catalog and editorial dates, and distinguish enacted rules from unconfirmed monetary forecasts so browser and prerender content stay consistent.
 - Keep the privacy policy text in the shared JSON document read by both the page and the prerender plugin, so the public HTML and the rendered policy never diverge; update its date with every content change.
+- Keep office facts used in structured data (service area, e-mail, registration) and the institutional "about" text in shared JSON read by both the browser components and the prerender plugin, so static HTML and rendered pages agree.
+- Sitemap dates come from each page's own record (article dates, service `updatedAt`, `pageUpdates`, policy date); list pages take their newest article's date; never derive them from build time.

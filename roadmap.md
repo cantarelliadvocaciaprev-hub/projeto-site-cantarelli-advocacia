@@ -34,3 +34,7 @@
 - [x] Conferir as 135 páginas em celular/computador e temas claro/escuro — 540 combinações; corrigidos excesso lateral dos artigos, título duplicado e serviço com barra final; links relacionados abertos
 - [x] Reescrever a política de privacidade conforme a LGPD com base no que o site coleta — página e HTML público conferidos; testes passaram
 - [ ] Validar a política com o escritório: nome/e-mail do encarregado, prazos de conservação e base legal da medição própria — aguarda definição do escritório
+- [x] Ajustes de SEO local/IA de 17/12/2026: atendimento online em todo o Brasil, /atendimento-online, /sobre, três artigos de BPC para autismo, dados estruturados, descrições "+15 anos", mapa do site com datas reais e registro OAB/PE no rodapé — 69 testes do catálogo e três do HTML público passaram; páginas conferidas na prévia
+- [ ] Definir quem assina os três artigos de BPC para autismo e revisar o texto jurídico com o escritório — aguarda indicação do escritório
+- [ ] Publicar os ajustes de 17/12/2026 e reenviar o mapa do site ao Google — aguarda pedido de publicação
+

@@ -57,7 +57,7 @@ const Header = () => {
       id: "about", 
       type: "section",
       icon: Users,
-      preview: "17+ anos de experiência em Direito Previdenciário com atendimento humanizado"
+      preview: "+15 anos de experiência em Direito Previdenciário com atendimento humanizado"
     },
     { 
       label: "Áreas de Atuação", 

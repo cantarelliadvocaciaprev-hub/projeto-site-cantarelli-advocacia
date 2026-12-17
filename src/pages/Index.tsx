@@ -219,7 +219,7 @@ const ContactSkeleton = () => (
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <SEO title="Advogado Previdenciário em Recife | Cantarelli Advocacia" description="Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. 17+ anos de experiência." canonical="https://cantarelliadvocacia.com.br/" />
+      <SEO title="Advogado Previdenciário em Recife | Cantarelli Advocacia" description="Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. +15 anos de experiência." canonical="https://cantarelliadvocacia.com.br/" />
       <SchemaMarkup type="website" />
       <LegalServiceSchema />
       <SkipLinks />

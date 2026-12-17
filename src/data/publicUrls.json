@@ -14,5 +14,10 @@
     "deficiencia-auditiva-aposentadoria-pcd",
     "aposentadoria-por-pontos-2026-regras",
     "quem-recebe-loas-pode-receber-pensao-por-morte"
-  ]
+  ],
+  "pageUpdates": {
+    "/": "2026-12-17",
+    "/contato": "2026-12-17",
+    "/sobre": "2026-12-17"
+  }
 }
