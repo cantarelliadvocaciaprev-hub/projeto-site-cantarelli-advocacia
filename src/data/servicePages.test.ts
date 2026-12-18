@@ -5,6 +5,12 @@ const local = pages.filter(page => page.slug !== "atendimento-online");
 const text = (page: (typeof pages)[number]) => [page.title, page.description, ...page.sections.map(section => `${section.heading} ${section.text}`), ...page.faq.map(faq => `${faq.question} ${faq.answer}`)].join(" ");
 
 describe("local service information", () => {
+  it("pairs the 2027 retirement points FAQ with the 94/104 requirements", () => {
+    const page = pages.find(item => item.slug === "aposentadoria-recife")!;
+    const faq = page.faq.find(item => item.question === "Quais são os pontos comuns em 2027?");
+    expect(faq?.answer).toBe("94 para mulheres e 104 para homens, com 30 e 35 anos de contribuição, respectivamente.");
+    expect(page.faq.some(item => item.question === "Quais são os pontos comuns em 2026?")).toBe(false);
+  });
   it("uses the requested ten local addresses plus the national online page", () => {
     expect(pages.map((p) => p.slug)).toEqual(["advogado-previdenciario-recife", "bpc-loas-recife", "aposentadoria-recife", "auxilio-doenca-negado-recife", "pensao-por-morte-recife", "revisao-de-beneficios-recife", "planejamento-previdenciario-recife", "advogado-previdenciario-olinda", "jaboatao", "paulista", "atendimento-online"]);
   });
