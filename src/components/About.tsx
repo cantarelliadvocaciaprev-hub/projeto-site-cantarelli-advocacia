@@ -106,12 +106,15 @@ const About = () => {
                 {/* Moldura moderna e minimalista */}
                 <div className="absolute -top-4 -left-4 w-2/3 h-2/3 border-t-2 border-l-2 border-primary/60 rounded-tl-lg" aria-hidden="true" />
                 <div className="absolute -bottom-4 -right-4 w-2/3 h-2/3 border-b-2 border-r-2 border-primary/60 rounded-br-lg" aria-hidden="true" />
+                {/* Sombras em camadas: a troca anima só a opacidade (animação composta) */}
+                <div className={`absolute inset-0 rounded-lg shadow-lg ${reducedMotion ? '' : 'transition-opacity duration-500 ease-out'} ${isStuck ? 'opacity-0' : 'opacity-100'}`} aria-hidden="true" />
+                <div className={`hidden lg:block absolute inset-0 rounded-lg shadow-2xl ${reducedMotion ? '' : 'transition-opacity duration-500 ease-out'} ${isStuck ? 'opacity-100' : 'opacity-0'}`} aria-hidden="true" />
                 <ImageWithSkeleton 
                   src={srcFromSrcset(featuredImage)} 
                   srcSet={featuredImage}
                   sizes="(min-width: 1024px) 45vw, 100vw"
                   alt="Sócios da Cantarelli Advocacia - referência em Direito Previdenciário" 
-                  className={`relative w-full aspect-[3/4] rounded-lg ${reducedMotion ? '' : 'transition-shadow duration-500 ease-out'} ${isStuck ? 'lg:shadow-2xl' : 'shadow-lg'}`}
+                  className="relative w-full aspect-[3/4] rounded-lg"
                   style={{ objectFit: 'cover' }}
                 />
               </div>
@@ -236,7 +239,7 @@ const About = () => {
                           srcSet={image}
                           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                           alt={`Cantarelli Advocacia - Escritório de Direito Previdenciário em Recife - Imagem ${index + 1}`} 
-                          className={`w-full aspect-[4/5] rounded-lg bg-neutral-100 shadow-md transition-all duration-500 ease-in-out ${isCenterSlide ? 'carousel-center-item' : 'carousel-side-item'}`}
+                          className={`w-full aspect-[4/5] rounded-lg bg-neutral-100 shadow-md transition-[transform,opacity,filter] duration-500 ease-in-out ${isCenterSlide ? 'carousel-center-item' : 'carousel-side-item'}`}
                           style={{ objectFit: 'cover' }}
                         />
                       </div>

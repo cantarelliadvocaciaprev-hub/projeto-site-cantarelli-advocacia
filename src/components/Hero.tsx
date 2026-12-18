@@ -1,11 +1,13 @@
 import { useState } from "react";
-import { scrollBehavior } from "@/lib/motion";
+import { scrollBehavior, scrollToSectionId } from "@/lib/motion";
 import { Button } from "@/components/ui/button";
 import { Shield, Award, Play } from "lucide-react";
-import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=78";
-import heroBackground640 from "@/assets/hero-background-640.jpg?format=webp&quality=78";
-import heroBackground960 from "@/assets/hero-background-960.jpg?format=webp&quality=78";
-import heroBackground1280 from "@/assets/hero-background-1280.jpg?format=webp&quality=78";
+import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=62";
+import heroBackground480 from "@/assets/hero-background-480.jpg?format=webp&quality=62";
+import heroBackground640 from "@/assets/hero-background-640.jpg?format=webp&quality=62";
+import heroBackground960 from "@/assets/hero-background-960.jpg?format=webp&quality=62";
+import heroBackground1280 from "@/assets/hero-background-1280.jpg?format=webp&quality=62";
+import heroImage from "@/data/heroImage.json";
 import { useCountUp } from "@/hooks/useCountUp";
 import { openWhatsApp } from "@/lib/whatsappTracking";
 const Hero = () => {
@@ -32,8 +34,8 @@ const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img
           src={heroBackground960}
-          srcSet={`${heroBackground640} 640w, ${heroBackground960} 960w, ${heroBackground1280} 1280w, ${heroBackground} 1600w`}
-          sizes="100vw"
+          srcSet={`${heroBackground480} 480w, ${heroBackground640} 640w, ${heroBackground960} 960w, ${heroBackground1280} 1280w, ${heroBackground} 1600w`}
+          sizes={heroImage.sizes}
           width={1600}
           height={1066}
           alt="Cantarelli Advocacia - Escritório de Advocacia Previdenciária em Recife especializado em aposentadorias e benefícios do INSS"
@@ -50,7 +52,7 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Conteúdo à esquerda */}
-          <div className="animate-slide-in-left">
+          <div>
             <div className="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full mb-6 hover:scale-105 transition-transform duration-300 cursor-pointer">
               <Award className="w-4 h-4 text-primary" />
               <span className="text-sm font-body text-foreground">4.9 estrelas no Google</span>
@@ -89,9 +91,7 @@ const Hero = () => {
               <Button onClick={() => openWhatsApp("hero")} size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-lg px-8 py-6">
                 Agende seu atendimento
               </Button>
-              <Button onClick={() => document.getElementById("about")?.scrollIntoView({
-              behavior: scrollBehavior()
-            })} variant="outline" size="lg" className="border-primary text-primary hover:bg-primary/10 text-lg px-8 py-6">
+              <Button onClick={() => scrollToSectionId("about")} variant="outline" size="lg" className="border-primary text-primary hover:bg-primary/10 text-lg px-8 py-6">
                 Conheça nosso trabalho
               </Button>
             </div>
@@ -122,9 +122,7 @@ const Hero = () => {
           </div>
 
           {/* Vídeo à direita (facade: só carrega o player ao clicar) */}
-          <div className="animate-slide-in-left" style={{
-          animationDelay: "0.3s"
-        }}>
+          <div>
             <div className="relative rounded-lg overflow-hidden shadow-2xl aspect-video bg-muted">
               {showVideo ? (
                 <iframe className="w-full h-full" src="https://www.youtube.com/embed/VHGLArs8qTI?autoplay=1" title="Dr. Thiago Cantarelli - Cantarelli Advocacia" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
@@ -136,7 +134,7 @@ const Hero = () => {
                   className="group absolute inset-0 w-full h-full"
                 >
                   <img
-                    src="https://i.ytimg.com/vi/VHGLArs8qTI/hqdefault.jpg"
+                    src="https://i.ytimg.com/vi_webp/VHGLArs8qTI/hqdefault.webp"
                     alt="Dr. Thiago Cantarelli apresentando a Cantarelli Advocacia"
                     width={480}
                     height={360}

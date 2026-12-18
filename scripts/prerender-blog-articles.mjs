@@ -272,7 +272,11 @@ export function prerenderBlogArticlesPlugin() {
       }
 
       if (lcpFile) {
-        baseHtml = baseHtml.replace("</head>", `<link rel="preload" as="image" href="/${lcpFile}" fetchpriority="high"></head>`);
+        // Mirror the hero <img> srcset/sizes so the browser preloads the same file it will display.
+        const heroSizes = JSON.parse(fs.readFileSync(path.resolve("src/data/heroImage.json"), "utf8")).sizes;
+        const heroSrcset = [[480, "hero-background-480.jpg"], [640, "hero-background-640.jpg"], [960, "hero-background-960.jpg"], [1280, "hero-background-1280.jpg"], [1600, "hero-background.jpg"]]
+          .filter(([, name]) => bundleAssetMap.get(name)).map(([w, name]) => `/${bundleAssetMap.get(name)} ${w}w`).join(", ");
+        baseHtml = baseHtml.replace("</head>", `<link rel="preload" as="image" href="/${lcpFile}" imagesrcset="${heroSrcset}" imagesizes="${heroSizes}" fetchpriority="high"></head>`);
         fs.writeFileSync(indexPath, baseHtml);
       }
       const noHeroPreload = baseHtml.replace(/<link[^>]+rel="preload"[^>]+as="image"[^>]*>/g, "");
@@ -346,7 +350,9 @@ export function prerenderBlogArticlesPlugin() {
       const heroSource = fs.existsSync(heroPath) ? fs.readFileSync(heroPath, "utf8") : "";
       const heroText = value => value.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
       const h1 = heroText(heroSource.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? "Seu futuro planejado. Sua previdência segura.");
-      const paragraphs = [...heroSource.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].filter(match => !match[1].includes("{")).map(match => `<p>${escapeAttr(heroText(match[1]))}</p>`).join("");
+      const paragraphs = [...heroSource.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].filter(match => !match[1].includes("{"))
+        // The lead paragraph is sized like the hero's so the first paint already shows the page's main text.
+        .map((match, index) => `<p${index === 0 ? ' style="font-size:1.375rem;line-height:1.7"' : ""}>${escapeAttr(heroText(match[1]))}</p>`).join("");
       const featured = publicUrls.featuredSlugs.flatMap(slug => articles.filter(article => article.slug === slug));
       const homeBody = `<h1>${escapeAttr(h1)}</h1>${paragraphs}<h2>Áreas de Atuação</h2><ul>${pages.map(page => `<li><a href="/${page.slug}">${escapeAttr(page.title)}</a></li>`).join("")}</ul><h2>Blog</h2><ul>${featured.map(article => `<li><a href="/blog/${article.slug}">${escapeAttr(article.title)}</a></li>`).join("")}</ul><a href="/sobre">Sobre a Cantarelli Advocacia</a> <a href="https://wa.me/5581995441368">Agende seu atendimento</a>`;
       fs.writeFileSync(indexPath, injectBody(stripConflictingHeadTags(baseHtml).replace("</head>", `${buildHeadBlock({ title: "Advogado Previdenciário em Recife | Cantarelli Advocacia", seoTitle: "Advogado Previdenciário em Recife | Cantarelli Advocacia", excerpt: "Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. +15 anos de experiência." }, undefined, SITE_URL, "WebPage")}</head>`), homeBody));

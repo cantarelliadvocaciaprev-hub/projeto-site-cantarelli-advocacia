@@ -21,3 +21,13 @@ export const reducedMotionScrollIntoView = (
 ) => {
   element?.scrollIntoView({ ...options, behavior: scrollBehavior() });
 };
+
+/**
+ * Rola até uma seção da home pelo id. As seções abaixo da primeira tela são
+ * carregadas depois dela, então tenta de novo por alguns segundos até existir.
+ */
+export const scrollToSectionId = (id: string, tries = 40): void => {
+  const element = document.getElementById(id);
+  if (element) element.scrollIntoView({ behavior: scrollBehavior() });
+  else if (tries > 0) window.setTimeout(() => scrollToSectionId(id, tries - 1), 100);
+};

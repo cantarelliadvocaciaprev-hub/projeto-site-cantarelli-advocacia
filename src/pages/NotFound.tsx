@@ -8,7 +8,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
-import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=78";
+import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=62";
 
 const NotFound = () => {
   const location = useLocation();

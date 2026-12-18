@@ -1,5 +1,5 @@
 import { trackEvent } from "@/lib/analytics";
-import { supabase } from "@/integrations/supabase/client";
+import { loadSupabase } from "@/lib/lazySupabase";
 import { getDeviceType } from "@/lib/reviewTracking";
 import { getSessionTrafficSource } from "@/lib/pageTracking";
 
@@ -48,19 +48,19 @@ export function trackWhatsAppClick(
     }
 
     const { source, medium, campaign, referrer } = getSessionTrafficSource();
-    void supabase
-      .from("whatsapp_click_events")
-      .insert({
-        path: typeof window !== "undefined" ? window.location.pathname : "/",
-        cta_location: ctaLocation,
-        context_label: contextLabel?.slice(0, 160) ?? null,
-        source,
-        medium,
-        campaign,
-        referrer,
-        device_type: getDeviceType(),
-        user_agent: typeof navigator !== "undefined" ? navigator.userAgent : null,
-      })
+    const row = {
+      path: typeof window !== "undefined" ? window.location.pathname : "/",
+      cta_location: ctaLocation,
+      context_label: contextLabel?.slice(0, 160) ?? null,
+      source,
+      medium,
+      campaign,
+      referrer,
+      device_type: getDeviceType(),
+      user_agent: typeof navigator !== "undefined" ? navigator.userAgent : null,
+    };
+    void loadSupabase()
+      .then((supabase) => supabase.from("whatsapp_click_events").insert(row))
       .then(
         () => {},
         () => {},

@@ -28,13 +28,15 @@ describe("session attribution across visit and WhatsApp events", () => {
     window.fbq = vi.fn();
   });
 
-  it("retains initial source, medium and campaign after internal navigation and reload", () => {
+  it("retains initial source, medium and campaign after internal navigation and reload", async () => {
     window.history.replaceState({}, "", "/?utm_source=instagram&utm_medium=social&utm_campaign=bio");
     getSessionTrafficSource();
     window.history.replaceState({}, "", "/blog");
     trackPageView("/blog");
     window.history.replaceState({}, "", "/contato?utm_source=facebook&utm_campaign=outro");
     trackWhatsAppClick("pagina-contato");
+    // The backend client loads on demand, so the writes land asynchronously.
+    await vi.waitFor(() => expect(from).toHaveBeenCalledTimes(2));
     expect(from.mock.calls.map(([name]) => name)).toEqual(["page_view_events", "whatsapp_click_events"]);
     for (const [payload] of insert.mock.calls) {
       expect(payload).toMatchObject({ source: "Instagram", medium: "social", campaign: "bio" });

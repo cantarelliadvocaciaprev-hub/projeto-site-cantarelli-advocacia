@@ -1,4 +1,4 @@
-import { scrollBehavior } from "@/lib/motion";
+import { scrollToSectionId } from "@/lib/motion";
 import { Instagram, Youtube, User, Facebook, Linkedin, Calendar } from "lucide-react";
 import ReviewButton from "@/components/ReviewButton";
 import { Button } from "@/components/ui/button";
@@ -22,16 +22,10 @@ const Footer = () => {
     if (location.pathname !== "/") {
       navigate("/");
       setTimeout(() => {
-        const element = document.getElementById(id);
-        if (element) {
-          element.scrollIntoView({ behavior: scrollBehavior() });
-        }
+        scrollToSectionId(id);
       }, 100);
     } else {
-      const element = document.getElementById(id);
-      if (element) {
-        element.scrollIntoView({ behavior: scrollBehavior() });
-      }
+      scrollToSectionId(id);
     }
   };
 

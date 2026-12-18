@@ -1,4 +1,4 @@
-import { supabase } from "@/integrations/supabase/client";
+import { loadSupabase } from "@/lib/lazySupabase";
 
 export type DeviceType = "mobile" | "tablet" | "desktop";
 
@@ -16,6 +16,7 @@ export function getDeviceType(): DeviceType {
 
 async function logEvent(eventType: "click" | "return") {
   try {
+    const supabase = await loadSupabase();
     await supabase.from("review_click_events").insert({
       event_type: eventType,
       device_type: getDeviceType(),

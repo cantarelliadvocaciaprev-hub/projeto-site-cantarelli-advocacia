@@ -1,18 +1,31 @@
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
-import { MotionConfig } from "framer-motion";
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, type ComponentType } from "react";
 import Index from "./pages/Index";
 import PageViewTracker from "./components/PageViewTracker";
 import CookieConsent from "./components/CookieConsent";
 import { legacyUrls } from "./lib/publicUrls";
+import { useDeferredReady } from "./hooks/useDeferredReady";
 
-const TrabalheConosco = lazy(() => import("./pages/TrabalheConosco"));
-const Seguranca = lazy(() => import("./pages/Seguranca"));
+// Pages that animate with framer-motion load it with the page, wrapped so
+// "reduce motion" is still respected; the home page never downloads it up front.
+const lazyWithMotion = (load: () => Promise<{ default: ComponentType }>) =>
+  lazy(async () => {
+    const [{ default: Page }, { MotionConfig }] = await Promise.all([load(), import("framer-motion")]);
+    return { default: () => <MotionConfig reducedMotion="user"><Page /></MotionConfig> };
+  });
+
+// Toast notifications only appear after an action, so they load after the first screen.
+const Toasters = lazy(() => import("./components/Toasters"));
+const DeferredToasters = () => {
+  const ready = useDeferredReady();
+  return ready ? <Suspense fallback={null}><Toasters /></Suspense> : null;
+};
+
+const TrabalheConosco = lazyWithMotion(() => import("./pages/TrabalheConosco"));
+const Seguranca = lazyWithMotion(() => import("./pages/Seguranca"));
 const Contato = lazy(() => import("./pages/Contato"));
 const BlogArticle = lazy(() => import("./pages/BlogArticle"));
 const BlogPage = lazy(() => import("./pages/Blog"));
@@ -24,7 +37,7 @@ const Dashboard = lazy(() => import("./pages/Dashboard"));
 const BlogAdmin = lazy(() => import("./pages/BlogAdmin"));
 const AssistantQuestions = lazy(() => import("./pages/AssistantQuestions"));
 const SearchQueries = lazy(() => import("./pages/SearchQueries"));
-const NotFound = lazy(() => import("./pages/NotFound"));
+const NotFound = lazyWithMotion(() => import("./pages/NotFound"));
 const ServicePage = lazy(() => import("./pages/ServicePage"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const Sobre = lazy(() => import("./pages/Sobre"));
@@ -36,10 +49,8 @@ const queryClient = new QueryClient();
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
-      <MotionConfig reducedMotion="user">
         <TooltipProvider>
-          <Toaster />
-          <Sonner />
+          <DeferredToasters />
           <BrowserRouter>
             <PageViewTracker />
             <CookieConsent />
@@ -82,7 +93,6 @@ const App = () => (
 
           </BrowserRouter>
         </TooltipProvider>
-      </MotionConfig>
     </ThemeProvider>
   </QueryClientProvider>
 );

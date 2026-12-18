@@ -11,7 +11,7 @@ import SecurityModal from "@/components/security/SecurityModal";
 import OfficialChannelsBar from "@/components/security/OfficialChannelsBar";
 import ContactValidator from "@/components/security/ContactValidator";
 import ScamInfoCards from "@/components/security/ScamInfoCards";
-import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=78";
+import heroBackground from "@/assets/hero-background.jpg?format=webp&quality=62";
 
 const Seguranca = () => {
   return (

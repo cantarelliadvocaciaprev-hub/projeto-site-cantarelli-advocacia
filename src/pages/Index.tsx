@@ -15,6 +15,7 @@ import {
   TestimonialsSkeleton,
 } from "@/components/skeletons";
 import { Skeleton } from "@/components/ui/skeleton";
+import { useDeferredReady } from "@/hooks/useDeferredReady";
 
 // Lazy load heavy components
 const About = lazy(() => import("@/components/About"));
@@ -217,6 +218,8 @@ const ContactSkeleton = () => (
 );
 
 const Index = () => {
+  // Sections below the first screen load once it is painted (or on first scroll/tap).
+  const belowFold = useDeferredReady();
   return (
     <div className="min-h-screen">
       <SEO title="Advogado Previdenciário em Recife | Cantarelli Advocacia" description="Escritório especialista em Direito Previdenciário em Recife/PE: aposentadorias, BPC LOAS, revisões e defesa contra o INSS. +15 anos de experiência." canonical="https://cantarelliadvocacia.com.br/" />
@@ -226,30 +229,14 @@ const Index = () => {
       <Header />
       <main id="main-content" tabIndex={-1}>
         <Hero />
-        <Suspense fallback={<AboutSkeleton />}>
-          <About />
-        </Suspense>
-        <Suspense fallback={<ServicesSkeleton />}>
-          <Services />
-        </Suspense>
-        <Suspense fallback={<BancarioSkeleton />}>
-          <BancarioSection />
-        </Suspense>
-        <Suspense fallback={<PlanningSkeleton />}>
-          <Planning />
-        </Suspense>
-        <Suspense fallback={<TestimonialsSkeleton />}>
-          <Testimonials />
-        </Suspense>
-        <Suspense fallback={<FAQSkeleton />}>
-          <FAQ />
-        </Suspense>
-        <Suspense fallback={<SectionSkeleton />}>
-          <BlogHighlights />
-        </Suspense>
-        <Suspense fallback={<ContactSkeleton />}>
-          <Contact />
-        </Suspense>
+        {belowFold ? <Suspense fallback={<AboutSkeleton />}><About /></Suspense> : <AboutSkeleton />}
+        {belowFold ? <Suspense fallback={<ServicesSkeleton />}><Services /></Suspense> : <ServicesSkeleton />}
+        {belowFold ? <Suspense fallback={<BancarioSkeleton />}><BancarioSection /></Suspense> : <BancarioSkeleton />}
+        {belowFold ? <Suspense fallback={<PlanningSkeleton />}><Planning /></Suspense> : <PlanningSkeleton />}
+        {belowFold ? <Suspense fallback={<TestimonialsSkeleton />}><Testimonials /></Suspense> : <TestimonialsSkeleton />}
+        {belowFold ? <Suspense fallback={<FAQSkeleton />}><FAQ /></Suspense> : <FAQSkeleton />}
+        {belowFold ? <Suspense fallback={<SectionSkeleton />}><BlogHighlights /></Suspense> : <SectionSkeleton />}
+        {belowFold ? <Suspense fallback={<ContactSkeleton />}><Contact /></Suspense> : <ContactSkeleton />}
       </main>
       <Footer />
       <WhatsAppButton />

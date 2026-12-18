@@ -15,3 +15,4 @@
 - Keep the privacy policy text in the shared JSON document read by both the page and the prerender plugin, so the public HTML and the rendered policy never diverge; update its date with every content change.
 - Keep office facts used in structured data (service area, e-mail, registration) and the institutional "about" text in shared JSON read by both the browser components and the prerender plugin, so static HTML and rendered pages agree.
 - Sitemap dates come from each page's own record (article dates, service `updatedAt`, `pageUpdates`, policy date); list pages take their newest article's date; never derive them from build time.
+- Keep the home entry light: sections below the first screen, toasts and animation code mount through the shared deferred-ready hook, tracking loads the backend client on demand, and the hero preload mirrors the image `srcset`/`sizes`, so first paint never waits on code or images it does not show.

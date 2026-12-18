@@ -1,4 +1,4 @@
-import { supabase } from "@/integrations/supabase/client";
+import { loadSupabase } from "@/lib/lazySupabase";
 import { getDeviceType } from "@/lib/reviewTracking";
 import { preserveAttribution } from "@/lib/attribution";
 
@@ -104,18 +104,18 @@ export function getSessionTrafficSource(): TrafficSource {
 export function trackPageView(path: string, pageTitle?: string) {
   try {
     const { source, medium, campaign, referrer } = getSessionTrafficSource();
-    void supabase
-      .from("page_view_events")
-      .insert({
-        path,
-        page_title: pageTitle ?? (typeof document !== "undefined" ? document.title : null),
-        source,
-        medium,
-        campaign,
-        referrer,
-        device_type: getDeviceType(),
-        user_agent: typeof navigator !== "undefined" ? navigator.userAgent : null,
-      })
+    const row = {
+      path,
+      page_title: pageTitle ?? (typeof document !== "undefined" ? document.title : null),
+      source,
+      medium,
+      campaign,
+      referrer,
+      device_type: getDeviceType(),
+      user_agent: typeof navigator !== "undefined" ? navigator.userAgent : null,
+    };
+    void loadSupabase()
+      .then((supabase) => supabase.from("page_view_events").insert(row))
       .then(
         () => {},
         () => {},

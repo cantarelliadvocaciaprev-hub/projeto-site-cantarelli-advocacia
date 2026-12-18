@@ -1,4 +1,4 @@
-import { scrollBehavior } from "@/lib/motion";
+import { scrollToSectionId } from "@/lib/motion";
 import { useState, useEffect } from "react";
 import { Menu, X, Users, Briefcase, ClipboardList, MessageSquare, HelpCircle, Phone, UserPlus, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -9,7 +9,7 @@ import {
   HoverCardTrigger,
 } from "@/components/ui/hover-card";
 import ThemeToggle from "@/components/ThemeToggle";
-import logo from "@/assets/logo-transparent.png?format=webp&quality=78";
+import logo from "@/assets/logo-transparent.png?w=480&format=webp&quality=78";
 import { openWhatsApp } from "@/lib/whatsappTracking";
 
 const Header = () => {
@@ -31,16 +31,10 @@ const Header = () => {
     if (!isHomePage) {
       navigate("/");
       setTimeout(() => {
-        const element = document.getElementById(id);
-        if (element) {
-          element.scrollIntoView({ behavior: scrollBehavior() });
-        }
+        scrollToSectionId(id);
       }, 100);
     } else {
-      const element = document.getElementById(id);
-      if (element) {
-        element.scrollIntoView({ behavior: scrollBehavior() });
-      }
+      scrollToSectionId(id);
     }
     setIsMobileMenuOpen(false);
   };
@@ -122,7 +116,7 @@ const Header = () => {
             onClick={() => scrollToSection("home")}
             className="flex items-center gap-2"
           >
-            <img decoding="async" loading="lazy" width={1920} height={385}
+            <img decoding="async" width={480} height={96}
               src={logo}
               alt="Cantarelli Advocacia"
               className="h-10 w-auto"
